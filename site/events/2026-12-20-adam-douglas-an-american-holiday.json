@@ -2,6 +2,7 @@
   "id": "2026-12-20-adam-douglas-an-american-holiday",
   "start": "2026-12-20T19:00",
   "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
   "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
   "pris": "650 kr",
   "gratis": false,
@@ -19,9 +20,9 @@
     "lead": "Adam Douglas's Christmas tradition, with original winter and holiday songs alongside familiar classics.",
     "text": "For the ninth year running, Adam Douglas is touring with “An American Holiday”. He and his band perform original winter and Christmas songs alongside holiday classics, drawing on soul, blues, gospel and Americana.\n\nThe concert lasts 90 minutes.\n\nThe illustration is an original interpretive motif created for tromsø.net."
   },
-  "bilde": "images/2026-12-20-adam-douglas-an-american-holiday.webp",
-  "bildetekst_no": "Original vannfargeillustrasjon av en varm lykt på en vinterscene ved kysten.",
-  "bildetekst_en": "Original watercolor illustration of a warm lantern on a winter stage by the coast.",
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2025/12/Digital-Plakat-liggende-1360-x-768-MAL-24.jpg",
+  "bildetekst_no": "Arrangørplakat for Adam Douglas – An American Holiday 2026.",
+  "bildetekst_en": "Organizer poster for Adam Douglas – An American Holiday 2026.",
   "kilde_navn": "Kulturhuset Tromsø / United Stage AS",
   "kilde_url": "https://kulturhuset.tr.no/arrangement/adam-douglas-an-american-holiday-2026/",
   "status": "publisert"

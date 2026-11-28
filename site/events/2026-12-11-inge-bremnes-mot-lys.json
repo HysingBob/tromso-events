@@ -2,6 +2,7 @@
   "id": "2026-12-11-inge-bremnes-mot-lys",
   "start": "2026-12-11T20:00",
   "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
   "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
   "pris": "480 kr",
   "gratis": false,
@@ -19,9 +20,9 @@
     "lead": "An honest Christmas concert with warm songs, self-deprecating humour and room for an average Christmas.",
     "text": "Inge Bremnes and his band present “Mot Lys – An Average Christmas”. The concert mixes familiar Inge Bremnes songs with new and old Christmas songs in fresh arrangements, humorous anecdotes and a wry look at December stress.\n\nThe tour is collaborating with Mental Helse; ticket buyers can make a donation. The organiser also says this year's Christmas ornament helps fund an important phone call for someone during the holiday season.\n\nThe illustration is an original interpretive motif created for tromsø.net."
   },
-  "bilde": "images/2026-12-11-inge-bremnes-mot-lys.webp",
-  "bildetekst_no": "Original vannfargeillustrasjon av en liten juleornamentlykt i vintermørket.",
-  "bildetekst_en": "Original watercolor illustration of a small Christmas ornament glowing in winter darkness.",
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/09/Digital-Plakat-liggende-1360-x-768-Inge-Bremnes-26-1-1-scaled.jpg",
+  "bildetekst_no": "Arrangørplakat for Mot Lys – en middels jul med Inge Bremnes.",
+  "bildetekst_en": "Organizer poster for Mot Lys – A Moderate Christmas with Inge Bremnes.",
   "kilde_navn": "Kulturhuset Tromsø / FKP Scorpio Norge",
   "kilde_url": "https://kulturhuset.tr.no/arrangement/mot-lys-en-middels-jul-med-inge-bremnes/",
   "status": "publisert"

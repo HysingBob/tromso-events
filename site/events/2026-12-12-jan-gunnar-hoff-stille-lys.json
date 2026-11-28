@@ -2,6 +2,7 @@
   "id": "2026-12-12-jan-gunnar-hoff-stille-lys",
   "start": "2026-12-12T19:00",
   "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
   "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
   "pris": "380 kr",
   "gratis": false,
@@ -19,9 +20,9 @@
     "lead": "An atmospheric Christmas concert with Jan Gunnar Hoff and guest Jørn Hoel.",
     "text": "Bodø jazz pianist Jan Gunnar Hoff returns to Tromsø with the Christmas concert “Stille Lys”. Hoff's understated interpretations of Christmas classics, from Northern Norway and beyond, draw on his album “Stille lys”.\n\nJørn Hoel joins as a guest, contributing to selected songs. The repertoire includes “Nordnorsk Julesalme”, “Bånsull i advent” and “Hjem te jul”.\n\nThe illustration is an original interpretive motif created for tromsø.net."
   },
-  "bilde": "images/2026-12-12-jan-gunnar-hoff-stille-lys.webp",
-  "bildetekst_no": "Original vannfargeillustrasjon av et piano i vinterlys ved et nordnorsk kystvindu.",
-  "bildetekst_en": "Original watercolor illustration of a piano in winter light by a Northern Norwegian coastal window.",
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/02/Digital-Plakat-liggende-1360-x-768-Jan-Gunnar-Hoff-Stille-Lys-1-scaled.jpg",
+  "bildetekst_no": "Arrangørplakat for Stille Lys med Jan Gunnar Hoff og Jørn Hoel.",
+  "bildetekst_en": "Organizer poster for Stille Lys with Jan Gunnar Hoff and Jørn Hoel.",
   "kilde_navn": "Tromsø Kulturhus",
   "kilde_url": "https://kulturhuset.tr.no/arrangement/jan-gunnar-hoff-stille-lys/",
   "status": "publisert"
