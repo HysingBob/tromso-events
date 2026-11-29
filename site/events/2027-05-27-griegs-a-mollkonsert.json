@@ -1,0 +1,26 @@
+{
+  "id": "2027-05-27-griegs-a-mollkonsert",
+  "start": "2027-05-27T19:00",
+  "sted": "Kulturhuset i Tromsø (hovedscenen)",
+  "sted_kort": "Kulturhuset",
+  "kategori": [
+    "Konsert"
+  ],
+  "gratis": false,
+  "no": {
+    "tittel": "Griegs a-mollkonsert",
+    "ingress": "Arktisk Filharmoni spiller Griegs klaverkonsert i a-moll på Hovedscenen.",
+    "tekst": "Arktisk Filharmoni framfører Edvard Griegs klaverkonsert i a-moll i Tromsø Kulturhus, Hovedscenen, torsdag 27. mai 2027 kl. 19.00. Dirigent: Julie Røssland. Solist: Håvard Gimse."
+  },
+  "en": {
+    "title": "Grieg's Piano Concerto in A minor",
+    "lead": "The Arctic Philharmonic performs Grieg's Piano Concerto in A minor at the Main Stage.",
+    "text": "The Arctic Philharmonic performs Edvard Grieg's Piano Concerto in A minor at Tromsø Kulturhus, Hovedscenen, on Thursday 27 May 2027 at 19:00. Conductor: Julie Røssland. Soloist: Håvard Gimse."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-AF-var-7-scaled.jpg",
+  "bildetekst_no": "Plakat for konserten: Arktisk Filharmoni, dirigent Julie Røssland, solist Håvard Gimse.",
+  "bildetekst_en": "Concert poster: Arctic Philharmonic, conductor Julie Røssland, soloist Håvard Gimse.",
+  "kilde_navn": "Kulturhuset i Tromsø",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/griegs-a-mollkonsert/",
+  "status": "publisert"
+}

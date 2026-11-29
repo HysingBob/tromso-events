@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-03-violent-night",
+  "start": "2026-12-03T18:00",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "15 år",
+  "gratis": false,
+  "no": {
+    "tittel": "Violent Night",
+    "ingress": "En gruppe kjeltringer holder en familie som gisler under et innbrudd på julaften, men julenissen dukker opp.",
+    "tekst": "Den utslitte julenissen må beskytte familien mot banden. Filmen har 15-årsgrense for blodige og nærgående volds- og drapsskildringer.\n\nVisning 3. desember kl. 18.00 i Sal 3. Ordinærbilletten koster 165 kr."
+  },
+  "en": {
+    "title": "Violent Night",
+    "lead": "A gang holds a family hostage during a Christmas Eve break-in, but Santa Claus turns up.",
+    "text": "The exhausted Santa must protect the family from the gang. The film has a 15 age rating for bloody and graphic violence.\n\nScreening on 3 December at 18:00 in Hall 3. An ordinary ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/1663271447319?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for Violent Night publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for Violent Night published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/violent-night/497",
+  "status": "venter",
+  "visningstider": [
+    "18:00"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2026-11-26-makosir-tankrommet",
+  "start": "2026-11-26T20:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "kategori": [
+    "Konsert"
+  ],
+  "gratis": false,
+  "no": {
+    "tittel": "Makosir – Tankrommet",
+    "ingress": "Makosir tar med bandet på sin første Norgesturné med debutalbumet «Spill For Galleriet».",
+    "tekst": "Makosir spiller på Bryggeriet Scene torsdag 26. november. Dørene åpner kl. 20.00, og konserten starter kl. 21.00."
+  },
+  "en": {
+    "title": "Makosir – Tankrommet",
+    "lead": "Makosir brings his band on his first Norwegian tour with his debut album “Spill For Galleriet”.",
+    "text": "Makosir performs at Bryggeriet Scene on Thursday 26 November. Doors open at 20:00 and the concert starts at 21:00."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6a9e8b77b0a5cb0564587219/1789985606234/sfg-tourposter-4x5.jpg?format=1500w",
+  "bildetekst_no": "Plakat for Makosirs Spill For Galleriet-turné i 2026.",
+  "bildetekst_en": "Poster for Makosir’s Spill For Galleriet tour in 2026.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/makosir-tankrommet",
+  "status": "venter"
+}

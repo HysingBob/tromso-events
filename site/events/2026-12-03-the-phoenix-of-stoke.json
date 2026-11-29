@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-03-the-phoenix-of-stoke",
+  "start": "2026-12-03T19:30",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "gratis": false,
+  "no": {
+    "tittel": "The Phoenix of Stoke",
+    "ingress": "Skikjørerne Cody Townsend og Nikolai Schirmer prøver å bestige og kjøre ned The Wizard i Alaskas Tordrillofjell.",
+    "tekst": "Aurora omtaler visningen som en førpremiere med regissør Nikolai Schirmer til stede. Filmen handler om vennskap, klima, risiko og kjærlighet til fjellet.\n\nVisning 3. desember kl. 19.30 i Sal 1. Ordinærbilletten koster 165 kr."
+  },
+  "en": {
+    "title": "The Phoenix of Stoke",
+    "lead": "Skiers Cody Townsend and Nikolai Schirmer attempt to climb and ski down The Wizard in Alaska’s Tordrillo Mountains.",
+    "text": "Aurora describes this as a preview screening with director Nikolai Schirmer attending. The film is about friendship, climate, risk and a love of the mountains.\n\nScreening on 3 December at 19:30 in Hall 1. An ordinary ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/1793806878522-blob?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for The Phoenix of Stoke publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for The Phoenix of Stoke published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/the-phoenix-of-stoke/1727",
+  "status": "venter",
+  "visningstider": [
+    "19:30"
+  ]
+}

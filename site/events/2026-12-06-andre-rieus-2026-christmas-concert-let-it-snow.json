@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-06-andre-rieus-2026-christmas-concert-let-it-snow",
+  "start": "2026-12-06T14:30",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "195 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "Ikke sensurert",
+  "gratis": false,
+  "no": {
+    "tittel": "André Rieu’s 2026 Christmas Concert: Let It Snow",
+    "ingress": "André Rieus julekonsert vises på kino. Aurora har ennå ikke publisert en filmbeskrivelse.",
+    "tekst": "Visningen er oppført som utekstet med original tale.\n\nVisning 6. desember kl. 14.30 i Sal 5. Ordinærbilletten koster 195 kr."
+  },
+  "en": {
+    "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
+    "lead": "André Rieu’s Christmas concert is shown in cinemas. Aurora has not yet published a film description.",
+    "text": "The screening is listed as un-subtitled with original audio.\n\nScreening on 6 December at 14:30 in Hall 5. An ordinary ticket costs NOK 195."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/andre-rieus-2026-christmas-concert-let-it-snow-9690/poster/1795175307535?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for André Rieu’s julekonsert publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for André Rieu’s Christmas concert published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/andre-rieus-2026-christmas-concert-let-it-snow/1734",
+  "status": "venter",
+  "visningstider": [
+    "14:30"
+  ]
+}

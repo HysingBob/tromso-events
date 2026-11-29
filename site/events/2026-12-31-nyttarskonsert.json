@@ -2,6 +2,7 @@
   "id": "2026-12-31-nyttarskonsert",
   "start": "2026-12-31T21:00",
   "sted": "Ishavskatedralen",
+  "sted_kort": "Ishavskatedralen",
   "adresse": "Hans Nilsens vei 41, 9020 Tromsdalen",
   "pris": "350 kr (inkl. 25 kr gebyr)",
   "gratis": false,

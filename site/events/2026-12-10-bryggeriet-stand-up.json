@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-10-bryggeriet-stand-up",
+  "start": "2026-12-10T19:00",
+  "sted": "Bryggeriet Scene, Tønna",
+  "sted_kort": "Bryggeriet",
+  "kategori": [
+    "Scene"
+  ],
+  "gratis": false,
+  "pris": "120,-",
+  "no": {
+    "tittel": "Bryggeriet Stand Up",
+    "ingress": "Standup på Tønna: seks komikere, dørene kl. 18.00, show kl. 19.00.",
+    "tekst": "Bryggeriet Stand Up er tilbake på Tønna på Bryggeriet Scene torsdag 10. desember 2026. På scenen: Preben Møller-Olsen, Jon Hauge, Ani Jane, Helge Sandbakken, Lucas Müller og Dan Fallu. Dørene åpner kl. 18.00, showstart kl. 19.00. Billetter på bryggerietscene.no eller i døra."
+  },
+  "en": {
+    "title": "Bryggeriet Stand Up",
+    "lead": "Stand-up at Tønna: six comedians, doors at 18:00, show at 19:00.",
+    "text": "Bryggeriet Stand Up returns to Tønna at Bryggeriet Scene on Thursday 10 December 2026. On stage: Preben Møller-Olsen, Jon Hauge, Ani Jane, Helge Sandbakken, Lucas Müller and Dan Fallu. Doors open at 18:00, show starts at 19:00. Tickets at bryggerietscene.no or at the door."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6b05b5e428008d761b03ad83/1795536729461/Bryggeriet+Scene%3B+eksempler+%282048+x+1152+px%29+%284%29.png?format=1500w",
+  "bildetekst_no": "Plakat for Bryggeriet Stand Up med dato, tider, pris og listen over komikerne.",
+  "bildetekst_en": "Poster for Bryggeriet Stand Up with date, times, price and the line-up of comedians.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/bryggeriet-stand-up-2",
+  "status": "publisert"
+}

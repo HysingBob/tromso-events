@@ -3,6 +3,7 @@
   "start": "2026-11-26T20:00",
   "slutt": "2026-11-26T22:00",
   "sted": "FINT Kafé & Bar",
+  "sted_kort": "FINT Kafé & Bar",
   "adresse": "Skippergata 1c, 9007 Tromsø",
   "pris": "249 kr (inkl. tjenestegebyr)",
   "gratis": false,

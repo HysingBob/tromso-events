@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-04-morrarave",
+  "start": "2026-12-04T06:15",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "gratis": false,
+  "no": {
+    "tittel": "Morrarave",
+    "ingress": "Start dagen med løpetur og rave på Bryggeriet Scene.",
+    "tekst": "Morrarave på Bryggeriet Scene fredag 4. desember 2026: Løpetur ledet av ArcticMorraRave kl. 06.15–07.00 (oppmøte på Bryggeriet Scene), deretter rave med DJ Robin Rabaldr kl. 07.00–09.30. Bli med på løping og rave, eller kom kun for å danse før jobb eller studie."
+  },
+  "en": {
+    "title": "Morrarave",
+    "lead": "Start the day with a morning run and a rave at Bryggeriet Scene.",
+    "text": "Morrarave at Bryggeriet Scene on Friday 4 December 2026: a run led by ArcticMorraRave from 06:15 to 07:00 (meet at Bryggeriet Scene), followed by a rave with DJ Robin Rabaldr from 07:00 to 09:30. Join the run and the rave, or just come to dance before work or studies."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6b0857dbd9487124ed9ecdc4/1795709433883/Ticketmaster+header+st%C3%B8rrelse++%2812%29.png?format=1500w",
+  "bildetekst_no": "Plakat for Morrarave med løpetur og rave på programmet, ved siden av et festfoto fra klubben.",
+  "bildetekst_en": "Poster for Morrarave listing the morning run and rave, next to a party photo from the club.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/morrarave",
+  "status": "publisert"
+}

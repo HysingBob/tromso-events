@@ -3,6 +3,7 @@
   "start": "2026-12-05T18:00",
   "slutt": "2026-12-05T19:30",
   "sted": "Rådstua Teaterhus",
+  "sted_kort": "Rådstua",
   "pris": "Voksen 320 kr; barn 80 kr",
   "gratis": false,
   "kategori": [

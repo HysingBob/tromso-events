@@ -1,24 +1,26 @@
 {
   "id": "2026-12-04-julerocken-2026",
   "start": "2026-12-04T19:00",
-  "slutt": "2026-12-05T00:00",
-  "sted": "Hovedscenen, Bryggeriet Scene",
-  "kategori": ["Konsert"],
+  "sted": "Bryggeriet Scene – Hovedscenen",
+  "sted_kort": "Bryggeriet",
+  "kategori": [
+    "Konsert"
+  ],
+  "gratis": false,
   "no": {
     "tittel": "Julerocken 2026",
-    "ingress": "Fire tribute-band sørger for førjulsrock på Hovedscenen.",
-    "tekst": "Bryggeriet Scene presenterer Julerocken fredag 4. desember. På programmet står Rævva Rockers, Run 2 U – A Bryan Adams Tribute, Alanis Morissette – Jagged Little Tribute og Allsang Over Grensa."
+    "ingress": "Fire tribute-band samles på Hovedscenen til førjulsrock.",
+    "tekst": "Julerocken 2026 samler Rævva Rockers, Run 2 U – A Bryan Adams Tribute, Alanis Morissette – Jagged Little Tribute og Allsang Over Grensa på Bryggeriet Scene fredag 4. desember kl. 19.00."
   },
   "en": {
     "title": "Julerocken 2026",
-    "lead": "Four tribute bands bring a pre-Christmas rock night to the main stage.",
-    "text": "Bryggeriet Scene presents Julerocken on Friday 4 December. The line-up features Rævva Rockers, Run 2 U – A Bryan Adams Tribute, Alanis Morissette – Jagged Little Tribute and Allsang Over Grensa."
+    "lead": "Four tribute acts come together for a pre-Christmas rock concert on the Main Stage.",
+    "text": "Julerocken 2026 brings Rævva Rockers, Run 2 U – A Bryan Adams Tribute, Alanis Morissette – Jagged Little Tribute and Allsang Over Grensa to Bryggeriet Scene on Friday 4 December at 19:00."
   },
-  "bilde": "https://images.squarespace-cdn.com/content/v1/695e1c1ed7d5e07497286289/0a98359d-dfba-4855-9c30-22b202763038/bryggeriet-scene.png?format=1500w",
-  "bildetekst_no": "Arrangementsbilde fra Bryggeriet Scene.",
-  "bildetekst_en": "Event image from Bryggeriet Scene.",
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6abd476c43401f4b039b32f2/1795005800688/Ticketmaster+header+st%C3%B8rrelse++%288%29.png?format=1500w",
+  "bildetekst_no": "Arrangementsplakat for Julerocken 2026 med fire tribute-band.",
+  "bildetekst_en": "Event poster for Julerocken 2026 featuring four tribute acts.",
   "kilde_navn": "Bryggeriet Scene",
   "kilde_url": "https://www.bryggerietscene.no/program2/julerocken-2026",
-  "status": "publisert",
-  "gratis": false
+  "status": "publisert"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-05-violent-night-2",
+  "start": "2026-12-05T21:20",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "15 år",
+  "gratis": false,
+  "no": {
+    "tittel": "Violent Night 2",
+    "ingress": "Julenissen blir strandet på et kjøpesenter i New Jersey på julaften etter å ha havnet på årets slemme-liste.",
+    "tekst": "Da en mafiaboss truer julefreden, må nissen ta saken i egne hender. Filmen har 15-årsgrense for ekstrem vold.\n\nVisning 5. desember kl. 21.20 i Sal 1. Ordinærbilletten koster 165 kr."
+  },
+  "en": {
+    "title": "Violent Night 2",
+    "lead": "Santa is stranded at a New Jersey mall on Christmas Eve after landing on the year’s naughty list.",
+    "text": "When a crime boss threatens the holiday, Santa takes matters into his own hands. The film has a 15 age rating for extreme violence.\n\nScreening on 5 December at 21:20 in Hall 1. An ordinary ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/violent-night-2-9373/poster/1793020522876?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for Violent Night 2 publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for Violent Night 2 published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/violent-night-2/1569",
+  "status": "venter",
+  "visningstider": [
+    "21:20"
+  ]
+}

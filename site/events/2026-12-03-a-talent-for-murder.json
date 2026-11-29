@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-03-a-talent-for-murder",
+  "start": "2026-12-03T14:00",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "12 år",
+  "gratis": false,
+  "no": {
+    "tittel": "A talent for murder",
+    "ingress": "En ung mann reiser til Sveits for å overtale krimforfatteren Patricia Highsmith til å skrive en siste bok om Tom Ripley.",
+    "tekst": "Patricia Highsmith spilles av Helen Mirren i filmen, som er basert på et teaterstykke av Joanna Murray-Smith. Visningen har 12-årsgrense.\n\nVisning 3. desember kl. 14.00 i Sal 3. Ordinærbilletten koster 165 kr."
+  },
+  "en": {
+    "title": "A talent for murder",
+    "lead": "A young man travels to Switzerland to persuade crime writer Patricia Highsmith to write one last book about Tom Ripley.",
+    "text": "Patricia Highsmith is played by Helen Mirren. The film is based on a play by Joanna Murray-Smith and has a 12 age rating.\n\nScreening on 3 December at 14:00 in Hall 3. An ordinary ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/a-talent-for-murder-9599/poster/1794820507652?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for A talent for murder publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for A talent for murder published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/a-talent-for-murder/1719",
+  "status": "venter",
+  "visningstider": [
+    "14:00"
+  ]
+}

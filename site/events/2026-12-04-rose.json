@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-rose",
+  "start": "2026-12-04T14:30",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "12 år",
+  "gratis": false,
+  "no": {
+    "tittel": "Rose",
+    "ingress": "Kort tid etter trettiårskrigen kommer soldaten Rose til en protestantisk landsby og gjør krav på en forlatt gård.",
+    "tekst": "Landsbyen møter den nye innbyggeren med mistenksomhet. Rose forsøker å finne trygghet og et hjem, samtidig som identiteten hennes er skjult. Filmen har 12-årsgrense.\n\nVisning 4. desember kl. 14.30 i Sal 3. Ordinærbilletten koster 165 kr."
+  },
+  "en": {
+    "title": "Rose",
+    "lead": "Shortly after the Thirty Years’ War, the soldier Rose arrives in a Protestant village and claims an abandoned estate.",
+    "text": "The villagers meet the newcomer with suspicion. Rose seeks safety and a home while concealing her identity. The film has a 12 age rating.\n\nScreening on 4 December at 14:30 in Hall 3. An ordinary ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/rose-9485/poster/1792228510116?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for Rose publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for Rose published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/rose/1626",
+  "status": "venter",
+  "visningstider": [
+    "14:30"
+  ]
+}
