@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-13-cheza-dansestudio-new-era-0231b1",
+  "start": "2026-12-13T18:00",
+  "slutt": "2026-12-13T20:00",
+  "sted": "Kulturhuset i Tromsø, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "kategori": [
+    "Scene"
+  ],
+  "gratis": false,
+  "pris": "245 kr (185 kr for barn under 16 år)",
+  "no": {
+    "tittel": "Cheza Dansestudio – New Era",
+    "ingress": "Cheza Dansestudio viser fram resultatet av høstens dansearbeid i en forestilling på Kulturhuset.",
+    "tekst": "Cheza Dansestudio markerer en ny æra med sin første forestilling etter et fullt semester i nye lokaler og under ny logo. Instruktørene og danserne har arbeidet gjennom høsten med forestillingen.\n\nForestillingen er søndag 13. desember kl. 18.00 på Hovedscenen i Kulturhuset i Tromsø. Den varer i to timer. Billetter koster 245 kroner, og barn under 16 år betaler 185 kroner. Arrangementet er alkoholfritt og har fri aldersgrense."
+  },
+  "en": {
+    "title": "Cheza Dance Studio – New Era",
+    "lead": "Cheza Dance Studio presents the result of its autumn dance work in a performance at Kulturhuset.",
+    "text": "Cheza Dance Studio marks a new era with its first performance after a full semester in new premises and under a new logo. The instructors and dancers have worked throughout the autumn on the show.\n\nThe performance is on Sunday 13 December at 18:00 on the Main Stage at Kulturhuset in Tromsø. It lasts two hours. Tickets cost NOK 245, or NOK 185 for children under 16. The event is alcohol-free and has no age limit."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/Digital-Plakat-liggende-1360-x-768-Cheza-jul-26.jpg",
+  "bildetekst_no": "Arrangørens bilde for Cheza Dansestudio – New Era.",
+  "bildetekst_en": "Organizer image for Cheza Dance Studio – New Era.",
+  "kilde_navn": "KulturHuset Tromsø",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/cheza-dansestudio-new-era/",
+  "status": "publisert"
+}
