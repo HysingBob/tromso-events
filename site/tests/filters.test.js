@@ -91,6 +91,28 @@ test('alle fem kategoriar får knapp sjølv utan arrangement i kategorien', () =
   assert.match(front, /data-free-filter="/);
 });
 
+// Datofilter (Bob 2026-12-02): kalenderknapp + popover med datoveljar i
+// filterklynga, føre flaggknappen; vald dato blir chip via filters.js.
+test('framsida har kalenderknapp med datoveljar-popover i filterklynga', () => {
+  const front = html('no/');
+  const en = html('en/');
+  for (const [page, word] of [[front,'Dato'],[en,'Date']]) {
+    assert.match(page, /data-date-filter/, 'kalenderknapp manglar');
+    assert.match(page, /data-date-pop/, 'popover manglar');
+    assert.match(page, /type="date"[^>]*data-date-input/, 'datoveljar manglar');
+    assert.match(page, /data-date-clear/, 'fjern-knapp manglar');
+    assert.match(page, new RegExp(`aria-label="${word}"`), 'popover manglar språkleg merkelapp');
+    // Kalenderknappen står i klynga, og flaggknappen framleis sist.
+    const cluster = page.match(/filter-cluster[^>]*>([\s\S]*?)<p class="filter-foot/)[1];
+    assert.ok(cluster.indexOf('data-date-filter') < cluster.indexOf('lang-flag'), 'flagget skal stå etter kalenderknappen');
+  }
+  const css = fs.readFileSync(path.join(root, 'design', 'style-v8.css'), 'utf8');
+  assert.ok(css.includes('.date-pop{position:absolute'), 'popover-posisjonering manglar');
+  assert.ok(css.includes('color-scheme:dark'), 'datoveljaren skal ha mørkt fargeskjema');
+  assert.ok(css.includes('.date-pop[hidden]{display:none}'), 'hidden-relé manglar for popover');
+});
+
+
 test('Annet-knappen viser TIL-kampene som er publisert i kategorien', () => {
   const list = html('no/hva-skjer/');
   const publishedSports = raw().filter(e => e.status === 'publisert' && e.kategori.includes('Annet'));

@@ -70,8 +70,21 @@ function chipCluster(lang) {
   ];
   return chips.map(i=>`<button type="button" ${i.attr}="${esc(i.key)}"${i.klass?` class="${i.klass}"`:''} aria-pressed="false">${esc(i.label)}</button>`).join('');
 }
-function filters(lang) {
-  return `<section class="filter-area" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}"><div class="category-controls filter-cluster js-only" role="group" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}">${chipCluster(lang)}</div><p class="filter-foot js-only"><button type="button" class="filter-reset" data-filter-reset>${tr(lang,'Nullstill','Reset')}</button></p><p class="nojs-note"><noscript>${tr(lang,'Alle kommende arrangementer vises. Aktiver JavaScript for å filtrere.','All upcoming events are shown. Enable JavaScript to filter.')}</noscript></p></section>`;
+/* Datofilter (Bob 2026-12-02): kalenderknapp sist i klynga (føre flagget,
+   som shell() settar inn etter denne). Opnar ein liten popover med native
+   datoveljar; vald dato dukkar opp som eig chip (set inn av filters.js).
+   Kalenderikonet er innebygd SVG i currentColor — same teknikk som flagga. */
+function calendarIcon() {
+  return `<svg class="date-ico" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="12" height="11"></rect><path d="M2 6.5h12M5 1.5v3M11 1.5v3"></path></svg>`;
+}
+function dateFilter(lang,upcoming=[]) {
+  const label=tr(lang,'Dato','Date');
+  const maxDate=upcoming.reduce((m,e)=>{const d=(e.slutt||e.start).slice(0,10);return d>m?d:m;},'0000-00-00');
+  const minDate=new Date().toLocaleDateString('sv-SE');
+  return `<span class="date-wrap"><button type="button" class="chip-date" data-date-filter aria-expanded="false" aria-haspopup="dialog" aria-controls="date-pop" aria-pressed="false">${calendarIcon()}<span>${esc(label)}</span></button><div class="date-pop" id="date-pop" data-date-pop role="dialog" aria-label="${esc(label)}" hidden><label class="date-pop-label" for="date-input">${esc(label)}</label><input type="date" id="date-input" data-date-input${maxDate>'0000-00-00'?` min="${minDate}" max="${maxDate}"`:''}><button type="button" class="date-pop-clear" data-date-clear>${tr(lang,'Fjern','Clear')}</button></div></span>`;
+}
+function filters(lang,upcoming=[]) {
+  return `<section class="filter-area" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}"><div class="category-controls filter-cluster js-only" role="group" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}">${chipCluster(lang)}${dateFilter(lang,upcoming)}</div><p class="filter-foot js-only"><button type="button" class="filter-reset" data-filter-reset>${tr(lang,'Nullstill','Reset')}</button></p><p class="nojs-note"><noscript>${tr(lang,'Alle kommende arrangementer vises. Aktiver JavaScript for å filtrere.','All upcoming events are shown. Enable JavaScript to filter.')}</noscript></p></section>`;
 }
 function dayGroups(list,lang) {
   const byDay=new Map();
@@ -90,7 +103,7 @@ function listing(lang,upcoming,now=new Date(),category=null) {
   const groups=dayGroups(list,lang).map(g=>`<section class="day-group" data-day="${g.key}"><div class="event-grid">${g.items.map(e=>card(e,lang,now)).join('')}</div></section>`).join('');
   const head=front?'':`<div class="page-heading"><h1>${esc(heading)}</h1><p>${intro}</p></div>`;
   const body=`${head}<section class="results" aria-label="${tr(lang,'Kommende arrangementer','Upcoming events')}"><div data-filter-list>${groups}</div><div class="empty-state" data-empty ${list.length?'hidden':''}><img class="empty-art" src="/assets/quiet-waters.webp" alt="" width="600" height="400"><h3>${tr(lang,'Stille i farvannet akkurat nå','Quiet waters for now')}</h3><p>${tr(lang,'Prøv en annen dag eller kategori.','Try another date or category.')}</p></div></section>`;
-  return shell(lang,heading,body,category?catUrl(category,lang==='no'?'en':'no'):root(lang==='no'?'en':'no'),filters(lang),'page-front');
+  return shell(lang,heading,body,category?catUrl(category,lang==='no'?'en':'no'):root(lang==='no'?'en':'no'),filters(lang,upcoming),'page-front');
 }
 function fact(label,value){return value?`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`:'';}
 function eventPage(lang,e,all,now=new Date()) {
