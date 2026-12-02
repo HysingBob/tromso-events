@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-love-actually",
+  "start": "2026-12-09T18:00",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr ordinær; 145 kr honnør og barn",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Film"
+  ],
+  "no": {
+    "tittel": "Love Actually",
+    "ingress": "En julekomedie om kjærlighet og relasjoner i London, vist i Aurora Kino Fokus.",
+    "tekst": "I London flettes flere historier om kjærlighet og forhold sammen i ukene før jul. Blant dem er en statsminister som forelsker seg i en medarbeider, en forfatter som søker en ny start, og mennesker som forsøker å finne tilbake til hverandre.\n\nFilmen vises onsdag 9. desember kl. 18.00 i Sal 5 på Aurora Kino Fokus. Ordinærbillett koster 165 kroner. Honnør- og barnebillett koster 145 kroner."
+  },
+  "en": {
+    "title": "Love Actually",
+    "lead": "A Christmas comedy about love and relationships in London, screening at Aurora Kino Fokus.",
+    "text": "Several stories of love and relationships intertwine in London in the weeks before Christmas. They include a prime minister who falls for a colleague, a writer looking for a fresh start, and people trying to find their way back to one another.\n\nThe film screens on Wednesday 9 December at 18:00 in Screen 5 at Aurora Kino Fokus. A standard ticket costs NOK 165. Tickets for seniors and children cost NOK 145."
+  },
+  "bilde": "https://images.filmgrail.com/1670583754045?optimizer=image&width=1200&optimizer=image&width=1200",
+  "bildetekst_no": "Bakgrunnsbilde fra Aurora Kino Fokus sin filmside for Love Actually.",
+  "bildetekst_en": "Backdrop image from Aurora Kino Fokus's Love Actually film page.",
+  "kilde_navn": "Aurora Kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/love-actually/182",
+  "status": "publisert"
+}
