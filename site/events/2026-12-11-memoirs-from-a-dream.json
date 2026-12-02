@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-11-memoirs-from-a-dream",
+  "start": "2026-12-11T18:30",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "9 år",
+  "gratis": false,
+  "no": {
+    "tittel": "Memoirs from a dream",
+    "ingress": "En dokumentar om Hangface, rockebandet fra Arktis som ble løftet frem som et mulig internasjonalt navn før drømmen brast.",
+    "tekst": "Filmen forteller historien gjennom tidligere usett opptak og følger bandets møte med ambisjoner, vennskap og prisen for å jakte på suksess.\n\nVisningen er fredag 11. desember kl. 18.30 i Sal 2, med original tale og engelske undertekster. Aldersgrensen er 9 år; barn ned til 6 år kan se filmen sammen med voksne. Billettpris kunne ikke verifiseres fordi billettsiden ga en credential-feil."
+  },
+  "en": {
+    "title": "Memoirs from a dream",
+    "lead": "A documentary about Hangface, the Arctic rock band that was presented as a possible international success before the dream fell apart.",
+    "text": "Using previously unseen footage, the film follows the band’s ambitions, friendships and the cost of pursuing success.\n\nThe screening is on Friday 11 December at 18:30 in Hall 2, with original audio and English subtitles. The age rating is 9; children as young as 6 may attend with an adult. The ticket price could not be verified because the ticket page returned a credential error."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/memoirs-from-a-dream-8520/poster/1794165356510?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for Memoirs from a dream publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for Memoirs from a dream published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/memoirs-from-a-dream/1731",
+  "status": "publisert",
+  "visningstider": [
+    "18:30"
+  ]
+}
