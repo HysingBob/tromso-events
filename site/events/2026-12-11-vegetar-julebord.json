@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-11-vegetar-julebord",
+  "start": "2026-12-11T16:00",
+  "slutt": "2026-12-11T20:00",
+  "sted": "Fellesskapet Hagen",
+  "sted_kort": "Hagen",
+  "adresse": "Storgata 132A, Tromsø",
+  "kategori": [
+    "Annet"
+  ],
+  "gratis": false,
+  "pris": "440 kr (380 kr for studenter, honnør og uføre)",
+  "no": {
+    "tittel": "Vegetar Julebord",
+    "ingress": "Vegetarisk julemiddag på Hagen, med konsert etter maten.",
+    "tekst": "Fellesskapet Hagen inviterer til vegetarisk julemiddag fredag 11. desember kl. 16.00–20.00. Menyen byr på nøttestek, juletilbehør og riskrem til dessert. Maten lages uten kjøtt, fisk og egg; det finnes også veganske alternativer. Etter middagen spiller Arctic Foxes.\n\nSted: Hagen, Storgata 132A. Billettene koster 440 kroner for voksne og 380 kroner for studenter, honnør og uføre."
+  },
+  "en": {
+    "title": "Vegetarian Christmas Dinner",
+    "lead": "A vegetarian Christmas dinner at Hagen, followed by a concert.",
+    "text": "Fellesskapet Hagen invites you to a vegetarian Christmas dinner on Friday 11 December, 16:00–20:00. The menu includes a nut roast, traditional sides and rice cream dessert. The food is made without meat, fish or eggs, and vegan options are available. Arctic Foxes will perform after dinner.\n\nVenue: Hagen, Storgata 132A. Tickets cost NOK 440 for adults and NOK 380 for students, seniors and people receiving disability benefits."
+  },
+  "bilde": "https://hagentromso.no/web/image/2598-9d8a3634/Event%20%27Vegetar%20Julebord%27%20cover%20image.webp",
+  "bildetekst_no": "Arrangørens bilde for Vegetar Julebord.",
+  "bildetekst_en": "Organizer image for the Vegetarian Christmas Dinner.",
+  "kilde_navn": "Fellesskapet Hagen",
+  "kilde_url": "https://www.hagentromso.no/event/vegetar-julebord-14",
+  "status": "publisert"
+}
