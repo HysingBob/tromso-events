@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-08-riksteatret-apestjernen",
+  "start": "2026-12-08T17:00",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "pris": "320 kr; gruppepris fra 263 kr ved minst fire personer",
+  "kategori": [
+    "Scene"
+  ],
+  "malgruppe": [
+    "Familie"
+  ],
+  "gratis": false,
+  "no": {
+    "tittel": "Riksteatret: Apestjernen",
+    "ingress": "En varm og leken familieforestilling om ni år gamle Jonna og gorillaen som vil bli mammaen hennes.",
+    "tekst": "Jonna har alltid ønsket seg en mamma. En dag kommer en gorilla til barnehjemmet for å adoptere henne. Jonna lurer på hvordan det vil være å ha en stor, rufsete gorilla som mamma.\n\nForestillingen passer for barn fra 5 til 9 år med familie og venner. Den varer i to timer inkludert pause.\n\nTirsdag 8. desember kl. 17.00 på Tromsø Kulturhus, Hovedscenen. Ordinær billettpris er 320 kroner; grupper på minst fire får billetter fra 263 kroner."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/05/Digital-Plakat-liggende-1360-x-768-RT-Apestjernen-2.jpg",
+  "bildetekst_no": "Plakat for Riksteatrets Apestjernen.",
+  "kilde_navn": "Riksteatret / Kulturhuset",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/riksteatret-apestjernen/",
+  "status": "publisert"
+}

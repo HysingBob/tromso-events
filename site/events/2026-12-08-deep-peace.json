@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-08-deep-peace",
+  "start": "2026-12-08T18:00",
+  "slutt": "2026-12-08T19:00",
+  "sted": "Fellesskapet Hagen, Storgata 132A",
+  "sted_kort": "Hagen",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "gratis": true,
+  "no": {
+    "tittel": "Deep Peace",
+    "ingress": "Gratis meditasjon og avspenning på Hagen.",
+    "tekst": "En gratis stund for meditasjon og avspenning på Hagen.\n\nTirsdag 8. desember kl. 18.00 på Hagen, Storgata 132A."
+  },
+  "bilde": "https://hagentromso.no/web/image/1552-61302b4e/Event%20%27Deep%20Peace%27%20cover%20image.webp",
+  "bildetekst_no": "Arrangørens bilde for Deep Peace.",
+  "kilde_navn": "Fellesskapet Hagen",
+  "kilde_url": "https://www.hagentromso.no/event/deep-peace-1",
+  "status": "publisert"
+}
