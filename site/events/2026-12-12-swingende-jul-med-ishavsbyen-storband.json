@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-12-swingende-jul-med-ishavsbyen-storband",
+  "start": "2026-12-12T13:00",
+  "sted": "Tromsø Kulturhus, Forum",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "250 kr (barn under 12 år gratis)",
+  "gratis": false,
+  "aldersgrense": "Alle aldre",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Swingende Jul med Ishavsbyen Storband",
+    "ingress": "Ishavsbyen Storband byr på swingende førjulsmusikk i Kulturhusets foajé.",
+    "tekst": "Ishavsbyen Storband inviterer til sin tradisjonsrike formiddagskonsert før jul. I Kulturhusets foajé blir det swing fra blåsere og komp, med vokalister som krydrer programmet. Bandet spiller kjente julesanger og andre låter fra jazzrepertoaret.\n\nBilletten koster 250 kroner. Barn under 12 år går gratis."
+  },
+  "en": {
+    "title": "Swinging Christmas with Ishavsbyen Big Band",
+    "lead": "Ishavsbyen Big Band brings a swinging pre-Christmas concert to Kulturhuset.",
+    "text": "Ishavsbyen Big Band invites you to its traditional daytime concert before Christmas. In Kulturhuset’s foyer, brass and rhythm section set the swing in motion, joined by vocalists. The programme includes well-known Christmas songs and other pieces from the band’s jazz repertoire.\n\nTickets cost NOK 250. Children under 12 enter free."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/Digital-Plakat-liggende-1360-x-768-Swingende-Jul-med-Ishavsbyen-Storband.jpg",
+  "bildetekst_no": "Arrangørplakat for Swingende Jul med Ishavsbyen Storband.",
+  "bildetekst_en": "Organizer poster for Swinging Christmas with Ishavsbyen Big Band.",
+  "kilde_navn": "Tromsø Kulturhus",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/swingende-jul-med-ishavsbyen-storband/",
+  "status": "publisert"
+}
