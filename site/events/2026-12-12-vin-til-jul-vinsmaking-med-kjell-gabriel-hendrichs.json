@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-12-vin-til-jul-vinsmaking-med-kjell-gabriel-hendrichs",
+  "start": "2026-12-12T16:00",
+  "visningstider": [
+    "16:00",
+    "19:00"
+  ],
+  "sted": "Tromsø KulturHuset, lillescenen",
+  "sted_kort": "KulturHuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "gratis": false,
+  "pris": "663 kr",
+  "no": {
+    "tittel": "Vin til jul – vinsmaking med Kjell-Gabriel Hendrichs",
+    "ingress": "Kjell-Gabriel Hendrichs utforsker vin til norske juleretter på Café Sånns vinsmaking.",
+    "tekst": "Hvordan passer vin til ribbe, pinnekjøtt og andre klassiske juleretter? Vinjournalist Kjell-Gabriel Hendrichs deler kunnskap og forslag til kombinasjoner, fra tradisjonelle valg til noen overraskelser.\n\nVinsmakingen er lørdag 12. desember kl. 16.00 på lillescenen i Tromsø KulturHuset. Billetten koster 663 kroner. Aldersgrense: 18 år."
+  },
+  "en": {
+    "title": "Christmas Wine Tasting with Kjell-Gabriel Hendrichs",
+    "lead": "Kjell-Gabriel Hendrichs explores wines to pair with Norwegian Christmas dishes at this Café Sånn tasting.",
+    "text": "How does wine pair with ribbe, pinnekjøtt and other Norwegian Christmas dishes? Wine journalist Kjell-Gabriel Hendrichs shares his knowledge and pairing ideas, from traditional choices to a few surprises.\n\nThe tasting takes place on Saturday 12 December at 16:00 at the lillescenen venue in Tromsø KulturHuset. Tickets cost NOK 663. Age limit: 18."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/08/Digital-Plakat-liggende-1360-x-768-Vin-til-jul-1.jpg",
+  "bildetekst_no": "Arrangørens bilde for Vin til jul – vinsmaking med Kjell-Gabriel Hendrichs.",
+  "bildetekst_en": "Organizer image for Christmas Wine Tasting with Kjell-Gabriel Hendrichs.",
+  "kilde_navn": "Café Sånn / Tromsø KulturHuset",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/vin-til-jul-vinsmaking-med-kjell-gabriel-hendrichs/",
+  "status": "publisert"
+}
