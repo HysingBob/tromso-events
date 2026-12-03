@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-13-nordlysfestivalen-stormnatt-habaneroz",
+  "start": "2027-02-13T21:00",
+  "slutt": "2027-02-13T22:15",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 480 kr; honnør: 450 kr; under 30 år: 280 kr",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "18 år",
+  "no": {
+    "tittel": "Nordlysfestivalen – Stormnatt – Habaneroz",
+    "ingress": "Habaneroz feirer ti år med plateslipp og urpremiere på konsertforestillingen Stormnatt.",
+    "tekst": "Habaneroz feirer ti år med et nytt verk og et stort lag på scenen. Under Nordlysfestivalen får Stormnatt sin aller første fremføring.\n\nLørdag 13. februar 2027 kl. 21.00–22.15 på Hovedscenen i Tromsø Kulturhus. Dørene åpner kl. 20.30. Ordinærbillett koster 480 kr, honnørbillett 450 kr og billett for personer under 30 år 280 kr. Ledsagerbillett koster 0 kr mot gyldig ledsagerbevis. Arrangøren oppgir 18 års aldersgrense; personer under 18 år kan komme sammen med verge over 25 år. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-stormnatt-habaneroz/)."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – Stormnatt – Habaneroz",
+    "lead": "Habaneroz celebrates ten years with the premiere of its concert performance Stormnatt.",
+    "text": "Habaneroz celebrates ten years with a new work and an expanded line-up. Stormnatt receives its world premiere during Nordlysfestivalen.\n\nSaturday 13 February 2027, 21:00–22:15, on the Main Stage at Tromsø Kulturhus. Doors open at 20:30. A standard ticket costs NOK 480, a concession ticket NOK 450 and a ticket for under-30s NOK 280. A companion ticket costs NOK 0 with valid companion documentation. The organiser states an age limit of 18; under-18s may attend with a guardian over 25. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-stormnatt-habaneroz/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/9_16.jpg",
+  "bildetekst_no": "Arrangørbilde for Nordlysfestivalen – Stormnatt – Habaneroz.",
+  "bildetekst_en": "Organizer image for Nordlysfestivalen – Stormnatt – Habaneroz.",
+  "kilde_navn": "Tromsø Kulturhus / Nordlysfestivalen",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-stormnatt-habaneroz/",
+  "status": "publisert"
+}
