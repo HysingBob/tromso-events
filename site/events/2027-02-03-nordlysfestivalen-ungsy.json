@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-03-nordlysfestivalen-ungsy",
+  "start": "2027-02-03T18:00",
+  "slutt": "2027-02-03T19:15",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 330 kr; student/elev/lærling: 150 kr; under 16 år: 130 kr",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "",
+  "no": {
+    "tittel": "Nordlysfestivalen – UngSy",
+    "ingress": "Elever og lærere fra kulturskolen, musikere fra Arktisk Filharmoni, studenter og amatørmusikere møtes i UngSy.",
+    "tekst": "I UngSy står elever og lærere fra kulturskolen, musikere fra Arktisk Filharmoni, studenter fra UiT og Musikkonservatoriet og amatørmusikere sammen på scenen. Konserten varer i 75 minutter.\n\nOnsdag 3. februar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Ordinærbillett koster 330 kr, billett for student, elev eller lærling 150 kr og billett for personer under 16 år 130 kr. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ungsy-2/)."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – UngSy",
+    "lead": "Students and teachers from the municipal music school, musicians from Arktisk Filharmoni, university students and amateur musicians perform together in UngSy.",
+    "text": "UngSy brings together students and teachers from the municipal music school, musicians from Arktisk Filharmoni, students from UiT and the Conservatory of Music, and amateur musicians. The concert lasts 75 minutes.\n\nWednesday 3 February 2027 at 18:00 on the Main Stage at Tromsø Kulturhus. Standard tickets cost NOK 330, tickets for students, pupils and apprentices NOK 150, and tickets for under-16s NOK 130. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ungsy-2/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-NF-UngSY.jpg",
+  "bildetekst_no": "Arrangørplakat for Nordlysfestivalen – UngSy.",
+  "bildetekst_en": "Organizer poster for Nordlysfestivalen – UngSy.",
+  "kilde_navn": "Tromsø Kulturhus / Nordlysfestivalen og Arktisk Filharmoni",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ungsy-2/",
+  "status": "publisert"
+}
