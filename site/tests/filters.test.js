@@ -91,25 +91,29 @@ test('alle fem kategoriar får knapp sjølv utan arrangement i kategorien', () =
   assert.match(front, /data-free-filter="/);
 });
 
-// Datofilter (Bob 2026-12-02): kalenderknapp + popover med datoveljar i
-// filterklynga, føre flaggknappen; vald dato blir chip via filters.js.
-test('framsida har kalenderknapp med datoveljar-popover i filterklynga', () => {
+// Datofilter (Henrik 2026-12-03): kalenderknapp i filterklynga som opnar den
+// native datoveljaren direkte — ingen popover, ingen manuell tasting; vald
+// dato blir chip via filters.js.
+test('framsida har kalenderknapp som opnar datoveljaren direkte', () => {
   const front = html('no/');
   const en = html('en/');
   for (const [page, word] of [[front,'Dato'],[en,'Date']]) {
     assert.match(page, /data-date-filter/, 'kalenderknapp manglar');
-    assert.match(page, /data-date-pop/, 'popover manglar');
-    assert.match(page, /type="date"[^>]*data-date-input/, 'datoveljar manglar');
-    assert.match(page, /data-date-clear/, 'fjern-knapp manglar');
-    assert.match(page, new RegExp(`aria-label="${word}"`), 'popover manglar språkleg merkelapp');
+    assert.match(page, /type="date"[^>]*class="date-native"[^>]*data-date-input/, 'datoveljar manglar');
+    assert.doesNotMatch(page, /data-date-pop/, 'popoveren skal vera borte');
+    assert.doesNotMatch(page, /data-date-clear/, 'fjern-knappen skal vera borte');
+    assert.match(page, new RegExp(`aria-label="${word}"`), 'knappen manglar språkleg merkelapp');
     // Kalenderknappen står i klynga, og flaggknappen framleis sist.
     const cluster = page.match(/filter-cluster[^>]*>([\s\S]*?)<p class="filter-foot/)[1];
     assert.ok(cluster.indexOf('data-date-filter') < cluster.indexOf('lang-flag'), 'flagget skal stå etter kalenderknappen');
   }
+  const js = fs.readFileSync(path.join(root, 'src', 'assets', 'filters.js'), 'utf8');
+  assert.match(js, /showPicker/, 'knappen må opne datoveljaren direkte');
+  assert.doesNotMatch(js, /date-pop/, 'popover-logikk skal vera borte');
   const css = fs.readFileSync(path.join(root, 'design', 'style-v8.css'), 'utf8');
-  assert.ok(css.includes('.date-pop{position:absolute'), 'popover-posisjonering manglar');
+  assert.ok(css.includes('.date-native{position:absolute'), 'usynleg datoveljar manglar');
   assert.ok(css.includes('color-scheme:dark'), 'datoveljaren skal ha mørkt fargeskjema');
-  assert.ok(css.includes('.date-pop[hidden]{display:none}'), 'hidden-relé manglar for popover');
+  assert.doesNotMatch(css, /\.date-pop/, 'popover-CSS skal vera borte');
 });
 
 
