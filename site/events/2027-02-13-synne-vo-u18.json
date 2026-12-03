@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-13-synne-vo-u18",
+  "start": "2027-02-13T18:00",
+  "slutt": "2027-02-13T18:30",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "Storgata 6, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "",
+  "no": {
+    "tittel": "Synne Vo (U18)",
+    "ingress": "Synne Vo setter opp en egen U18-konsert. Dørene åpner kl. 17.00, og konserten starter kl. 18.00. Arrangøren anbefaler barn under 16 år å ha med verge.",
+    "tekst": "Synne Vo setter opp en egen U18-konsert. Dørene åpner kl. 17.00, og konserten starter kl. 18.00. Arrangøren anbefaler barn under 16 år å ha med verge.\n\nLørdag 13. februar 2027 åpner dørene kl. 17.00, og konserten starter kl. 18.00. Arrangementet varer til kl. 18.30 på Bryggeriet Scene. [Les mer hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/synne-vo-u18)."
+  },
+  "en": {
+    "title": "Synne Vo (U18)",
+    "lead": "Synne Vo is putting on a separate U18 concert. Doors open at 17:00 and the show starts at 18:00. The organiser recommends that children under 16 attend with a guardian.",
+    "text": "Synne Vo is putting on a separate U18 concert. Doors open at 17:00 and the show starts at 18:00. The organiser recommends that children under 16 attend with a guardian.\n\nSaturday 13 February 2027, doors open at 17:00 and the show starts at 18:00. The event runs until 18:30 at Bryggeriet Scene. [More information from Bryggeriet Scene](https://www.bryggerietscene.no/program2/synne-vo-u18)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6b0fee65f365cc4bded32e08/1796206507402/synnevo-hervilevaer-local-tromso-4x5.png?format=1500w",
+  "bildetekst_no": "Arrangørbilde for Synne Vo (U18).",
+  "bildetekst_en": "Organizer image for Synne Vo (U18).",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/synne-vo-u18",
+  "status": "publisert"
+}
