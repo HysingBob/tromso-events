@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-13-nordlysfestivalen-trio-oro",
+  "start": "2027-02-13T12:00",
+  "slutt": "2027-02-13T12:40",
+  "sted": "Tromsø Kulturhus, Lillescenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 150 kr; honnør: 140 kr; under 30 år: 100 kr; under 16 år: 50 kr; ledsager: 0 kr",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "Fri aldersgrense",
+  "no": {
+    "tittel": "Nordlysfestivalen – Trio Oro",
+    "ingress": "Trio Oro byr på bulgarsk folkemusikk, norske folketoner og en publikumsmedvirkende trommesolo.",
+    "tekst": "Trio Oro spiller bulgarsk folkemusikk, norske folketoner med improvisasjon, en publikumsmedvirkende trommesolo og en spansk ballade. Trioen har også med en melodi hentet fra et dataspill. Arrangøren anbefaler konserten fra 3 år, og oppgir at arrangementet er alkoholfritt og har fri aldersgrense. Barn under skolealder må ha følge av en voksen eller et eldre søsken over 12 år.\n\nLørdag 13. februar 2027 kl. 12.00–12.40 på Lillescenen i Tromsø Kulturhus. Ordinærbillett koster 150 kr, honnørbillett 140 kr, billett for personer under 30 år 100 kr og billett for barn under 16 år 50 kr. Ledsagerbillett koster 0 kr. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-trio-oro/)."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – Trio Oro",
+    "lead": "Trio Oro brings together Bulgarian folk music, Norwegian folk tunes and an audience-participation drum solo.",
+    "text": "Trio Oro plays Bulgarian folk music, Norwegian folk tunes with improvisation, an audience-participation drum solo and a Spanish ballad. The trio also performs a melody from a video game. The organiser recommends the concert for ages 3 and up and states that it is alcohol-free and has no age restriction. Children below school age must be accompanied by an adult or an older sibling over 12.\n\nSaturday 13 February 2027, 12:00–12:40, at Lillescenen, Tromsø Kulturhus. Standard tickets cost NOK 150, concession tickets NOK 140, tickets for under-30s NOK 100, and tickets for under-16s NOK 50. Companion tickets cost NOK 0. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-trio-oro/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/kulturhuset.jpg",
+  "bildetekst_no": "Arrangørbilde for Nordlysfestivalen – Trio Oro.",
+  "bildetekst_en": "Organizer image for Nordlysfestivalen – Trio Oro.",
+  "kilde_navn": "Tromsø Kulturhus / Nordlysfestivalen",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-trio-oro/",
+  "status": "publisert"
+}
