@@ -1,0 +1,29 @@
+{
+  "id": "2027-02-20-nordlysfestivalen-cuovgamainnas-relaext",
+  "start": "2027-02-20T16:00",
+  "slutt": "2027-02-20T16:30",
+  "sted": "Kulturhuset i Tromsø, Lillescenen",
+  "sted_kort": "Kulturhuset",
+  "pris": "Ordinær: 150 kr; honnør: 130 kr; under 30 år: 100 kr; barn under 16 år: 50 kr; rullestol ordinær: 150 kr; rullestol barn under 16 år: 50 kr; rullestol under 30 år: 100 kr; ledsager: 0 kr",
+  "gratis": false,
+  "aldersgrense": "Fri aldersgrense",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Nordlysfestivalen – Čuovgamáinnas RELÆXT",
+    "ingress": "En hysjfri forestilling for alle, spesielt tilpasset barn, voksne og familier.",
+    "tekst": "Čuovgamáinnas er en forestilling for de aller minste, der joik, bevegelse og lys inviterer publikum inn i vintermørket. RELÆXT-versjonen er åpen for alle og særlig tilpasset barn, voksne og familier som synes det kan være krevende å delta på ordinære forestillinger. Her er det hysjfri sone: publikum kan snakke, le, gråte, tikse og rope, og gå inn og ut av salen underveis.\n\nLørdag 20. februar 2027 kl. 16.00 på Lillescenen ved Kulturhuset i Tromsø. Forestillingen varer i 30 minutter. Fri aldersgrense. Ordinærbillett koster 150 kr, honnørbillett 130 kr, billett for under 30 år 100 kr og billett for barn under 16 år 50 kr. Rullestolbillettene har tilsvarende priser, og ledsagerbilletten koster 0 kr."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – Čuovgamáinnas RELÆXT",
+    "lead": "A relaxed, hush-free performance open to everyone and especially adapted for children, adults and families.",
+    "text": "Čuovgamáinnas is a performance for the youngest audience, where joik, movement and light invite the audience into the winter darkness. The RELÆXT version is open to everyone and especially adapted for children, adults and families who may find ordinary performances challenging. It is a hush-free space: audiences may talk, laugh, cry, tic, call out, and come and go during the performance.\n\nSaturday 20 February 2027 at 16:00 at Lillescenen, Kulturhuset in Tromsø. The performance lasts 30 minutes. There is no age restriction. Standard tickets are NOK 150, pensioner tickets NOK 130, tickets for under-30s NOK 100, and tickets for children under 16 NOK 50. Wheelchair ticket options have the corresponding prices, and a companion ticket costs NOK 0."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Relaext-kulturhuset.jpg",
+  "bildetekst_no": "Arrangørbilde fra Kulturhuset i Tromsø.",
+  "bildetekst_en": "Organizer image from Kulturhuset in Tromsø.",
+  "kilde_navn": "Tromsø Kulturhus",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-cuovgamainnas-relaext/",
+  "status": "publisert"
+}
