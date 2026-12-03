@@ -1,30 +1,29 @@
 {
   "id": "2027-01-14-erik-bye-i-100",
   "start": "2027-01-14T18:00",
-  "slutt": "2027-01-14T20:30",
-  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted": "Kulturhuset i Tromsø, Hovedscenen",
   "sted_kort": "Kulturhuset",
   "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
-  "pris": "Ordinær: 595 kr; student: 330 kr; barn: 330 kr",
+  "pris": "Ordinær: 595 kr; student/barn: 330 kr",
   "gratis": false,
-  "aldersgrense": "18 år",
   "kategori": [
     "Konsert"
   ],
+  "aldersgrense": "18 år",
   "no": {
     "tittel": "Erik Bye i 100!",
-    "ingress": "Håkon Wester og Marianne Bye Granheim hyller Erik Bye med sanger, bilder, filmklipp og historier.",
-    "tekst": "Håkon Wester og Erik Byes barnebarn Marianne Bye Granheim inviterer til en jubileumsforestilling med Erik Byes sanger, bilder, filmklipp og historier. Med seg på scenen har de band, Det Norske Mannskor av 1995 og gjesten Ola Bremnes.\n\nTorsdag 14. januar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Forestillingen varer i 2,5 timer inkludert en pause på 30 minutter. Ordinær billett koster 595 kr; student- og barnebillett koster 330 kr. Aldersgrense 18 år. Personer under 18 år kan komme sammen med verge over 25 år."
+    "ingress": "Håkon Wester og Marianne Bye Granheim inviterer til jubileumsforestilling med Erik Byes sanger, bilder og historier.",
+    "tekst": "Håkon Wester og Erik Byes barnebarn Marianne Bye Granheim leder en stemningsfull jubileumsforestilling der Erik Byes rike sangskatt fremføres sammen med bilder, filmklipp og historier fra hans liv. Med seg på scenen har de band, Det Norske Mannskor av 1995 og kveldens gjest Ola Bremnes.\n\nTorsdag 14. januar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Billettpris ordinær 595 kr, student og barn 330 kr. Aldersgrense 18 år. [Les mer hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/erik-bye-i-100/)."
   },
   "en": {
     "title": "Erik Bye at 100!",
-    "lead": "Håkon Wester and Marianne Bye Granheim celebrate Erik Bye with songs, images, film clips and stories.",
-    "text": "Håkon Wester and Erik Bye’s granddaughter Marianne Bye Granheim present a celebration featuring Erik Bye’s songs, images, film clips and stories. They are joined on stage by a band, Det Norske Mannskor av 1995 and guest Ola Bremnes.\n\nThursday 14 January 2027 at 18:00 on the Main Stage at Tromsø Kulturhus. The performance lasts 2.5 hours, including a 30-minute interval. Standard tickets cost NOK 595; student and child tickets cost NOK 330. Age limit: 18. Under-18s may attend with a guardian over 25."
+    "lead": "Håkon Wester and Marianne Bye Granheim invite you to a tribute concert with Erik Bye's songs, photos and stories.",
+    "text": "Håkon Wester and Erik Bye's granddaughter Marianne Bye Granheim present a warm tribute concert featuring Erik Bye's songs, accompanied by photos, film clips and stories from his remarkable life. The band, Det Norske Mannskor av 1995 and special guest Ola Bremnes join them on stage.\n\nThursday 14 January 2027 at 18:00 at the Main Stage of Tromsø Kulturhus. Ticket prices: standard NOK 595, student/child NOK 330. Age limit 18. [More information from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/erik-bye-i-100/)."
   },
   "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/04/Digital-Plakat-liggende-1360-x-768-Erik-Bye-i-100-1.jpg",
-  "bildetekst_no": "Arrangørplakat for Erik Bye i 100!",
-  "bildetekst_en": "Organizer poster for Erik Bye at 100!",
-  "kilde_navn": "Tromsø Kulturhus / Mester Wester AS",
+  "bildetekst_no": "Plakat for Erik Bye i 100!",
+  "bildetekst_en": "Poster for Erik Bye at 100!",
+  "kilde_navn": "Tromsø Kulturhus",
   "kilde_url": "https://kulturhuset.tr.no/arrangement/erik-bye-i-100/",
   "status": "publisert"
 }
