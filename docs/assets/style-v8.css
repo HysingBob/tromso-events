@@ -40,19 +40,14 @@ body.page-front{background-image:url("/assets/textures/wood-plank-2-dark.webp");
 .page-front .filter-area .filter-foot{display:none}
 .page-front .filter-reset{color:#E8EFF2}
 
-/* --- datofilter (Bob 2026-12-02): kalenderknapp, popover og dato-chip i
-   filterklynga. Same skiferflate/is-tekst som dei andre knappane;
-   popoveren er mørkare panel med native datoveljar i mørkt fargeskjema. --- */
+/* --- datofilter (Henrik 2026-12-03): kalenderknapp og dato-chip i
+   filterklynga. Eitt klikk på knappen opnar den native datoveljaren
+   direkte — inputen er usynleg og ligg over chipen, så kalenderen ankrar
+   der knappen står. Ingen popover, ingen manuell tasting. --- */
 .page-front .filter-area .filter-cluster .date-wrap{position:relative;display:inline-flex;gap:8px;align-items:center}
 .page-front .filter-area .filter-cluster .chip-date{display:inline-flex;align-items:center;gap:7px}
 .page-front .filter-area .filter-cluster .chip-date .date-ico{flex:none}
-.page-front .filter-area .filter-cluster .date-pop{position:absolute;top:calc(100% + 10px);left:0;z-index:40;display:flex;align-items:center;gap:10px;padding:12px 14px;background:rgba(22,34,42,.97);border:1px solid rgba(168,196,212,.55);box-shadow:0 6px 18px rgba(0,0,0,.35)}
-.page-front .filter-area .filter-cluster .date-pop[hidden]{display:none}
-.page-front .filter-area .filter-cluster .date-pop-label{color:#E8EFF2;font-size:14px}
-.page-front .filter-area .filter-cluster .date-pop input[type="date"]{background:#16283A;color:#E8EFF2;border:1px solid rgba(168,196,212,.55);border-radius:0;padding:8px 10px;font-size:14px;color-scheme:dark}
-.page-front .filter-area .filter-cluster .date-pop input[type="date"]:focus-visible{outline:2px solid #B8CFDB;outline-offset:1px}
-.page-front .filter-area .filter-cluster .date-pop .date-pop-clear{background:transparent;border:1px solid rgba(168,196,212,.55);color:#E8EFF2;padding:8px 12px;min-height:0;border-radius:0;font-size:13px}
-.page-front .filter-area .filter-cluster .date-pop .date-pop-clear:hover{border-color:rgba(168,196,212,.9);background:rgba(42,59,69,.6)}
+.page-front .filter-area .filter-cluster .date-native{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;border:0;padding:0;margin:0;pointer-events:none;color-scheme:dark}
 .page-front .filter-area .filter-cluster .chip-date-on{font-variant-numeric:tabular-nums}
 
 /* --- vêr no: live Yr-panel i staden for teikna scene (Bob, 2026-11-11) --- */

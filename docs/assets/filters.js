@@ -11,12 +11,11 @@
   const empty = document.querySelector('[data-empty]');
   const count = document.querySelector('[data-count]');
   const lang = document.documentElement.lang;
-  // Datofilter (Bob 2026-12-02): kalenderknapp opnar popover med datoveljar;
-  // vald dato blir ei chip i klynga og filtrerer lista (start ≤ dato ≤ slutt).
+  // Datofilter (Henrik 2026-12-03): knappen opnar den native datoveljaren
+  // direkte — ingen manuell tasting. Vald dato blir ei chip i klynga og
+  // filtrerer lista (start ≤ dato ≤ slutt).
   const dateBtn = document.querySelector('[data-date-filter]');
-  const datePop = document.querySelector('[data-date-pop]');
   const dateInput = document.querySelector('[data-date-input]');
-  const dateClear = document.querySelector('[data-date-clear]');
   // Ingen tidsfaner: lista er kronologisk, så «i dag» står først av seg sjølv.
   // Då viser sida alltid alt som ikkje er ferdig — ho kan aldri sjå tom ut.
   const chosen = {category:new Set(), audience:new Set(), free:false, date:null};
@@ -53,7 +52,7 @@
   for (const button of audienceButtons) button.addEventListener('click',()=>{toggle(chosen.audience,button.dataset.audienceFilter,button);update();});
   if (freeButton) freeButton.addEventListener('click',()=>{chosen.free=!chosen.free;freeButton.setAttribute('aria-pressed',String(chosen.free));update();});
 
-  // --- datofilter: chip med vald dato, popover med datoveljar ---
+  // --- datofilter: chip med vald dato, knappen opnar native kalender ---
   const dateChip = dateBtn ? (() => {
     const b=document.createElement('button');
     b.type='button';
@@ -76,28 +75,25 @@
     }
     update();
   }
-  function closePop() {
-    if (!datePop || datePop.hidden) return;
-    datePop.hidden = true;
-    if (dateBtn) dateBtn.setAttribute('aria-expanded','false');
+  // Datoveljaren er ein usynleg native input: eitt klikk på chipen opnar
+  // kalenderen direkte (showPicker), med focus() som reserve for gamle
+  // nettlesarar. Det finst ingen falsk tekstboks å taste i.
+  function openPicker() {
+    if ('showPicker' in dateInput) {
+      try { dateInput.showPicker(); return; } catch (err) { /* fell tilbake */ }
+    }
+    dateInput.focus();
+    dateInput.click();
   }
-  if (dateBtn && datePop) {
+  if (dateBtn && dateInput) {
     dateBtn.addEventListener('click',e=>{
       e.stopPropagation();
-      const open = datePop.hidden;
-      datePop.hidden = !open;
-      dateBtn.setAttribute('aria-expanded', String(open));
-      if (open && dateInput) dateInput.focus();
+      openPicker();
     });
-    datePop.addEventListener('click',e=>e.stopPropagation());
-    document.addEventListener('click',()=>closePop());
-    document.addEventListener('keydown',e=>{if(e.key==='Escape') closePop();});
   }
   if (dateInput) dateInput.addEventListener('change',()=>{
     setDate(dateInput.value || null);
-    if (dateInput.value) closePop();
   });
-  if (dateClear) dateClear.addEventListener('click',()=>{setDate(null);closePop();});
 
   if (reset) reset.addEventListener('click',()=>{
     chosen.category.clear(); chosen.audience.clear(); chosen.free=false;
