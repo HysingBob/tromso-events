@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-15-deep-peace",
+  "start": "2026-12-15T18:00",
+  "slutt": "2026-12-15T19:00",
+  "sted": "Fellesskapet Hagen, Storgata 132A",
+  "sted_kort": "Hagen",
+  "adresse": "Storgata 132A, 9008 Tromsø",
+  "gratis": true,
+  "kategori": [
+    "Aktivitet"
+  ],
+  "aldersgrense": "18 år",
+  "no": {
+    "tittel": "Deep Peace",
+    "ingress": "En gratis kveld med meditasjon og avspenning på Hagen.",
+    "tekst": "Kvelden byr på en rolig praksis med enkle bevegelser og mindfulness, dyp avspenning og musikkmeditasjon med mantraer og rolig livemusikk. Etterpå blir det te. Du trenger ingen erfaring med meditasjon.\n\nTirsdag 15. desember kl. 18.00 på Fellesskapet Hagen, Storgata 132A. Gratis. [Les mer hos Fellesskapet Hagen](https://www.hagentromso.no/event/deep-peace-1)."
+  },
+  "en": {
+    "title": "Deep Peace",
+    "lead": "A free evening of meditation and relaxation at Hagen.",
+    "text": "The evening includes a gentle practice with simple movements and mindfulness, deep relaxation, and a music meditation with mantras and calm live music. Tea is served afterwards. No meditation experience is needed.\n\nTuesday 15 December at 6 pm at Fellesskapet Hagen, Storgata 132A. Free. [Read more at Fellesskapet Hagen](https://www.hagentromso.no/event/deep-peace-1)."
+  },
+  "bilde": "https://hagentromso.no/web/image/1552-61302b4e/Event%20%27Deep%20Peace%27%20cover%20image.webp",
+  "bildetekst_no": "Arrangørens bilde for Deep Peace.",
+  "bildetekst_en": "The organiser’s image for Deep Peace.",
+  "kilde_navn": "Fellesskapet Hagen",
+  "kilde_url": "https://www.hagentromso.no/event/deep-peace-1",
+  "status": "publisert"
+}
