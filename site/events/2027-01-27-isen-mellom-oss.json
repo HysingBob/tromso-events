@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-27-isen-mellom-oss",
+  "start": "2027-01-27T19:30",
+  "sted": "Hålogaland Teater, Scene Øst",
+  "sted_kort": "Hålogaland Teater",
+  "pris": "Normalpris: 170 kr + 20 kr billettgebyr",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Isen mellom oss",
+    "ingress": "Ei mor leter etter svar mens dattera er savnet under en ekspedisjon på Grønland.",
+    "tekst": "Ei kvinne har gått fra mannen sin i isødet på Grønland og finner ikke tilbake. Samtidig prøver mora hennes å forstå hva som har skjedd med dattera, som er savnet under en ekspedisjon. Stykket følger mora gjennom venting og en tenkt dialog med dattera.\n\nOnsdag 27. januar 2027 kl. 19.30 på Scene Øst ved Hålogaland Teater. Forestillingen er generalprøve. Normalpris er 170 kr, med 20 kr i billettgebyr. Dramakortbilletter og ledsagerbilletter er gratis. Aldersgrense: 18 år."
+  },
+  "en": {
+    "title": "The Ice Between Us",
+    "lead": "A mother searches for answers while her daughter is missing on an expedition in Greenland.",
+    "text": "A woman has left her husband in the Greenland ice and cannot find her way back. Meanwhile, her mother tries to understand what happened to her daughter, who has gone missing on an expedition. The play follows the mother through waiting and an imagined dialogue with her daughter.\n\nWednesday 27 January 2027 at 19:30 at Scene Øst, Hålogaland Teater. This is a dress rehearsal. Standard admission is NOK 170, plus a NOK 20 ticket fee. Dramakort and companion tickets are free. Age limit: 18+."
+  },
+  "bilde": "https://halogalandteater.no/sites/default/files/cover-images/2026-11/Isen-mellom-oss-webbanner-1920x1200-261111_0.png",
+  "bildetekst_no": "Arrangørbilde for Isen mellom oss.",
+  "bildetekst_en": "Organizer image for The Ice Between Us.",
+  "kilde_navn": "Hålogaland Teater",
+  "kilde_url": "https://halogalandteater.no/produksjon/2026/isen-mellom-oss",
+  "status": "publisert"
+}
