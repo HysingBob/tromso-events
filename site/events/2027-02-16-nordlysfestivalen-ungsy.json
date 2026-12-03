@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-16-nordlysfestivalen-ungsy",
+  "start": "2027-02-16T18:00",
+  "slutt": "2027-02-16T19:15",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 350 kr; honnør: 320 kr; under 30 år: 150 kr; under 16 år: 100 kr; ledsager: 0 kr (gyldig ledsagerbevis)",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "18+",
+  "no": {
+    "tittel": "Nordlysfestivalen – UngSy",
+    "ingress": "Unge musikere, elever, studenter og amatører spiller sammen med musikere fra Arktisk Filharmoni.",
+    "tekst": "I UngSy spiller elever og lærere fra kulturskolen, studenter fra UiT og Musikkonservatoriet og amatørmusikere sammen med musikere fra Arktisk Filharmoni. En ung musiker fra Tromsø Kulturskole får være solist. Dirigent er Kristoffer Wøien.\n\nTirsdag 16. februar 2027 kl. 18.00–19.15 på Hovedscenen i Tromsø Kulturhus. Dørene åpner kl. 17.30. Ordinærbillett koster 350 kr, honnørbillett 320 kr, billett for personer under 30 år 150 kr og billett for personer under 16 år 100 kr. Ledsagerbillett koster 0 kr mot gyldig ledsagerbevis. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ungsy-3/)."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – UngSy",
+    "lead": "Young musicians, students and amateurs perform alongside musicians from Arktisk Filharmoni.",
+    "text": "UngSy brings together students and teachers from the municipal arts school, students from UiT and the Conservatory of Music, and amateur musicians with musicians from Arktisk Filharmoni. A young musician from Tromsø’s municipal arts school will perform as soloist. The conductor is Kristoffer Wøien.\n\nTuesday 16 February 2027, 18:00–19:15, on the Main Stage at Tromsø Kulturhus. Doors open at 17:30. Standard tickets cost NOK 350, concession tickets NOK 320, tickets for under-30s NOK 150, and tickets for under-16s NOK 100. Companion tickets cost NOK 0 with a valid companion certificate. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ungsy-3/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-NF-UngSY.jpg",
+  "bildetekst_no": "Arrangørplakat for Nordlysfestivalen – UngSy.",
+  "bildetekst_en": "Organizer poster for Nordlysfestivalen – UngSy.",
+  "kilde_navn": "Tromsø Kulturhus / Nordlysfestivalen og Arktisk Filharmoni",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ungsy-3/",
+  "status": "publisert"
+}
