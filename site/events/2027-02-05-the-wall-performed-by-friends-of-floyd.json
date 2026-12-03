@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-05-the-wall-performed-by-friends-of-floyd",
+  "start": "2027-02-05T18:00",
+  "slutt": "2027-02-05T19:30",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 779 kr; rad 6–17: 899 kr; rad 18–22: 779 kr; balkong: 659 kr; earlybird: ordinær 667 kr, rad 6–17 769 kr, rad 18–22 667 kr, balkong 565 kr",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "18 år",
+  "no": {
+    "tittel": "The Wall – performed by Friends of Floyd",
+    "ingress": "Friends of Floyd spiller Pink Floyds «The Wall» i sin helhet på Hovedscenen.",
+    "tekst": "Friends of Floyd spiller Pink Floyds «The Wall» i sin helhet, fra «In the Flesh?» til «Outside the Wall». Den spesielle gjesten blir også med på scenen.\n\nFredag 5. februar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Konserten varer i 90 minutter. Ordinærbillett koster 779 kr. Prisene varierer etter plass: rad 6–17 koster 899 kr, rad 18–22 779 kr og balkong 659 kr. Earlybird-prisene er 667 kr ordinært, 769 kr på rad 6–17, 667 kr på rad 18–22 og 565 kr på balkong. Arrangøren oppgir 18 års aldersgrense; personer under 18 år kan komme sammen med verge over 25 år. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/)."
+  },
+  "en": {
+    "title": "The Wall – performed by Friends of Floyd",
+    "lead": "Friends of Floyd perform Pink Floyd’s «The Wall» in full on the Main Stage.",
+    "text": "Friends of Floyd perform Pink Floyd’s «The Wall» in full, from «In the Flesh?» to «Outside the Wall». A special guest will also join them on stage.\n\nFriday 5 February 2027 at 18:00 on the Main Stage at Tromsø Kulturhus. The concert lasts 90 minutes. A standard ticket costs NOK 779. Prices vary by seating area: rows 6–17 cost NOK 899, rows 18–22 NOK 779 and the balcony NOK 659. Early-bird prices are NOK 667 standard, NOK 769 for rows 6–17, NOK 667 for rows 18–22 and NOK 565 for the balcony. The organiser states an age limit of 18; under-18s may attend with a guardian over 25. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2025/11/Digital-Plakat-liggende-1360-x-768-The-Wall-1-1.jpg",
+  "bildetekst_no": "Arrangørplakat for The Wall – performed by Friends of Floyd.",
+  "bildetekst_en": "Organizer poster for The Wall – performed by Friends of Floyd.",
+  "kilde_navn": "Tromsø Kulturhus / Culture Nation Nordic",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/",
+  "status": "publisert"
+}
