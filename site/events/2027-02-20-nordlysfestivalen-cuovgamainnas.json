@@ -1,0 +1,29 @@
+{
+  "id": "2027-02-20-nordlysfestivalen-cuovgamainnas",
+  "start": "2027-02-20T14:00",
+  "slutt": "2027-02-20T14:30",
+  "sted": "Kulturhuset i Tromsø, Lillescenen",
+  "sted_kort": "Kulturhuset",
+  "pris": "Ordinær: 150 kr; honnør: 130 kr; under 30 år: 100 kr; barn under 16 år: 50 kr; rullestol ordinær: 150 kr; rullestol barn under 16 år: 50 kr; rullestol under 30 år: 100 kr; ledsager: 0 kr",
+  "gratis": false,
+  "aldersgrense": "Fri aldersgrense",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Nordlysfestivalen – Čuovgamáinnas",
+    "ingress": "En forestilling for de aller minste, der joik, bevegelse og lys åpner for undring og lek.",
+    "tekst": "Čuovgamáinnas er en forestilling for de aller minste. Joik, bevegelse og lys inviterer publikum med på en reise gjennom vintermørket, med rom for undring, lek og nysgjerrighet. Forestillingen er skapt av Kompani Bárrogiera, som bruker joik og bevegelse til å skape en nær og ordløs møteplass mellom utøvere og publikum.\n\nLørdag 20. februar 2027 kl. 14.00 på Lillescenen ved Kulturhuset i Tromsø. Forestillingen varer i 30 minutter. Fri aldersgrense. Ordinærbillett koster 150 kr, honnørbillett 130 kr, billett for under 30 år 100 kr og billett for barn under 16 år 50 kr. Rullestolbillettene har tilsvarende priser, og ledsagerbilletten koster 0 kr."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – Čuovgamáinnas",
+    "lead": "A performance for the youngest audience, where joik, movement and light invite wonder and play.",
+    "text": "Čuovgamáinnas is a performance for the youngest audience. Joik, movement and light invite the audience on a journey through the winter darkness, with room for wonder, play and curiosity. The performance was created by Kompani Bárrogiera, which uses joik and movement to create an intimate, wordless meeting place between performers and audience.\n\nSaturday 20 February 2027 at 14:00 at Lillescenen, Kulturhuset in Tromsø. The performance lasts 30 minutes. There is no age restriction. Standard tickets are NOK 150, pensioner tickets NOK 130, tickets for under-30s NOK 100, and tickets for children under 16 NOK 50. Wheelchair ticket options have the corresponding prices, and a companion ticket costs NOK 0."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Kulturhuset-1.jpg",
+  "bildetekst_no": "Arrangørbilde fra Kulturhuset i Tromsø.",
+  "bildetekst_en": "Organizer image from Kulturhuset in Tromsø.",
+  "kilde_navn": "Tromsø Kulturhus",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-cuovgamainnas/",
+  "status": "publisert"
+}
