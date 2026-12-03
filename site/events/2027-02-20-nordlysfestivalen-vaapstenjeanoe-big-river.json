@@ -4,7 +4,7 @@
   "slutt": "2027-02-20T20:05",
   "sted": "Kulturhuset i Tromsø, Hovedscenen",
   "sted_kort": "Kulturhuset",
-  "pris": "Ordinær: 480 kr; honnør: 450 kr; under 30 år: 280 kr; rullestol ordinær: 480 kr; rullestol under 30 år: 280 kr",
+  "pris": "Ordinær: 480 kr; honnør: 450 kr; under 30 år: 280 kr; ledsager: 0 kr; rullestol: ordinær 480 kr, honnør 450 kr, under 30 år 280 kr.",
   "gratis": false,
   "aldersgrense": "18+",
   "kategori": [
@@ -13,12 +13,12 @@
   "no": {
     "tittel": "Nordlysfestivalen – Vaapstenjeanoe – Big River",
     "ingress": "Jan Gunnar Hoff, Arve Henriksen og Helgeland Sinfonietta tar publikum med langs Vefsna, fra fjell til hav.",
-    "tekst": "Jan Gunnar Hoff, Arve Henriksen og Helgeland Sinfonietta fremfører «Vaapstenjeanoe», Hoffs verk inspirert av elva Vefsna og den sørsamiske kulturarven. Jazz og klassisk musikk møter film og bilder fra elva og landskapet på Helgeland. Konserten markerer også utgivelsen av et nytt album.\n\nLørdag 20. februar 2027 kl. 19.00 på Hovedscenen ved Kulturhuset i Tromsø. Dørene åpner kl. 18.30, og konserten varer i 65 minutter. Aldersgrense: 18 år; personer under 18 år kan komme sammen med verge over 25 år etter arrangørens ordning. Ordinærbillett koster 480 kr, honnørbillett 450 kr og billett for under 30 år 280 kr. Rullestolbillettene har ordinær pris 480 kr eller under-30-pris 280 kr."
+    "tekst": "Jan Gunnar Hoff, Arve Henriksen og Helgeland Sinfonietta fremfører «Vaapstenjeanoe», Hoffs verk inspirert av elva Vefsna og den sørsamiske kulturarven. Jazz og klassisk musikk møter film og bilder fra elva og landskapet på Helgeland. Konserten markerer også utgivelsen av et nytt album.\n\nLørdag 20. februar 2027 kl. 19.00 på Hovedscenen ved Kulturhuset i Tromsø. Dørene åpner kl. 18.30, og konserten varer i 65 minutter. Aldersgrense: 18 år; personer under 18 år kan komme sammen med verge over 25 år etter arrangørens ordning. Ordinærbillett koster 480 kr, honnørbillett 450 kr og billett for under 30 år 280 kr. Ledsagerbillett koster 0 kr. Rullestolbillettene koster 480 kr ordinær, 450 kr honnør eller 280 kr for personer under 30 år."
   },
   "en": {
     "title": "Nordlysfestivalen – Vaapstenjeanoe – Big River",
     "lead": "Jan Gunnar Hoff, Arve Henriksen and Helgeland Sinfonietta take the audience along the Vefsna river, from mountains to sea.",
-    "text": "Jan Gunnar Hoff, Arve Henriksen and Helgeland Sinfonietta perform “Vaapstenjeanoe”, Hoff’s work inspired by the Vefsna river and South Sámi cultural heritage. Jazz and classical music meet film and images of the river and the Helgeland landscape. The concert also marks the release of a new album.\n\nSaturday 20 February 2027 at 19:00 on the Main Stage at Kulturhuset in Tromsø. Doors open at 18:30, and the concert lasts 65 minutes. Age limit: 18; people under 18 may attend with a guardian over 25 under the organiser’s arrangement. Standard tickets cost NOK 480, pensioner tickets NOK 450, and tickets for under-30s NOK 280. Wheelchair ticket options are NOK 480 standard or NOK 280 for under-30s."
+    "text": "Jan Gunnar Hoff, Arve Henriksen and Helgeland Sinfonietta perform “Vaapstenjeanoe”, Hoff’s work inspired by the Vefsna river and South Sámi cultural heritage. Jazz and classical music meet film and images of the river and the Helgeland landscape. The concert also marks the release of a new album.\n\nSaturday 20 February 2027 at 19:00 on the Main Stage at Kulturhuset in Tromsø. Doors open at 18:30, and the concert lasts 65 minutes. Age limit: 18; people under 18 may attend with a guardian over 25 under the organiser’s arrangement. Standard tickets cost NOK 480, pensioner tickets NOK 450, and tickets for under-30s NOK 280. Companion tickets cost NOK 0. Wheelchair tickets cost NOK 480 standard, NOK 450 concession, or NOK 280 for under-30s."
   },
   "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Kulturhuset-2.jpg",
   "bildetekst_no": "Arrangørbilde fra Tromsø Kulturhus.",
