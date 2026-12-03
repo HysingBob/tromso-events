@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-12-senjahopen",
+  "start": "2027-02-12T20:00",
+  "slutt": "2027-02-12T23:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "Storgata 6, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "18 år",
+  "no": {
+    "tittel": "Senjahopen",
+    "ingress": "Senjahopen spiller allsangvennlig rock på Bryggeriet Scene.",
+    "tekst": "Senjahopen har i snart to tiår spilt allsangvennlig rock med tekster om livet, på godt og vondt. Fredag 12. februar 2027 kl. 20.00–23.00 på Bryggeriet Scene. Aldersgrense 18 år. [Les mer hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/senjahopen)."
+  },
+  "en": {
+    "title": "Senjahopen",
+    "lead": "Senjahopen bring their singalong-friendly rock to Bryggeriet Scene.",
+    "text": "Senjahopen have spent nearly two decades playing singalong-friendly rock with songs about life, for better or worse. Friday 12 February 2027, 20:00–23:00 at Bryggeriet Scene. Age limit: 18. [More information from Bryggeriet Scene](https://www.bryggerietscene.no/program2/senjahopen)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6abf654d6197d12ad4098233/1795078111154/IMG_6401_1.jpg?format=1500w",
+  "bildetekst_no": "Arrangørbilde for Senjahopen.",
+  "bildetekst_en": "Organizer image for Senjahopen.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/senjahopen",
+  "status": "publisert"
+}
