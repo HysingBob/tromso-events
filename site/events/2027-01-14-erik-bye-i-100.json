@@ -1,0 +1,30 @@
+{
+  "id": "2027-01-14-erik-bye-i-100",
+  "start": "2027-01-14T18:00",
+  "slutt": "2027-01-14T20:30",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 595 kr; student: 330 kr; barn: 330 kr",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Erik Bye i 100!",
+    "ingress": "Håkon Wester og Marianne Bye Granheim hyller Erik Bye med sanger, bilder, filmklipp og historier.",
+    "tekst": "Håkon Wester og Erik Byes barnebarn Marianne Bye Granheim inviterer til en jubileumsforestilling med Erik Byes sanger, bilder, filmklipp og historier. Med seg på scenen har de band, Det Norske Mannskor av 1995 og gjesten Ola Bremnes.\n\nTorsdag 14. januar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Forestillingen varer i 2,5 timer inkludert en pause på 30 minutter. Ordinær billett koster 595 kr; student- og barnebillett koster 330 kr. Aldersgrense 18 år. Personer under 18 år kan komme sammen med verge over 25 år."
+  },
+  "en": {
+    "title": "Erik Bye at 100!",
+    "lead": "Håkon Wester and Marianne Bye Granheim celebrate Erik Bye with songs, images, film clips and stories.",
+    "text": "Håkon Wester and Erik Bye’s granddaughter Marianne Bye Granheim present a celebration featuring Erik Bye’s songs, images, film clips and stories. They are joined on stage by a band, Det Norske Mannskor av 1995 and guest Ola Bremnes.\n\nThursday 14 January 2027 at 18:00 on the Main Stage at Tromsø Kulturhus. The performance lasts 2.5 hours, including a 30-minute interval. Standard tickets cost NOK 595; student and child tickets cost NOK 330. Age limit: 18. Under-18s may attend with a guardian over 25."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/04/Digital-Plakat-liggende-1360-x-768-Erik-Bye-i-100-1.jpg",
+  "bildetekst_no": "Arrangørplakat for Erik Bye i 100!",
+  "bildetekst_en": "Organizer poster for Erik Bye at 100!",
+  "kilde_navn": "Tromsø Kulturhus / Mester Wester AS",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/erik-bye-i-100/",
+  "status": "publisert"
+}
