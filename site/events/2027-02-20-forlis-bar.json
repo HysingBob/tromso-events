@@ -1,0 +1,29 @@
+{
+  "id": "2027-02-20-forlis-bar",
+  "start": "2027-02-20T18:00",
+  "slutt": "2027-02-20T20:00",
+  "sted": "Hålogaland Teater, Scene Vest",
+  "sted_kort": "Hålogaland Teater",
+  "pris": "Normalpris: 445 kr (inkl. 20 kr billettgebyr); honnør: 380 kr (inkl. 20 kr gebyr); under 30 år: 310 kr (inkl. 20 kr gebyr); student: 310 kr (inkl. 20 kr gebyr); ungdom 13–19 år: 200 kr (inkl. 20 kr gebyr); gruppe, minst 10 personer: 400 kr (inkl. 20 kr gebyr); Dramakort voksen/ung og ledsager: 0 kr",
+  "gratis": false,
+  "aldersgrense": "18+",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Forlis Bar",
+    "ingress": "En bekmørk komedie om stamgjester, turister og en bar som står i fare for å bli borte.",
+    "tekst": "På en nedslitt bar i Tromsø forsøker bareieren Ingrid å få stedet vernet. Rundt henne finnes stamgjester med hver sine bekymringer, før den norskættede amerikanske turisten Liv dukker opp. «Forlis Bar» er en bekmørk komedie om levd liv, uforløste ambisjoner og turister som forsvinner på mystisk vis.\n\nLørdag 20. februar 2027 kl. 18.00 på Scene Vest ved Hålogaland Teater. Varighet: 2 timer inkludert pause. Aldersgrense: 18+. Normalpris 445 kr inkludert billettgebyr. Honnør 380 kr, under 30 år og student 310 kr, ungdom 13–19 år 200 kr og gruppepris 400 kr per person ved minst 10 personer. Dramakortbilletter og ledsagerbillett koster 0 kr."
+  },
+  "en": {
+    "title": "Forlis Bar",
+    "lead": "A dark comedy about regulars, tourists and a bar at risk of disappearing.",
+    "text": "At a run-down bar in Tromsø, owner Ingrid is trying to have the place protected. Around her are regulars with troubles of their own, until Liv, an American tourist of Norwegian descent, arrives. “Forlis Bar” is a dark comedy about life, unfulfilled ambitions and tourists who mysteriously disappear.\n\nSaturday 20 February 2027 at 18:00 at Scene Vest, Hålogaland Teater. Running time: 2 hours including an interval. Age limit: 18+. Standard admission is NOK 445 including the ticket fee. Pensioner tickets are NOK 380; tickets for under-30s and students are NOK 310; youth tickets for ages 13–19 are NOK 200; and group tickets are NOK 400 per person for groups of at least 10. Dramakort tickets for adults and young people, and companion tickets, are NOK 0."
+  },
+  "bilde": "https://halogalandteater.no/sites/default/files/styles/small_banner/public/cover-images/2026-11/Forlis-bar-27-webbanner-1920x1200-261111.png.webp?itok=Ym40zZdW",
+  "bildetekst_no": "Arrangørbilde for Forlis Bar.",
+  "bildetekst_en": "Organizer image for Forlis Bar.",
+  "kilde_navn": "Hålogaland Teater",
+  "kilde_url": "https://halogalandteater.no/produksjon/2026/forlis-bar-27",
+  "status": "publisert"
+}
