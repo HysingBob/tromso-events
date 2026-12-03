@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-13-synne-vo",
+  "start": "2027-02-13T20:00",
+  "slutt": "2027-02-13T23:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "Storgata 6, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "18+",
+  "no": {
+    "tittel": "Synne Vo",
+    "ingress": "Synne Vo spiller på Bryggeriet Scene med fullt band på turneen sin. På arrangementsiden beskriver hun gleden ved å reise rundt og møte publikum.",
+    "tekst": "Synne Vo spiller på Bryggeriet Scene med fullt band på turneen sin. På arrangementsiden beskriver hun gleden ved å reise rundt og møte publikum.\n\nLørdag 13. februar 2027 kl. 20.00–23.00 på Bryggeriet Scene. Godkjenningskortet oppgir 18+. [Les mer hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/synne-vo)."
+  },
+  "en": {
+    "title": "Synne Vo",
+    "lead": "Synne Vo performs at Bryggeriet Scene with her full band as part of her tour. On the event page, she describes enjoying travelling and meeting audiences.",
+    "text": "Synne Vo performs at Bryggeriet Scene with her full band as part of her tour. On the event page, she describes enjoying travelling and meeting audiences.\n\nSaturday 13 February 2027, 20:00–23:00, at Bryggeriet Scene. The approved card lists 18+. [More information from Bryggeriet Scene](https://www.bryggerietscene.no/program2/synne-vo)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6a9fd7ae4be00802748ea785/1795078131488/synnevo-hervilevaer-local-tromso-4x5.png?format=1500w",
+  "bildetekst_no": "Arrangørbilde for Synne Vo.",
+  "bildetekst_en": "Organizer image for Synne Vo.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/synne-vo",
+  "status": "publisert"
+}
