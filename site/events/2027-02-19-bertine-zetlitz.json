@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-19-bertine-zetlitz",
+  "start": "2027-02-19T20:00",
+  "slutt": "2027-02-19T23:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "Storgata 6, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "18+",
+  "no": {
+    "tittel": "Bertine Zetlitz",
+    "ingress": "Bertine Zetlitz kommer til Bryggeriet Scene med band og låter fra karrieren sin.",
+    "tekst": "Bertine Zetlitz kommer til Bryggeriet Scene med klubbkonserten «Piggtråd x Apples & Diamonds». Hun og bandet henter låter fra ulike perioder av karrieren.\n\nFredag 19. februar 2027 kl. 20.00–23.00 på Bryggeriet Scene. Aldersgrense 18+. Arrangøren har ikke oppgitt billettpris. [Les mer hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/ouk557o5hrord1156fmxbdzqfpe1br)."
+  },
+  "en": {
+    "title": "Bertine Zetlitz",
+    "lead": "Bertine Zetlitz comes to Bryggeriet Scene with her band and songs from across her career.",
+    "text": "Bertine Zetlitz comes to Bryggeriet Scene with the club concert “Piggtråd x Apples & Diamonds”. She and her band will draw songs from different periods of her career.\n\nFriday 19 February 2027, 20:00–23:00, at Bryggeriet Scene. Age limit: 18+. The organiser has not published a ticket price. [More information from Bryggeriet Scene](https://www.bryggerietscene.no/program2/ouk557o5hrord1156fmxbdzqfpe1br)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6ac36902abe0945d36f83d35/1795078144672/Bertine_vinter2027_SoMe_Troms%C3%B8-1640x720px_FB+%281%29.jpg?format=1500w",
+  "bildetekst_no": "Arrangørplakat for Bertine Zetlitz på Bryggeriet Scene.",
+  "bildetekst_en": "Organizer poster for Bertine Zetlitz at Bryggeriet Scene.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/ouk557o5hrord1156fmxbdzqfpe1br",
+  "status": "publisert"
+}
