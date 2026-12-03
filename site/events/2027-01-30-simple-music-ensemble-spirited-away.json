@@ -1,0 +1,30 @@
+{
+  "id": "2027-01-30-simple-music-ensemble-spirited-away",
+  "start": "2027-01-30T19:00",
+  "slutt": "2027-01-30T20:30",
+  "sted": "Tromsø Kulturhus, Lillescenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "590 kr; student 480 kr; barn under 16 år 365 kr",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "aldersgrense": "Fri aldersgrense",
+  "no": {
+    "tittel": "Simple Music Ensemble – Spirited Away",
+    "ingress": "Simple Music Ensemble spiller musikken fra Hayao Miyazakis film Spirited Away i kammermusikalske arrangementer.",
+    "tekst": "Simple Music Ensemble fremfører musikk fra Hayao Miyazakis film «Spirited Away (Chihiro og heksene)», komponert av Joe Hisaishi. Konserten byr på melodier og arrangementer for kammerensemble, spilt live av profesjonelle musikere.\n\nLørdag 30. januar 2027 kl. 19.00 på Lillescenen i Tromsø Kulturhus. Konserten varer i 90 minutter. Ordinærbillett koster 590 kr, studentbillett 480 kr og billett for barn under 16 år 365 kr. Arrangementet er alkoholfritt og har fri aldersgrense. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/simple-music-ensemble-spirited-away/)."
+  },
+  "en": {
+    "title": "Simple Music Ensemble – Spirited Away",
+    "lead": "Simple Music Ensemble performs music from Hayao Miyazaki’s film Spirited Away in chamber arrangements.",
+    "text": "Simple Music Ensemble performs music from Hayao Miyazaki’s film Spirited Away, composed by Joe Hisaishi. The concert features chamber arrangements performed live by professional musicians.\n\nSaturday 30 January 2027 at 19:00 on the Little Stage at Tromsø Kulturhus. The concert lasts 90 minutes. Standard tickets cost NOK 590, student tickets NOK 480, and tickets for children under 16 cost NOK 365. The event is alcohol-free and has no age restriction. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/simple-music-ensemble-spirited-away/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-Spirited-Away.jpg",
+  "bildetekst_no": "Arrangørplakat for Simple Music Ensemble – Spirited Away.",
+  "bildetekst_en": "Organizer poster for Simple Music Ensemble – Spirited Away.",
+  "kilde_navn": "Tromsø Kulturhus",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/simple-music-ensemble-spirited-away/",
+  "status": "publisert"
+}
