@@ -1,0 +1,31 @@
+{
+  "id": "2027-01-27-musikkhistorien-sykt-fort",
+  "start": "2027-01-27T18:00",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 200 kr; student/elev/lærling: 100 kr",
+  "gratis": false,
+  "malgruppe": [
+    "Familie"
+  ],
+  "kategori": [
+    "Annet"
+  ],
+  "no": {
+    "tittel": "Musikkhistorien sykt fort",
+    "ingress": "Finn Arve Sørbøe og Arktisk Filharmoni tar publikum gjennom musikkhistorien på kort tid.",
+    "tekst": "Hva har Mozart, Star Wars og World of Warcraft til felles? Finn Arve Sørbøe og Arktisk Filharmoni gir en rask og underholdende innføring i musikkhistorien, fra barokken til vår tid. Sørbøe deler historier om komponister som har preget den vestlige musikkhistorien, sammen med kammerorkesteret.\n\nForestillingen er Relæxt og åpen for alle, med tilrettelegging for barn, voksne og familier som synes ordinære konserter kan være utfordrende. Den anbefales spesielt for ungdom fra 12 år. Onsdag 27. januar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Ordinær billett koster 200 kr; student-, elev- og lærlingbillett koster 100 kr. [Les mer hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/musikkhistorien-sykt-fort/)."
+  },
+  "en": {
+    "title": "Music History, Super Fast",
+    "lead": "Finn Arve Sørbøe and Arctic Philharmonic take the audience on a speedy journey through music history.",
+    "text": "What do Mozart, Star Wars and World of Warcraft have in common? Finn Arve Sørbøe and Arctic Philharmonic offer a fast, entertaining introduction to music history, from the Baroque era to today. Sørbøe shares stories about composers who shaped Western music, accompanied by the chamber orchestra.\n\nThis Relæxt performance is open to everyone and adapted for children, adults and families who may find ordinary concerts challenging. It is especially recommended for young people aged 12 and up. Wednesday 27 January 2027 at 18:00 at the Main Stage of Tromsø Kulturhus. Standard tickets cost NOK 200; student, pupil and apprentice tickets cost NOK 100. [More information from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/musikkhistorien-sykt-fort/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-AF-musikkhistorien-sykt-fort.jpg",
+  "bildetekst_no": "Arrangørplakat for Musikkhistorien sykt fort.",
+  "bildetekst_en": "Organizer poster for Music History, Super Fast.",
+  "kilde_navn": "Tromsø Kulturhus / Arktisk Filharmoni",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/musikkhistorien-sykt-fort/",
+  "status": "publisert"
+}
