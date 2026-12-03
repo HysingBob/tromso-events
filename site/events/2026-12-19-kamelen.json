@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-19-kamelen",
+  "start": "2026-12-19T20:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Kamelen",
+    "ingress": "Kamelen kommer til Bryggeriet Scene lørdag 19. desember.",
+    "tekst": "Kamelen spiller på Bryggeriet Scene lørdag 19. desember 2026. Arrangøren oppgir dørene kl. 20.00 og at Tankrommet åpner kl. 18.00. Aldersgrense: 18 år."
+  },
+  "en": {
+    "title": "Kamelen",
+    "lead": "Kamelen comes to Bryggeriet Scene on Saturday 19 December.",
+    "text": "Kamelen plays at Bryggeriet Scene on Saturday 19 December 2026. The organiser lists doors at 20:00 and Tankrommet opening at 18:00. Age limit: 18+."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6a96b57d1526c3622a454c8c/1789985683982/kamelen-local-tromso-4x5.png?format=1500w",
+  "bildetekst_no": "Arrangørens plakat for Kamelen på Bryggeriet Scene.",
+  "bildetekst_en": "The organiser’s poster for Kamelen at Bryggeriet Scene.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/kamelen",
+  "status": "publisert"
+}
