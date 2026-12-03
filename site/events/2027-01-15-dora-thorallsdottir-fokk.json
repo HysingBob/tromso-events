@@ -1,0 +1,30 @@
+{
+  "id": "2027-01-15-dora-thorallsdottir-fokk",
+  "start": "2027-01-15T19:00",
+  "slutt": "2027-01-15T20:15",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "510 kr",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Dora Thorallsdottir – FØKK",
+    "ingress": "Dora Thorallsdottir tar for seg Føkk-alderen i et humoristisk show om å begynne å si ifra.",
+    "tekst": "Har du begynt å bli lei av ting du før fant deg i? Dora Thorallsdottir utforsker Føkk-alderen – tiden da det oftere frister å si ifra, etter et liv med å være flink og tilpasningsdyktig. Showet byr på humor, gjenkjennelse, alvorlige øyeblikk og en musikalsk overraskelse.\n\nFredag 15. januar 2027 kl. 19.00 på Hovedscenen i Tromsø Kulturhus. Forestillingen varer i 75 minutter. Billetten koster 510 kr. Aldersgrense: 18 år."
+  },
+  "en": {
+    "title": "Dora Thorallsdottir – FØKK",
+    "lead": "Dora Thorallsdottir explores the ‘Føkk age’ in a humorous show about finding the courage to speak up.",
+    "text": "Have you started getting tired of things you used to put up with? Dora Thorallsdottir explores the ‘Føkk age’ – a time when you increasingly feel like speaking up after a lifetime of being helpful and accommodating. The show mixes humour, recognition, serious moments and a musical surprise.\n\nFriday 15 January 2027 at 19:00 on the Main Stage at Tromsø Kulturhus. The performance lasts 75 minutes. Tickets cost NOK 510. Age limit: 18+."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/04/Digital-Plakat-liggende-1360-x-768-Dora-Thorallsdottir-FOKK-1.jpg",
+  "bildetekst_no": "Arrangørplakat for Dora Thorallsdottir – FØKK.",
+  "bildetekst_en": "Organizer poster for Dora Thorallsdottir – FØKK.",
+  "kilde_navn": "Tromsø Kulturhus / Dora Thorallsdottir",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/dora-thorallsdottir-fokk/",
+  "status": "publisert"
+}
