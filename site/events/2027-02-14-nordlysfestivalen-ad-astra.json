@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-14-nordlysfestivalen-ad-astra",
+  "start": "2027-02-14T16:00",
+  "slutt": "2027-02-14T17:00",
+  "sted": "Tromsø Kulturhus, Lillescenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 320 kr; honnør: 300 kr; under 30 år: 150 kr; under 16 år: 100 kr; ledsager: 0 kr (gyldig ledsagerbevis)",
+  "gratis": false,
+  "kategori": [
+    "Scene"
+  ],
+  "aldersgrense": "Fri aldersgrense",
+  "no": {
+    "tittel": "Nordlysfestivalen – Ad Astra",
+    "ingress": "Unge dansere fra Kulturskolen utforsker egne kunstneriske uttrykk i danseforestillingen Ad Astra.",
+    "tekst": "Ad Astra er en danseforestilling der unge dansere fra Kulturskolen utforsker egne kunstneriske uttrykk, både som dansere og koreografer. Elever og lærere deltar i den skapende prosessen. Programmet består av ny koreografi og utvalgte verk innen moderne dans, jazzdans og klassisk ballett.\n\nSøndag 14. februar 2027 kl. 16.00–17.00 på Lillescenen i Tromsø Kulturhus. Arrangøren oppgir fri aldersgrense. Ordinærbillett koster 320 kr, honnørbillett 300 kr, billett for personer under 30 år 150 kr og billett for barn under 16 år 100 kr. Ledsagerbillett koster 0 kr mot gyldig ledsagerbevis. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ad-astra/)."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – Ad Astra",
+    "lead": "Young dancers from the municipal arts school explore their own artistic expression in the dance performance Ad Astra.",
+    "text": "Ad Astra is a dance performance in which young dancers from the municipal arts school explore their own artistic expression, both as dancers and choreographers. Students and teachers take part in the creative process. The programme combines new choreography with selected works in contemporary dance, jazz dance and classical ballet.\n\nSunday 14 February 2027, 16:00–17:00, at Lillescenen, Tromsø Kulturhus. The organiser states that there is no age restriction. Standard tickets cost NOK 320, concession tickets NOK 300, tickets for under-30s NOK 150, and tickets for under-16s NOK 100. Companion tickets cost NOK 0 with a valid companion certificate. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ad-astra/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-NF-Ad-Astra.jpg",
+  "bildetekst_no": "Arrangørplakat for Nordlysfestivalen – Ad Astra.",
+  "bildetekst_en": "Organizer poster for Nordlysfestivalen – Ad Astra.",
+  "kilde_navn": "Tromsø Kulturhus / Nordlysfestivalen",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ad-astra/",
+  "status": "publisert"
+}
