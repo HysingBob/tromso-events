@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-03-a-talent-for-murder-975b34",
+  "start": "2026-12-03T14:00",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "gratis": false,
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "12 år",
+  "no": {
+    "tittel": "A talent for murder",
+    "ingress": "En ung mann reiser til Sveits for å overtale krimforfatteren Patricia Highsmith til å skrive en siste bok om Tom Ripley.",
+    "tekst": "I Anton Corbijns film reiser en ung mann fra et amerikansk forlag til Sveits for å møte krimforfatteren Patricia Highsmith, spilt av Helen Mirren. Han skal overtale henne til å skrive en siste bok om Tom Ripley. Filmen er basert på et teaterstykke av Joanna Murray-Smith.\n\nVisningen er torsdag 3. desember kl. 14.00 i Sal 3 på Aurora Kino Fokus. Filmen har 12-årsgrense. Ordinærbilletten koster 165 kroner."
+  },
+  "en": {
+    "title": "A talent for murder",
+    "lead": "A young man travels to Switzerland to persuade crime writer Patricia Highsmith to write one last book about Tom Ripley.",
+    "text": "In Anton Corbijn’s film, a young man from an American publishing house travels to Switzerland to meet crime writer Patricia Highsmith, played by Helen Mirren. He is there to persuade her to write one last book about Tom Ripley. The film is based on a play by Joanna Murray-Smith.\n\nThe screening is on Thursday 3 December at 14:00 in Screen 3 at Aurora Kino Fokus. The film is rated 12. A standard ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/a-talent-for-murder-9599/backdrop/1794820509474?optimizer=image&width=1200",
+  "bildetekst_no": "Bakgrunnsbilde fra Aurora Kino Fokus sin filmside for A talent for murder.",
+  "bildetekst_en": "Backdrop image from Aurora Kino Fokus's film page for A talent for murder.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/a-talent-for-murder/1719",
+  "status": "publisert",
+  "visningstider": [
+    "14:00"
+  ]
+}
