@@ -5,7 +5,7 @@
   "sted": "Tromsø Kulturhus, Hovedscenen",
   "sted_kort": "Kulturhuset",
   "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
-  "pris": "Utsolgt (ordinær 425 kr; øvrige priser fra 100 kr)",
+  "pris": "Ordinær: 425 kr; øvrige priser fra 100 kr",
   "gratis": false,
   "kategori": [
     "Scene"
@@ -13,12 +13,12 @@
   "no": {
     "tittel": "Arktisk Filharmoni – Førjulsballetten",
     "ingress": "Ballett med Peter og Ulven og Romeo og Julie, danset av elever fra Kulturskolen Tromsø.",
-    "tekst": "Arktisk Filharmoni og Kulturskolen Tromsø kommune inviterer til Førjulsballetten på Hovedscenen i Tromsø Kulturhus. Første akt er Peter og Ulven, danset av Kulturskolens yngste elever. I andre akt møter publikum Romeo og Julie. Arktisk Filharmoni spiller musikk av Prokofjev.\n\nFredag 4. desember kl. 18.00. Forestillingen er utsolgt. Arrangøren oppgir ordinær pris på 425 kroner, med andre priser fra 100 kroner."
+    "tekst": "Arktisk Filharmoni og Kulturskolen Tromsø kommune inviterer til Førjulsballetten på Hovedscenen i Tromsø Kulturhus. Første akt er Peter og Ulven, danset av Kulturskolens yngste elever. I andre akt møter publikum Romeo og Julie. Arktisk Filharmoni spiller musikk av Prokofjev.\n\nFredag 4. desember kl. 18.00. Ifølge arrangøren er balletten utsolgt (sjekka 3.12)."
   },
   "en": {
     "title": "Arctic Philharmonic – Førjulsballetten",
     "lead": "A ballet featuring Peter and the Wolf and Romeo and Juliet, performed by students from Kulturskolen Tromsø.",
-    "text": "Arctic Philharmonic and Kulturskolen Tromsø kommune present Førjulsballetten on the main stage at Tromsø Kulturhus. The first act is Peter and the Wolf, danced by the youngest students from the school. The second act tells the story of Romeo and Juliet. The Arctic Philharmonic performs music by Prokofiev.\n\nFriday 4 December at 18:00. The organiser marks the performance as sold out. The listed standard price is NOK 425, with other ticket categories from NOK 100."
+    "text": "Arctic Philharmonic and Kulturskolen Tromsø kommune present Førjulsballetten on the main stage at Tromsø Kulturhus. The first act is Peter and the Wolf, danced by the youngest students from the school. The second act tells the story of Romeo and Juliet. The Arctic Philharmonic performs music by Prokofiev.\n\nFriday 4 December at 18:00. According to the organiser, the ballet is sold out (checked 3 Dec)."
   },
   "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/06/Forjulsballetten-Skjerm-liggende.jpg",
   "bildetekst_no": "Arrangørens plakat for Arktisk Filharmoni – Førjulsballetten.",
