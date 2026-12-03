@@ -67,6 +67,22 @@ test('verified real events retain their organiser link', () => {
   assert.match(eventPage('no',e,[e],new Date('2027-01-01T00:00:00Z')),/Billetter og mer info/);
 });
 
+// Billettstatus-ansvarsfråskriving (Bob/Editor 2026-12-03): nøytral line rett
+// under billettknappen. Ho skal ikkje påstå noko om tilgjenge — berre seie at
+// status ikkje er sjekka for alle — so ho kan aldri motsmote prosa-«utsolgt».
+test('the ticket note sits under the ticket link and never claims availability', () => {
+  const {eventPage}=require('../lib/render');
+  const e={...sample('2027-02-01-billett-test','2027-02-01T20:00'),bilde:'images/test.webp',kilde_navn:'Arrangør',kilde_url:'https://example.org/billetter'};
+  const now=new Date('2027-01-01T00:00:00Z');
+  const no=eventPage('no',e,[e],now), en=eventPage('en',e,[e],now);
+  assert.match(no,/class="ticket-link"[^]*?<\/a><p class="ticket-note">Billettstatus er ikke sjekket for alle arrangementer — sjekk hos arrangøren\.<\/p>/);
+  assert.match(en,/class="ticket-note">Ticket availability is not checked for every event — check with the organiser\.<\/p>/);
+  assert.doesNotMatch(no,/utsolgt|utsolde/i, 'notata skal ikkje påstå noko om tilgjenge');
+  // Eit arrangement utan kjelde-lenke skal heller ikkje få notata.
+  const utan={...sample('2027-02-02-utan-kjelde','2027-02-02T20:00')};
+  assert.doesNotMatch(eventPage('no',utan,[utan],now),/class="ticket-note"/);
+});
+
 test('time buckets are Oslo calendar periods including weekend and later', () => {
   const now = new Date('2026-11-06T12:00:00Z'); // Friday 13:00 Oslo
   assert.equal(timeBucket('2026-11-06T18:00',now),'today');
