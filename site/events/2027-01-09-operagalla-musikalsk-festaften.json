@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-09-operagalla-musikalsk-festaften",
+  "start": "2027-01-09T18:00",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 495 kr; sone B: 435 kr; rullestol sone A: 470 kr; rullestol sone B: 410 kr; under 35: 200 kr; honnør: 445 kr; student/elev/lærling: 100 kr",
+  "gratis": false,
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Operagalla – Musikalsk festaften",
+    "ingress": "Arktisk Filharmoni inviterer til operagalla med Mari Eriksmoen og Ian Marcus Bjørsvik.",
+    "tekst": "Arktisk Filharmoni ønsker velkommen til en operagalla med humor, varme og musikk. Sopran Mari Eriksmoen og tenor Ian Marcus Bjørsvik står på scenen med dirigent Eivind Gullberg Jensen og symfoniorkester.\n\nLørdag 9. januar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Billettprisene varierer etter sone og billettype: ordinær 495 kr, sone B 435 kr, rullestol sone A 470 kr, rullestol sone B 410 kr, under 35 år 200 kr, honnør 445 kr og student/elev/lærling 100 kr. Aldersgrense 18+ (godkjenningskort)."
+  },
+  "en": {
+    "title": "Opera Gala – A Musical Celebration",
+    "lead": "Arctic Philharmonic presents an opera gala with Mari Eriksmoen and Ian Marcus Bjørsvik.",
+    "text": "Arctic Philharmonic welcomes you to an opera gala of humour, warmth and music. Soprano Mari Eriksmoen and tenor Ian Marcus Bjørsvik perform with conductor Eivind Gullberg Jensen and symphony orchestra.\n\nSaturday 9 January 2027 at 18:00 at the Main Stage of Tromsø Kulturhus. Ticket prices vary by zone and type: standard NOK 495, zone B NOK 435, wheelchair zone A NOK 470, wheelchair zone B NOK 410, under 35 NOK 200, concession NOK 445, and student/pupil/apprentice NOK 100. Age limit 18+ (approved event card)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-AF-var-4.jpg",
+  "bildetekst_no": "Arrangørplakat for Operagalla – Musikalsk festaften.",
+  "bildetekst_en": "Organizer poster for Opera Gala – A Musical Celebration.",
+  "kilde_navn": "Tromsø Kulturhus / Arktisk Filharmoni",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/operagalla-musikalsk-festaften/",
+  "status": "publisert"
+}
