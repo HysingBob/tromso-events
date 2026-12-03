@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-17-nordlysfestivalen-ae-e-her",
+  "start": "2027-02-17T19:30",
+  "slutt": "2027-02-17T20:40",
+  "sted": "Tromsø Kulturhus, Lillescenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 320 kr; honnør: 300 kr; under 30 år: 175 kr",
+  "gratis": false,
+  "kategori": [
+    "Scene"
+  ],
+  "aldersgrense": "18+",
+  "no": {
+    "tittel": "Nordlysfestivalen – Æ e her",
+    "ingress": "Eva Dons forteller om kreftdiagnosen, krisen og det å finne styrke når livet setter en på prøve.",
+    "tekst": "«Æ e her» tar utgangspunkt i Eva Dons’ dagboksnotater fra perioden som kreftpasient. Forestillingen forteller om å få en kreftdiagnose, stå i en krise og finne styrke når man trenger det som mest. Tekst, musikk og scenografi følger en personlig, men ikke privat fortelling om det sårbare, brutale og håpefulle.\n\nOnsdag 17. februar 2027 kl. 19.30–20.40 på Lillescenen i Tromsø Kulturhus. Ordinærbillett koster 320 kr, honnørbillett 300 kr og billett for personer under 30 år 175 kr. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ae-e-her/)."
+  },
+  "en": {
+    "title": "Nordlysfestivalen – Æ e her",
+    "lead": "Eva Dons tells a personal story about a cancer diagnosis, crisis and finding strength when life puts us to the test.",
+    "text": "“Æ e her” (“I Am Here”) draws on Eva Dons’ diary notes from the period when she was a cancer patient. The performance tells of receiving a cancer diagnosis, facing a crisis and finding strength when it is needed most. Text, music and scenography shape a personal, but not private, story about vulnerability, hardship and hope.\n\nWednesday 17 February 2027, 19:30–20:40, at Lillescenen, Tromsø Kulturhus. Standard tickets cost NOK 320, concession tickets NOK 300, and tickets for under-30s NOK 175. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ae-e-her/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/16_9-skjerm.jpg",
+  "bildetekst_no": "Arrangørbilde for Nordlysfestivalen – Æ e her.",
+  "bildetekst_en": "Organizer image for Nordlysfestivalen – Æ e her.",
+  "kilde_navn": "Tromsø Kulturhus / Nordlysfestivalen",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ae-e-her/",
+  "status": "publisert"
+}
