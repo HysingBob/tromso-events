@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-03-riksteatret-kakejazz",
+  "start": "2027-02-03T18:00",
+  "slutt": "2027-02-03T19:15",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Ordinær: 320 kr; gruppe (min. 4): 262 kr per billett",
+  "gratis": false,
+  "kategori": [
+    "Scene"
+  ],
+  "aldersgrense": "Passer for barn fra 5 år",
+  "no": {
+    "tittel": "Riksteatret: Kakejazz",
+    "ingress": "En familieforestilling med kakefest, kaos og kreative krumspring.",
+    "tekst": "Familien Grytebust skal bake kake, men får en telefon fra jazzklubben Den blå mugge: Et jazzorkester har avlyst, og mamma og pappa må på scenen. Når barna blir alene, kan de lage akkurat den kaken de vil. «Kakejazz» er en familieforestilling fra Riksteatret, full av humor, rytme og oppfinnsomhet.\n\nOnsdag 3. februar 2027 kl. 18.00 på Hovedscenen i Tromsø Kulturhus. Forestillingen varer i 75 minutter uten pause. Ordinærbillett koster 320 kr. Gruppepris for minst fire billetter er 262 kr per billett. Passer for barn fra 5 år. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/riksteatret-kakejazz/)."
+  },
+  "en": {
+    "title": "Riksteatret: Kakejazz",
+    "lead": "A family show full of cake-baking, chaos and creative fun.",
+    "text": "The Grytebust family are about to bake a cake when a call comes from the Blue Mug jazz club: a jazz orchestra has cancelled, and Mum and Dad are needed on stage. When the children are left on their own, they can make any cake they like. Kakejazz is a Riksteatret family show full of humour, rhythm and imagination.\n\nWednesday 3 February 2027 at 18:00 on the Main Stage at Tromsø Kulturhus. The performance lasts 75 minutes with no interval. A standard ticket costs NOK 320. The group rate is NOK 262 per ticket for groups of at least four. Suitable for children aged 5 and over. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/riksteatret-kakejazz/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/05/Digital-Plakat-liggende-1360-x-768-Riksteatret-kakejazz-1.jpg",
+  "bildetekst_no": "Arrangørplakat for Riksteatret: Kakejazz.",
+  "bildetekst_en": "Organizer poster for Riksteatret: Kakejazz.",
+  "kilde_navn": "Tromsø Kulturhus / Riksteatret",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/riksteatret-kakejazz/",
+  "status": "publisert"
+}
