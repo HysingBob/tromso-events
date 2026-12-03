@@ -75,7 +75,7 @@ test('the ticket note sits under the ticket link and never claims availability',
   const e={...sample('2027-02-01-billett-test','2027-02-01T20:00'),bilde:'images/test.webp',kilde_navn:'Arrangør',kilde_url:'https://example.org/billetter'};
   const now=new Date('2027-01-01T00:00:00Z');
   const no=eventPage('no',e,[e],now), en=eventPage('en',e,[e],now);
-  assert.match(no,/class="ticket-link"[^]*?<\/a><p class="ticket-note">Billettstatus er ikke sjekket for alle arrangementer — sjekk hos arrangøren\.<\/p>/);
+  assert.match(no,/class="ticket-link"[^]*?<\/a><p class="ticket-note">Billettstatus er ikke kontrollert for alle arrangementer\. Se arrangørens side for oppdatert informasjon\.<\/p>/);
   assert.match(en,/class="ticket-note">Ticket availability is not checked for every event — check with the organiser\.<\/p>/);
   assert.doesNotMatch(no,/utsolgt|utsolde/i, 'notata skal ikkje påstå noko om tilgjenge');
   // Eit arrangement utan kjelde-lenke skal heller ikkje få notata.
