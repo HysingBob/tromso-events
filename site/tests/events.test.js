@@ -67,6 +67,21 @@ test('verified real events retain their organiser link', () => {
   assert.match(eventPage('no',e,[e],new Date('2027-01-01T00:00:00Z')),/Billetter og mer info/);
 });
 
+// Brødtekst kan innehalde «[tekst](https://…)». Han skal verte ein ekte lenke,
+// ikkje rå markdown, medan all annan tekst (og rå HTML) framleis vert eskapert.
+test('markdown links in the body text become anchors, everything else stays escaped', () => {
+  const {eventPage}=require('../lib/render');
+  const e={...sample('2027-02-01-lenke-test','2027-02-01T20:00'),bilde:'images/test.webp',
+    no:{tittel:'Lenke',tekst:'Første avsnitt.\n\nMer info hos [Arrangøren](https://example.org/program/x?a=1&b=2).\n\n<script>alert(1)</script> og [javascript](javascript:alert(1)).'}};
+  const page=eventPage('no',e,[e],new Date('2027-01-01T00:00:00Z'));
+  assert.match(page,/<p>Mer info hos <a href="https:\/\/example\.org\/program\/x\?a=1&amp;b=2" rel="noopener noreferrer">Arrangøren<\/a>\.<\/p>/);
+  assert.doesNotMatch(page,/\[Arrangøren\]\(|\)\)<\/p>|\(https:\/\/example\.org\/program\/x\?a=1&b=2\)/);
+  assert.doesNotMatch(page,/<script>alert\(1\)<\/script>/);
+  assert.match(page,/&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
+  assert.doesNotMatch(page,/<a href="javascript:/);
+  assert.match(page,/\[javascript\]\(javascript:alert\(1\)\)/);
+});
+
 // Billettstatus-ansvarsfråskriving (Bob/Editor 2026-12-03): nøytral line rett
 // under billettknappen. Ho skal ikkje påstå noko om tilgjenge — berre seie at
 // status ikkje er sjekka for alle — so ho kan aldri motsmote prosa-«utsolgt».
