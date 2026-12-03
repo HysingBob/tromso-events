@@ -4,28 +4,29 @@
   "sted": "Aurora Kino Fokus",
   "sted_kort": "Aurora kino",
   "adresse": "Grønnegata 100, 9008 Tromsø",
-  "pris": "165 kr (ordinærbillett)",
+  "pris": "165 kr (ordinær); 145 kr (honnør); 140 kr (Ung kulturrabatt 13–19 år)",
+  "gratis": false,
   "kategori": [
     "Film"
   ],
-  "gratis": false,
+  "aldersgrense": "12 år",
+  "visningstider": [
+    "19:30"
+  ],
   "no": {
     "tittel": "The Phoenix of Stoke",
-    "ingress": "Skikjørerne Cody Townsend og Nikolai Schirmer prøver å bestige og kjøre ned The Wizard i Alaskas Tordrillofjell.",
-    "tekst": "Aurora omtaler visningen som en førpremiere med regissør Nikolai Schirmer til stede. Filmen handler om vennskap, klima, risiko og kjærlighet til fjellet.\n\nVisning 3. desember kl. 19.30 i Sal 1. Ordinærbilletten koster 165 kr."
+    "ingress": "Dokumentarfilm om skikjørerne Cody Townsend og Nikolai Schirmer og forsøket på å bestige og kjøre ned fjellet The Wizard i Alaska.",
+    "tekst": "Den legendariske skikjøreren Cody Townsend og norske Nikolai Schirmer slår leir på en isbre i Alaskas Tordrillofjell for å forsøke å bestige og kjøre ned fjellet The Wizard. Filmen handler om vennskap, klima, risiko og kjærligheten til fjellet. Regissør Nikolai Schirmer besøker visningen. Alle billettinntektene går til The Palestinian Center for Child Rights.\n\nFørpremiere torsdag 3. desember kl. 19.30 i Sal 1 på Aurora Kino Fokus. Aldersgrense 12 år. Ordinærbillett koster 165 kroner, honnørbillett 145 kroner og Ung kulturrabatt (13–19 år) 140 kroner. [Les mer og se billettvalg hos Aurora kino](https://fokus.aurorakino.no/f/the-phoenix-of-stoke/1727)."
   },
   "en": {
     "title": "The Phoenix of Stoke",
-    "lead": "Skiers Cody Townsend and Nikolai Schirmer attempt to climb and ski down The Wizard in Alaska’s Tordrillo Mountains.",
-    "text": "Aurora describes this as a preview screening with director Nikolai Schirmer attending. The film is about friendship, climate, risk and a love of the mountains.\n\nScreening on 3 December at 19:30 in Hall 1. An ordinary ticket costs NOK 165."
+    "lead": "A documentary about skiers Cody Townsend and Nikolai Schirmer and their attempt to climb and ski down The Wizard in Alaska.",
+    "text": "Legendary skier Cody Townsend and Norwegian skier Nikolai Schirmer camp on a glacier in Alaska’s Tordrillo Mountains to attempt a climb and ski descent of The Wizard. The film explores friendship, climate, risk, and a love of the mountains. Director Nikolai Schirmer will attend the screening. All ticket income goes to The Palestinian Center for Child Rights.\n\nPreview screening on Thursday 3 December at 19:30 in Screen 1 at Aurora Kino Fokus. Rated 12. A standard ticket costs NOK 165, a senior ticket NOK 145, and the Young Culture Discount ticket (ages 13–19) NOK 140. [More information and ticket options from Aurora Kino](https://fokus.aurorakino.no/f/the-phoenix-of-stoke/1727)."
   },
   "bilde": "https://images.filmgrail.com/1793806878522-blob?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
-  "bildetekst_no": "Filmplakat for The Phoenix of Stoke publisert av Aurora kino.",
-  "bildetekst_en": "Film poster for The Phoenix of Stoke published by Aurora Kino.",
+  "bildetekst_no": "Plakat for The Phoenix of Stoke fra Aurora Kino Fokus sin filmside.",
+  "bildetekst_en": "Poster for The Phoenix of Stoke from Aurora Kino Fokus’s film page.",
   "kilde_navn": "Aurora kino Fokus",
   "kilde_url": "https://fokus.aurorakino.no/f/the-phoenix-of-stoke/1727",
-  "status": "venter",
-  "visningstider": [
-    "19:30"
-  ]
+  "status": "publisert"
 }
