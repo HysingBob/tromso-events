@@ -106,3 +106,21 @@ body.page-front{background-image:url("/assets/textures/wood-plank-2-dark.webp");
   .stat-number{font-size:32px}
   .front-section h2{font-size:29px}
 }
+
+/* --- kortbilete (Henrik 2026-12-03): same dempa farge på telefon som på
+   datamaskin. Peikar: full farge ved hover/fokus. Touch: full farge berre
+   medan fingeren er nede (:active) — eit kort glimt av farge ved trykk, så
+   glir biletet tilbake til dempa. iOS held :hover etter trykk, difor blir
+   han nullstilt innanfor (hover:none). --- */
+.page-front .event-card .card-art img{filter:sepia(.5) saturate(.7) contrast(.92);transition:filter .35s ease}
+@media (hover:hover){
+  .page-front .event-card:hover .card-art img,
+  .page-front .event-card:focus-visible .card-art img{filter:none}
+}
+@media (hover:none){
+  .page-front .event-card:hover .card-art img{filter:sepia(.5) saturate(.7) contrast(.92)}
+  .page-front .event-card:active .card-art img{filter:none;transition-duration:.06s}
+}
+@media (prefers-reduced-motion:reduce){
+  .page-front .event-card .card-art img{transition:none}
+}
