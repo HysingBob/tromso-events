@@ -4,29 +4,29 @@
   "sted": "Aurora Kino Fokus",
   "sted_kort": "Aurora kino",
   "adresse": "Grønnegata 100, 9008 Tromsø",
-  "pris": "165 kr (ordinærbillett)",
+  "pris": "165 kr (ordinær); 145 kr (honnør og barn); 140 kr (Ung kulturrabatt 13–19 år)",
+  "gratis": false,
   "kategori": [
     "Film"
   ],
   "aldersgrense": "15 år",
-  "gratis": false,
+  "visningstider": [
+    "18:00"
+  ],
   "no": {
     "tittel": "Violent Night",
-    "ingress": "En gruppe kjeltringer holder en familie som gisler under et innbrudd på julaften, men julenissen dukker opp.",
-    "tekst": "Den utslitte julenissen må beskytte familien mot banden. Filmen har 15-årsgrense for blodige og nærgående volds- og drapsskildringer.\n\nVisning 3. desember kl. 18.00 i Sal 3. Ordinærbilletten koster 165 kr."
+    "ingress": "En sort julekomedie der Julenissen møter en gjeng kriminelle under et innbrudd på julaften.",
+    "tekst": "På julaften bryter en gjeng kriminelle seg inn i et herskapshus og tar familien som gisler. De får en uventet motstander når Julenissen dukker opp. Filmen er regissert av Tommy Wirkola.\n\nVisning torsdag 3. desember kl. 18.00 i Sal 3 på Aurora Kino Fokus. Aldersgrense 15 år. Ordinærbillett koster 165 kroner, honnør- og barnebillett 145 kroner, og Ung kulturrabatt (13–19 år) 140 kroner. [Les mer og se billettvalg hos Aurora kino](https://fokus.aurorakino.no/f/violent-night/497)."
   },
   "en": {
     "title": "Violent Night",
-    "lead": "A gang holds a family hostage during a Christmas Eve break-in, but Santa Claus turns up.",
-    "text": "The exhausted Santa must protect the family from the gang. The film has a 15 age rating for bloody and graphic violence.\n\nScreening on 3 December at 18:00 in Hall 3. An ordinary ticket costs NOK 165."
+    "lead": "A dark Christmas comedy in which Santa Claus encounters a group of criminals during a Christmas Eve break-in.",
+    "text": "On Christmas Eve, a group of criminals break into a mansion and take the family hostage. They meet an unexpected opponent when Santa Claus arrives. The film is directed by Tommy Wirkola.\n\nScreening on Thursday 3 December at 18:00 in Screen 3 at Aurora Kino Fokus. Rated 15. A standard ticket costs NOK 165; senior and child tickets cost NOK 145; the Young Culture Discount ticket (ages 13–19) costs NOK 140. [More information and ticket options from Aurora Kino](https://fokus.aurorakino.no/f/violent-night/497)."
   },
   "bilde": "https://images.filmgrail.com/1663271447319?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
-  "bildetekst_no": "Filmplakat for Violent Night publisert av Aurora kino.",
-  "bildetekst_en": "Film poster for Violent Night published by Aurora Kino.",
+  "bildetekst_no": "Plakat for Violent Night fra Aurora Kino Fokus sin filmside.",
+  "bildetekst_en": "Poster for Violent Night from Aurora Kino Fokus’s film page.",
   "kilde_navn": "Aurora kino Fokus",
   "kilde_url": "https://fokus.aurorakino.no/f/violent-night/497",
-  "status": "venter",
-  "visningstider": [
-    "18:00"
-  ]
+  "status": "publisert"
 }
