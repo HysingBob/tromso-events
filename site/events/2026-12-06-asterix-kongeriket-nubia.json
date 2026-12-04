@@ -1,34 +1,34 @@
 {
-  "id": "2026-12-06-asterix-kongeriket-nubia",
-  "start": "2026-12-06T11:15",
-  "sted": "Aurora Kino Fokus",
-  "sted_kort": "Aurora kino",
-  "adresse": "Grønnegata 100, 9008 Tromsø",
-  "pris": "165 kr (ordinærbillett)",
-  "kategori": [
-    "Film"
-  ],
-  "malgruppe": [
-    "Familie"
-  ],
-  "gratis": false,
-  "no": {
-    "tittel": "Asterix: Kongeriket Nubia",
-    "ingress": "Et uhell med en trylledrikk forvandler gallerne til små barn, og Asterix og Obelix reiser til Nubia etter en motgift.",
-    "tekst": "De prøver også å redde landsbyen fra romernes angrep. Visningen er utekstet med norsk tale.\n\nVisning 6. desember kl. 11.15 i Sal 5. Ordinærbilletten koster 165 kr."
-  },
-  "en": {
-    "title": "Asterix: Kongeriket Nubia",
-    "lead": "A potion accident turns the Gauls into children, and Asterix and Obelix travel to Nubia to find an antidote.",
-    "text": "They also try to save their village from the Roman attack. This screening is in Norwegian without subtitles.\n\nScreening on 6 December at 11:15 in Hall 5. An ordinary ticket costs NOK 165."
-  },
-  "bilde": "https://images.filmgrail.com/mediaserver/movies/asterix-kongeriket-nubia-9437/poster/1795433834586?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
-  "bildetekst_no": "Filmplakat for Asterix: Kongeriket Nubia publisert av Aurora kino.",
-  "bildetekst_en": "Film poster for Asterix: Kongeriket Nubia published by Aurora Kino.",
-  "kilde_navn": "Aurora kino Fokus",
-  "kilde_url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
-  "status": "venter",
-  "visningstider": [
-    "11:15"
-  ]
+ "id": "2026-12-06-asterix-kongeriket-nubia",
+ "start": "2026-12-06T11:15",
+ "sted": "Aurora Kino Fokus",
+ "sted_kort": "Aurora kino",
+ "adresse": "Grønnegata 100, 9008 Tromsø",
+ "pris": "165 kr (ordinærbillett)",
+ "kategori": [
+  "Film"
+ ],
+ "malgruppe": [
+  "Familie"
+ ],
+ "gratis": false,
+ "no": {
+  "tittel": "Asterix: Kongeriket Nubia",
+  "ingress": "Et uhell med en trylledrikk forvandler gallerne til små barn, og Asterix og Obelix reiser til Nubia etter en motgift.",
+  "tekst": "De prøver også å redde landsbyen fra romernes angrep. Visningen er utekstet med norsk tale.\n\nVisning 6. desember kl. 11.15 i Sal 5. Ordinærbilletten koster 165 kr."
+ },
+ "en": {
+  "title": "Asterix: Kongeriket Nubia",
+  "lead": "A potion accident turns the Gauls into children, and Asterix and Obelix travel to Nubia to find an antidote.",
+  "text": "They also try to save their village from the Roman attack. This screening is in Norwegian without subtitles.\n\nScreening on 6 December at 11:15 in Hall 5. An ordinary ticket costs NOK 165."
+ },
+ "bilde": "https://images.filmgrail.com/mediaserver/movies/asterix-kongeriket-nubia-9437/poster/1795433834586?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+ "bildetekst_no": "Filmplakat for Asterix: Kongeriket Nubia publisert av Aurora kino.",
+ "bildetekst_en": "Film poster for Asterix: Kongeriket Nubia published by Aurora Kino.",
+ "kilde_navn": "Aurora kino Fokus",
+ "kilde_url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
+ "status": "publisert",
+ "visningstider": [
+  "11:15"
+ ]
 }
