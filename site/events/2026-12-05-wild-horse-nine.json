@@ -1,32 +1,32 @@
 {
- "id": "2026-12-05-wild-horse-nine",
- "start": "2026-12-05T20:30",
- "sted": "Aurora Kino Fokus",
- "sted_kort": "Aurora kino",
- "adresse": "Grønnegata 100, 9008 Tromsø",
- "pris": "165 kr (ordinærbillett)",
- "kategori": [
-  "Film"
- ],
- "aldersgrense": "15 år",
- "gratis": false,
- "no": {
-  "tittel": "Wild Horse Nine",
-  "ingress": "Før militærkuppet i Chile i 1973 blir to CIA-agenter sendt fra Santiago til Påskeøya.",
-  "tekst": "Der møter Chris og Lee nye konspirasjoner og gamle spenninger. Filmen har 15-årsgrense; unge ned til 12 år kan se den sammen med voksne.\n\nVisning 5. desember kl. 20.30 i Sal 3. Ordinærbilletten koster 165 kr."
- },
- "en": {
-  "title": "Wild Horse Nine",
-  "lead": "Before Chile’s 1973 coup, two CIA agents are sent from Santiago to Easter Island.",
-  "text": "There, Chris and Lee face new conspiracies and old tensions. The film has a 15 age rating; viewers as young as 12 may attend with an adult.\n\nScreening on 5 December at 20:30 in Hall 3. An ordinary ticket costs NOK 165."
- },
- "bilde": "https://images.filmgrail.com/mediaserver/movies/wild-horse-nine-9262/poster/1792409412781?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
- "bildetekst_no": "Filmplakat for Wild Horse Nine publisert av Aurora kino.",
- "bildetekst_en": "Film poster for Wild Horse Nine published by Aurora Kino.",
- "kilde_navn": "Aurora kino Fokus",
- "kilde_url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
- "status": "publisert",
- "visningstider": [
-  "20:30"
- ]
+  "id": "2026-12-05-wild-horse-nine",
+  "start": "2026-12-05T20:30",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "15 år",
+  "gratis": false,
+  "no": {
+    "tittel": "Wild Horse Nine",
+    "ingress": "Før militærkuppet i Chile i 1973 blir to CIA-agenter sendt fra Santiago til Påskeøya.",
+    "tekst": "Der møter Chris og Lee nye konspirasjoner og gamle spenninger. Filmen har 15-årsgrense; unge ned til 12 år kan se den sammen med voksne.\n\nVisning 5. desember kl. 20.30 i Sal 3. Ordinærbilletten koster 165 kr."
+  },
+  "en": {
+    "title": "Wild Horse Nine",
+    "lead": "Before Chile’s 1973 coup, two CIA agents are sent from Santiago to Easter Island.",
+    "text": "There, Chris and Lee face new conspiracies and old tensions. The film has a 15 age rating; viewers as young as 12 may attend with an adult.\n\nScreening on 5 December at 20:30 in Hall 3. An ordinary ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/wild-horse-nine-9262/poster/1792409412781?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for Wild Horse Nine publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for Wild Horse Nine published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
+  "status": "publisert",
+  "visningstider": [
+    "20:30"
+  ]
 }
