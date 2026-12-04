@@ -1,0 +1,29 @@
+{
+  "id": "2027-02-26-erlend-ropstad-pres-av-bukta-live",
+  "start": "2027-02-26T19:00",
+  "slutt": "2027-02-26T22:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18+",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Erlend Ropstad / pres. av Bukta Live",
+    "ingress": "Erlend Ropstad kommer tilbake til Tromsø med band og lover rock.",
+    "tekst": "Erlend Ropstad og bandet spiller på Bryggeriet Scene. Turneen følger albumet «Det siste lyset», som etter arrangørens omtale vender tilbake til rocken, med lyrikken fortsatt sentralt i musikken.\n\nFredag 26. februar 2027 kl. 19.00–22.00 på Bryggeriet Scene. Aldersgrense: 18+. Arrangøren oppgir ingen pris på arrangementssiden, og Ticketmaster-lenken returnerer 401, så pris er ikke verifisert."
+  },
+  "en": {
+    "title": "Erlend Ropstad / pres. av Bukta Live",
+    "lead": "Erlend Ropstad returns to Tromsø with his band and promises a rock show.",
+    "text": "Erlend Ropstad and his band play at Bryggeriet Scene. The tour follows the album “Det siste lyset”, which the organiser describes as a return to rock, while lyrics remain central to the music.\n\nFriday 26 February 2027, 19:00–22:00 at Bryggeriet Scene. Age limit: 18+. The organiser lists no price on the event page, and the Ticketmaster link returns 401, so the price could not be verified."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6aba1c47e4ad183822b6f85a/1795078164560/Rops_instapost_utentekstV27.jpg?format=1500w",
+  "bildetekst_no": "Arrangørbilde av Erlend Ropstad.",
+  "bildetekst_en": "Organizer image of Erlend Ropstad.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/erlend-ropstad-pres-av-bukta-live",
+  "status": "publisert"
+}
