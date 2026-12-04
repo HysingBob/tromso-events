@@ -1,32 +1,32 @@
 {
- "id": "2026-12-06-ray-gunn",
- "start": "2026-12-06T17:15",
- "sted": "Aurora Kino Fokus",
- "sted_kort": "Aurora kino",
- "adresse": "Grønnegata 100, 9008 Tromsø",
- "pris": "165 kr (ordinærbillett)",
- "kategori": [
-  "Film"
- ],
- "aldersgrense": "12 år",
- "gratis": false,
- "no": {
-  "tittel": "Ray Gunn",
-  "ingress": "I den retrofuturistiske byen Metropia blir privatdetektiven Ray Gunn trukket inn i sin største sak.",
-  "tekst": "Han legger ut på et eventyr sammen med partneren Eye-Ra og superstjernen Venus Nova. Aurora opplyser at barn ned til 9 år kan se filmen sammen med voksne; aldersgrensen er 12 år. Visningen har engelsk tale og norsk tekst.\n\nVisning 6. desember kl. 17.15 i Sal 4. Ordinærbilletten koster 165 kr."
- },
- "en": {
-  "title": "Ray Gunn",
-  "lead": "In the retro-futuristic city of Metropia, private detective Ray Gunn is drawn into his biggest case.",
-  "text": "He sets off on an adventure with his partner Eye-Ra and superstar Venus Nova. Aurora says children from age 9 may attend with an adult; the age rating is 12. This screening has English audio and Norwegian subtitles.\n\nScreening on 6 December at 17:15 in Hall 4. An ordinary ticket costs NOK 165."
- },
- "bilde": "https://images.filmgrail.com/mediaserver/movies/ray-gunn-10121/poster/1795086914549?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
- "bildetekst_no": "Filmplakat for Ray Gunn publisert av Aurora kino.",
- "bildetekst_en": "Film poster for Ray Gunn published by Aurora Kino.",
- "kilde_navn": "Aurora kino Fokus",
- "kilde_url": "https://fokus.aurorakino.no/f/ray-gunn/1742",
- "status": "publisert",
- "visningstider": [
-  "17:15"
- ]
+  "id": "2026-12-06-ray-gunn",
+  "start": "2026-12-06T17:15",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinærbillett)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "12 år",
+  "gratis": false,
+  "no": {
+    "tittel": "Ray Gunn",
+    "ingress": "I den retrofuturistiske byen Metropia blir privatdetektiven Ray Gunn trukket inn i sin største sak.",
+    "tekst": "Han legger ut på et eventyr sammen med partneren Eye-Ra og superstjernen Venus Nova. Aurora opplyser at barn ned til 9 år kan se filmen sammen med voksne; aldersgrensen er 12 år. Visningen har engelsk tale og norsk tekst.\n\nVisning 6. desember kl. 17.15 i Sal 4. Ordinærbilletten koster 165 kr."
+  },
+  "en": {
+    "title": "Ray Gunn",
+    "lead": "In the retro-futuristic city of Metropia, private detective Ray Gunn is drawn into his biggest case.",
+    "text": "He sets off on an adventure with his partner Eye-Ra and superstar Venus Nova. Aurora says children from age 9 may attend with an adult; the age rating is 12. This screening has English audio and Norwegian subtitles.\n\nScreening on 6 December at 17:15 in Hall 4. An ordinary ticket costs NOK 165."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/ray-gunn-10121/poster/1795086914549?optimizer=image&height=378&width=241&aspect_ratio=1:1.5684647302904564",
+  "bildetekst_no": "Filmplakat for Ray Gunn publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for Ray Gunn published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/ray-gunn/1742",
+  "status": "publisert",
+  "visningstider": [
+    "17:15"
+  ]
 }
