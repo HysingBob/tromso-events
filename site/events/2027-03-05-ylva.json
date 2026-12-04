@@ -1,0 +1,29 @@
+{
+  "id": "2027-03-05-ylva",
+  "start": "2027-03-05T20:00",
+  "slutt": "2027-03-05T21:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "YLVA",
+    "ingress": "YLVA kommer til Bryggeriet Scene med sin første norgesturné, «Maskulin Tour».",
+    "tekst": "YLVA tar «Maskulin Tour» til Bryggeriet Scene. Som liveartist kombinerer hun vokal, dans og scenografi.\n\nFredag 5. mars 2027 på Bryggeriet Scene. Dørene åpner kl. 20.00, og konserten starter kl. 21.00. Tankrommet åpner kl. 18.00. Aldersgrense: 18 år. [Les mer hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/ylva)."
+  },
+  "en": {
+    "title": "YLVA",
+    "lead": "YLVA brings her first Norwegian tour, “Maskulin Tour”, to Bryggeriet Scene.",
+    "text": "YLVA brings “Maskulin Tour” to Bryggeriet Scene. As a live artist, she combines vocals, dance and stage design.\n\nFriday 5 March 2027 at Bryggeriet Scene. Doors open at 20:00, and the concert starts at 21:00. Tankrommet opens at 18:00. Age limit: 18. [More information from Bryggeriet Scene](https://www.bryggerietscene.no/program2/ylva)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6af1904be5f430702d32524f/1795078182027/ylva.maskulintour.troms%C3%B8.4x5.png?format=1500w",
+  "bildetekst_no": "Pressebilde for YLVA.",
+  "bildetekst_en": "Press photo of YLVA.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/ylva",
+  "status": "publisert"
+}
