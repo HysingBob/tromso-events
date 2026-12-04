@@ -1,0 +1,29 @@
+{
+  "id": "2027-02-27-bendik",
+  "start": "2027-02-27T21:00",
+  "slutt": "2027-02-27T21:30",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18+",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Bendik",
+    "ingress": "Bendik tar albumet «Hysj» med på klubbturné og spiller på Bryggeriet.",
+    "tekst": "Bendik tar albumet «Hysj» med på klubbturné vinteren 2027. På scenen står hun med bandet hun har spilt med i over ti år. De spiller materiale fra det siste albumet og låter fra Bendiks katalog.\n\nLørdag 27. februar 2027 på Bryggeriet Scene. Dørene åpner kl. 20.00, konsertstart er kl. 21.00, og Tankrommet er åpent fra kl. 18.00. Aldersgrense: 18+. [Les mer hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/bendik)."
+  },
+  "en": {
+    "title": "Bendik",
+    "lead": "Bendik brings the album “Hysj” on a winter 2027 club tour, with a stop at Bryggeriet.",
+    "text": "Bendik takes the album “Hysj” on a club tour in winter 2027. She performs with the band she has played with for more than ten years, playing material from the latest album and songs from her catalogue.\n\nSaturday 27 February 2027 at Bryggeriet Scene. Doors open at 20:00, the concert starts at 21:00, and Tankrommet opens at 18:00. Age limit: 18+. [More from Bryggeriet Scene](https://www.bryggerietscene.no/program2/bendik)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6acf482384c4373c65541361/1795078172090/Bendik%40vangen%E2%92%B8Bj%C3%B8rkEllingsb%C3%B8_Instagram-0853.jpg?format=1500w",
+  "bildetekst_no": "Arrangørbilde av Bendik.",
+  "bildetekst_en": "Organizer image of Bendik.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/bendik",
+  "status": "publisert"
+}
