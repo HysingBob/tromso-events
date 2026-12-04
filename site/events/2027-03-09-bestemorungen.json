@@ -1,0 +1,28 @@
+{
+  "id": "2027-03-09-bestemorungen",
+  "start": "2027-03-09T19:00",
+  "sted": "Kulturhuset i Tromsø (Lillescenen)",
+  "sted_kort": "Kulturhuset",
+  "pris": "390 kr (ordinær), 310 kr (student)",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Bestemorungen",
+    "ingress": "Sindre Olav Fredriksen forteller personlig om å søke drømmen, gå seg vill og finne veien hjem.",
+    "tekst": "I «Bestemorungen» inviterer Sindre Olav Fredriksen publikum inn i en personlig fortellerforestilling om å søke drømmen, gå seg vill og finne veien hjem igjen. Med humor og selvironi forteller han om livsglede, identitet og menneskene som gir oss et sted å høre til.\n\nTirsdag 9. mars 2027 kl. 19.00 på Lillescenen i Kulturhuset i Tromsø. Aldersgrense: 18 år. Personer under 18 kan komme sammen med verge over 25 år etter arrangørens ordning. Ordinær billett koster 390 kr, studentbillett 310 kr. [Les mer hos Kulturhuset](https://kulturhuset.tr.no/arrangement/bestemorungen/)."
+  },
+  "en": {
+    "title": "Bestemorungen",
+    "lead": "Sindre Olav Fredriksen tells a personal story about pursuing a dream, losing his way and finding his way home.",
+    "text": "In “Bestemorungen”, Sindre Olav Fredriksen invites the audience into a personal storytelling performance about pursuing a dream, losing his way and finding his way home again. With humour and self-irony, he reflects on joie de vivre, identity and the people who give us a place to belong.\n\nTuesday 9 March 2027 at 19:00 at Lillescenen, Kulturhuset in Tromsø. Age limit: 18. Under-18s may attend with a guardian over 25, under the organiser’s arrangement. Standard tickets cost NOK 390; student tickets cost NOK 310. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/bestemorungen/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/09/Digital-Plakat-liggende-1360-x-768-Bestemorungen-1-1-scaled.jpg",
+  "bildetekst_no": "Plakat for Bestemorungen.",
+  "bildetekst_en": "Poster for Bestemorungen.",
+  "kilde_navn": "Kulturhuset Tromsø",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/bestemorungen/",
+  "status": "publisert"
+}
