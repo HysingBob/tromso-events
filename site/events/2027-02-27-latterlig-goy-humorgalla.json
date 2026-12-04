@@ -1,0 +1,29 @@
+{
+  "id": "2027-02-27-latterlig-goy-humorgalla",
+  "start": "2027-02-27T19:00",
+  "slutt": "2027-02-27T20:30",
+  "sted": "Kulturhuset i Tromsø (Hovedscenen)",
+  "sted_kort": "Kulturhuset",
+  "pris": "655 kr",
+  "gratis": false,
+  "aldersgrense": "18 år",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Latterlig gøy Humorgalla",
+    "ingress": "Anne-Kat. Hærland, Trine Lise Olsen, Christine Koht og Henrik Thodesen møtes til en humorgalla på Kulturhuset.",
+    "tekst": "Anne-Kat. Hærland, Trine Lise Olsen, Christine Koht og Henrik Thodesen samles til en humorgalla med satire, standup, musikalsk humor, imitasjoner og observasjoner.\n\nLørdag 27. februar 2027 kl. 19.00 på Hovedscenen i Kulturhuset i Tromsø. Varighet 90 minutter. Aldersgrense 18 år. Personer under 18 år kan komme sammen med verge over 25 år, etter arrangørens ordning. Billetten koster 655 kr. [Les mer hos Kulturhuset](https://kulturhuset.tr.no/arrangement/latterlig-goy-humorgalla/)."
+  },
+  "en": {
+    "title": "Latterlig gøy Humorgalla",
+    "lead": "Anne-Kat. Hærland, Trine Lise Olsen, Christine Koht and Henrik Thodesen come together for a comedy gala at Kulturhuset.",
+    "text": "Anne-Kat. Hærland, Trine Lise Olsen, Christine Koht and Henrik Thodesen share the stage for a comedy gala featuring satire, stand-up, musical comedy, impressions and observations.\n\nSaturday 27 February 2027 at 19:00 on the Main Stage at Kulturhuset in Tromsø. The show lasts 90 minutes. Age limit: 18. People under 18 may attend with a guardian over 25, under the organiser’s arrangement. Tickets cost NOK 655. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/latterlig-goy-humorgalla/)."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/Digital-Plakat-liggende-1360-x-768-Latterlig-goy-Humorgalla-1.jpg",
+  "bildetekst_no": "Plakat for Latterlig gøy Humorgalla.",
+  "bildetekst_en": "Poster for Latterlig gøy Humorgalla.",
+  "kilde_navn": "Kulturhuset Tromsø",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/latterlig-goy-humorgalla/",
+  "status": "publisert"
+}
