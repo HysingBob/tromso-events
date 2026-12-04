@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Arktisk Filharmoni – Førjulsballetten
 DTSTART;TZID=Europe/Oslo:20261204T180000
 DTEND;TZID=Europe/Oslo:20261204T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:arktisk-filharmoni-forjulsballetten-20261204T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/arktisk-filharmoni-forjulsballet
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:Arktisk Filharmoni – Førjulsballetten
 DTSTART;TZID=Europe/Oslo:20261205T140000
 DTEND;TZID=Europe/Oslo:20261205T160000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:arktisk-filharmoni-forjulsballetten-20261205T1400@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/arktisk-filharmoni-forjulsballet
@@ -51,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Arktisk Filharmoni – Førjulsballetten
 DTSTART;TZID=Europe/Oslo:20261206T140000
 DTEND;TZID=Europe/Oslo:20261206T160000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:arktisk-filharmoni-forjulsballetten-20261206T1400@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/arktisk-filharmoni-forjulsballet
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:Riksteatret: Apestjernen
 DTSTART;TZID=Europe/Oslo:20261208T170000
 DTEND;TZID=Europe/Oslo:20261208T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:riksteatret-apestjernen-20261208T1700@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/riksteatret-apestjernen/
@@ -76,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Inge Bremnes – Mot Lys – Juleturné 2026
 DTSTART;TZID=Europe/Oslo:20261211T200000
 DTEND;TZID=Europe/Oslo:20261211T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:mot-lys-en-middels-jul-med-inge-bremnes-20261211T2000@kulturhuset.tr.n
  o
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -90,7 +90,7 @@ BEGIN:VEVENT
 SUMMARY:Swingende Jul med Ishavsbyen Storband
 DTSTART;TZID=Europe/Oslo:20261212T130000
 DTEND;TZID=Europe/Oslo:20261212T150000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:swingende-jul-med-ishavsbyen-storband-20261212T1300@kulturhuset.tr.no
 LOCATION:Forum\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/swingende-jul-med-ishavsbyen-sto
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:Vin til jul – vinsmaking med Kjell-Gabriel Hendrichs
 DTSTART;TZID=Europe/Oslo:20261212T160000
 DTEND;TZID=Europe/Oslo:20261212T180000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:vin-til-jul-vinsmaking-med-kjell-gabriel-hendrichs-20261212T1600@kultu
  rhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
@@ -117,7 +117,7 @@ BEGIN:VEVENT
 SUMMARY:JAN GUNNAR HOFF – STILLE LYS – special guest JØRN HOEL
 DTSTART;TZID=Europe/Oslo:20261212T190000
 DTEND;TZID=Europe/Oslo:20261212T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:jan-gunnar-hoff-stille-lys-20261212T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/jan-gunnar-hoff-stille-lys/
@@ -129,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Cheza Dansestudio – New Era
 DTSTART;TZID=Europe/Oslo:20261213T180000
 DTEND;TZID=Europe/Oslo:20261213T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:cheza-dansestudio-new-era-20261213T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/cheza-dansestudio-new-era/
@@ -141,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:Anders Jektvik
 DTSTART;TZID=Europe/Oslo:20261218T200000
 DTEND;TZID=Europe/Oslo:20261218T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:anders-jektvik-20261218T2000@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/anders-jektvik/
@@ -153,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:Jula er her – Alexandra Rotan & venner
 DTSTART;TZID=Europe/Oslo:20261219T190000
 DTEND;TZID=Europe/Oslo:20261219T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:jula-er-her-alexandra-rotan-venner-2-20261219T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/jula-er-her-alexandra-rotan-venn
@@ -166,7 +166,7 @@ BEGIN:VEVENT
 SUMMARY:Adam Douglas – An American Holiday 2026
 DTSTART;TZID=Europe/Oslo:20261220T190000
 DTEND;TZID=Europe/Oslo:20261220T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:adam-douglas-an-american-holiday-2026-20261220T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/adam-douglas-an-american-holiday
@@ -179,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:Du ser ut som meg – utstilling
 DTSTART;TZID=Europe/Oslo:20261221T180000
 DTEND;TZID=Europe/Oslo:20261221T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:du-ser-ut-som-meg-utstilling-20261221T1800@kulturhuset.tr.no
 LOCATION:Galleriet\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/du-ser-ut-som-meg-utstilling/
@@ -191,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Christel Alsos – I den kalde vinter
 DTSTART;TZID=Europe/Oslo:20261221T190000
 DTEND;TZID=Europe/Oslo:20261221T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:christel-alsos-i-den-kalde-vinter-20261221T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/christel-alsos-i-den-kalde-vinte
@@ -204,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:Operagalla – Musikalsk festaften
 DTSTART;TZID=Europe/Oslo:20270109T180000
 DTEND;TZID=Europe/Oslo:20270109T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:operagalla-musikalsk-festaften-20270109T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/operagalla-musikalsk-festaften/
@@ -216,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:Operagalla – Musikalsk festaften
 DTSTART;TZID=Europe/Oslo:20270110T180000
 DTEND;TZID=Europe/Oslo:20270110T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:operagalla-musikalsk-festaften-20270110T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/operagalla-musikalsk-festaften/
@@ -228,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Erik Bye i 100!
 DTSTART;TZID=Europe/Oslo:20270114T180000
 DTEND;TZID=Europe/Oslo:20270114T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:erik-bye-i-100-20270114T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/erik-bye-i-100/
@@ -240,7 +240,7 @@ BEGIN:VEVENT
 SUMMARY:Dora Thorallsdottir – FØKK
 DTSTART;TZID=Europe/Oslo:20270115T190000
 DTEND;TZID=Europe/Oslo:20270115T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143721Z
 UID:dora-thorallsdottir-fokk-20270115T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/dora-thorallsdottir-fokk/
@@ -252,7 +252,7 @@ BEGIN:VEVENT
 SUMMARY:Musikkhistorien sykt fort
 DTSTART;TZID=Europe/Oslo:20270127T180000
 DTEND;TZID=Europe/Oslo:20270127T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:musikkhistorien-sykt-fort-20270127T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/musikkhistorien-sykt-fort/
@@ -265,7 +265,7 @@ SUMMARY:Jørn Hoel & Steinar Albrigtsen -70+70\, to stemmer fra et levd li
  v
 DTSTART;TZID=Europe/Oslo:20270129T190000
 DTEND;TZID=Europe/Oslo:20270129T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:jorn-hoel-steinar-albrigtsen-7070-to-stemmer-fra-et-levd-liv-20270129T
  1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -279,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:Simple Music Ensemble – Spirited Away
 DTSTART;TZID=Europe/Oslo:20270130T190000
 DTEND;TZID=Europe/Oslo:20270130T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:simple-music-ensemble-spirited-away-20270130T1900@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/simple-music-ensemble-spirited-a
@@ -292,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:Riksteatret: Kakejazz
 DTSTART;TZID=Europe/Oslo:20270203T180000
 DTEND;TZID=Europe/Oslo:20270203T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:riksteatret-kakejazz-20270203T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/riksteatret-kakejazz/
@@ -304,7 +304,7 @@ BEGIN:VEVENT
 SUMMARY:Emil Kárlsen
 DTSTART;TZID=Europe/Oslo:20270204T200000
 DTEND;TZID=Europe/Oslo:20270204T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:emil-karlsen-20270204T2000@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/emil-karlsen/
@@ -316,7 +316,7 @@ BEGIN:VEVENT
 SUMMARY:The Wall – performed by Friends of Floyd
 DTSTART;TZID=Europe/Oslo:20270205T180000
 DTEND;TZID=Europe/Oslo:20270205T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:pink-floyds-the-wall-in-concert-20270205T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/
@@ -328,7 +328,7 @@ BEGIN:VEVENT
 SUMMARY:The Wall – performed by Friends of Floyd
 DTSTART;TZID=Europe/Oslo:20270206T170000
 DTEND;TZID=Europe/Oslo:20270206T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:pink-floyds-the-wall-in-concert-20270206T1700@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/
@@ -340,7 +340,7 @@ BEGIN:VEVENT
 SUMMARY:The Dark Side of the Moon – performed by Friends of Floyd
 DTSTART;TZID=Europe/Oslo:20270205T210000
 DTEND;TZID=Europe/Oslo:20270205T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:pink-floyds-dark-side-of-the-moon-in-concert-20270205T2100@kulturhuset
  .tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -354,7 +354,7 @@ BEGIN:VEVENT
 SUMMARY:The Dark Side of the Moon – performed by Friends of Floyd
 DTSTART;TZID=Europe/Oslo:20270206T200000
 DTEND;TZID=Europe/Oslo:20270206T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:pink-floyds-dark-side-of-the-moon-in-concert-20270206T2000@kulturhuset
  .tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -369,7 +369,7 @@ SUMMARY:Nordlysfestivalen – Tognetti\, Vänskä og Arktisk Filharmoni
  – Fra Bach til Pink Floyd
 DTSTART;TZID=Europe/Oslo:20270212T190000
 DTEND;TZID=Europe/Oslo:20270212T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-tognetti-vanska-og-arktisk-filharmoni-fra-bach-til-p
  ink-floyd-20270212T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -383,7 +383,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – Trio Oro
 DTSTART;TZID=Europe/Oslo:20270213T120000
 DTEND;TZID=Europe/Oslo:20270213T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-trio-oro-20270213T1200@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordlysfestivalen-trio-oro/
@@ -395,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – Stormnatt – Habaneroz
 DTSTART;TZID=Europe/Oslo:20270213T210000
 DTEND;TZID=Europe/Oslo:20270213T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-stormnatt-habaneroz-20270213T2100@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordlysfestivalen-stormnatt-haba
@@ -407,7 +407,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – Ad Astra
 DTSTART;TZID=Europe/Oslo:20270214T160000
 DTEND;TZID=Europe/Oslo:20270214T180000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-ad-astra-20270214T1600@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ad-astra/
@@ -419,7 +419,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – UngSy
 DTSTART;TZID=Europe/Oslo:20270216T180000
 DTEND;TZID=Europe/Oslo:20270216T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-ungsy-3-20270216T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ungsy-3/
@@ -431,7 +431,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – Æ e her
 DTSTART;TZID=Europe/Oslo:20270217T193000
 DTEND;TZID=Europe/Oslo:20270217T213000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-ae-e-her-20270217T1930@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordlysfestivalen-ae-e-her/
@@ -443,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – Let Us All Sense
 DTSTART;TZID=Europe/Oslo:20270218T170000
 DTEND;TZID=Europe/Oslo:20270218T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-let-us-all-sense-20270218T1700@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordlysfestivalen-let-us-all-sen
@@ -455,7 +455,7 @@ BEGIN:VEVENT
 SUMMARY:Per Henrik Stenstrøm – Slik takler du idiotene på jobben! 2
 DTSTART;TZID=Europe/Oslo:20270218T190000
 DTEND;TZID=Europe/Oslo:20270218T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:per-henrik-stenstrom-slik-takler-du-idiotene-pa-jobben-2-20270218T1900
  @kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -469,7 +469,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen: Tungrodd – Rahčamuš – Raataminen
 DTSTART;TZID=Europe/Oslo:20270219T190000
 DTEND;TZID=Europe/Oslo:20270219T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-tungrodd-rahcamus-raataminen-20270219T1900@kulturhus
  et.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -483,7 +483,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – Čuovgamáinnas
 DTSTART;TZID=Europe/Oslo:20270220T140000
 DTEND;TZID=Europe/Oslo:20270220T160000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-cuovgamainnas-20270220T1400@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordlysfestivalen-cuovgamainnas/
@@ -495,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:Nordlysfestivalen – Vaapstenjeanoe – Big River
 DTSTART;TZID=Europe/Oslo:20270220T190000
 DTEND;TZID=Europe/Oslo:20270220T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordlysfestivalen-vaapstenjeanoe-big-river-20270220T1900@kulturhuset.t
  r.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -509,7 +509,7 @@ BEGIN:VEVENT
 SUMMARY:Tee Productions – 30th anniversary
 DTSTART;TZID=Europe/Oslo:20270226T200000
 DTEND;TZID=Europe/Oslo:20270226T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tee-productions-30th-aniversary-20270226T2000@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/tee-productions-30th-aniversary/
@@ -521,7 +521,7 @@ BEGIN:VEVENT
 SUMMARY:Latterlig gøy Humorgalla
 DTSTART;TZID=Europe/Oslo:20270227T190000
 DTEND;TZID=Europe/Oslo:20270227T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:latterlig-goy-humorgalla-20270227T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/latterlig-goy-humorgalla/
@@ -533,7 +533,7 @@ BEGIN:VEVENT
 SUMMARY:Grieg – i full symfoni To norske mesterverk
 DTSTART;TZID=Europe/Oslo:20270304T190000
 DTEND;TZID=Europe/Oslo:20270304T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:grieg-i-full-symfoni-to-norske-mesterverk-20270304T1900@kulturhuset.tr
  .no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -547,7 +547,7 @@ BEGIN:VEVENT
 SUMMARY:Knut Reiersrud og Geir Sundstøl spiller Purcell
 DTSTART;TZID=Europe/Oslo:20270305T200000
 DTEND;TZID=Europe/Oslo:20270305T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:knut-reiersurd-og-geir-sundstol-spiller-purcell-20270305T2000@kulturhu
  set.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -562,7 +562,7 @@ BEGIN:VEVENT
 SUMMARY:Men har du prøvd Yoga? Et standupshow om å skli på isen
 DTSTART;TZID=Europe/Oslo:20270306T190000
 DTEND;TZID=Europe/Oslo:20270306T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:men-har-du-provd-yoga-et-standupshow-om-a-skli-pa-isen-20270306T1900@k
  ulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
@@ -576,7 +576,7 @@ BEGIN:VEVENT
 SUMMARY:Hvis Gud Vil – En standupforestilling av Galvan Mehidi
 DTSTART;TZID=Europe/Oslo:20270306T210000
 DTEND;TZID=Europe/Oslo:20270306T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:hvis-gud-vil-en-standupforestilling-av-galvan-mehidi-20270306T2100@kul
  turhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -590,7 +590,7 @@ BEGIN:VEVENT
 SUMMARY:Evig Ung
 DTSTART;TZID=Europe/Oslo:20270312T190000
 DTEND;TZID=Europe/Oslo:20270312T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:evig-ung-20270312T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/evig-ung/
@@ -602,7 +602,7 @@ BEGIN:VEVENT
 SUMMARY:Evig Ung
 DTSTART;TZID=Europe/Oslo:20270313T163000
 DTEND;TZID=Europe/Oslo:20270313T183000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:evig-ung-20270313T1630@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/evig-ung/
@@ -614,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:Erik Mogeno – en buktaler kommer sjelden alene
 DTSTART;TZID=Europe/Oslo:20270314T140000
 DTEND;TZID=Europe/Oslo:20270314T160000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:erik-mogeno-en-buktaler-kommer-sjelden-alene-20270314T1400@kulturhuset
  .tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -629,7 +629,7 @@ SUMMARY:«Balletak på bransjen» – Et stand up show av og med Henrik Fl
  adseth
 DTSTART;TZID=Europe/Oslo:20270320T210000
 DTEND;TZID=Europe/Oslo:20270320T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:balletak-pa-bransjen-et-stand-up-show-av-og-med-henrik-fladseth-202703
  20T2100@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -643,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:Raske menn – 19-års jubileum
 DTSTART;TZID=Europe/Oslo:20270403T183000
 DTEND;TZID=Europe/Oslo:20270403T203000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:raske-menn-19-ars-jubileum-20270403T1830@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/raske-menn-19-ars-jubileum/
@@ -655,7 +655,7 @@ BEGIN:VEVENT
 SUMMARY:Arktisk Filharmoni – Barbereren i Sevilla
 DTSTART;TZID=Europe/Oslo:20270409T190000
 DTEND;TZID=Europe/Oslo:20270409T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:arktisk-filharmoni-barbereren-i-sevilla-20270409T1900@kulturhuset.tr.n
  o
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -669,7 +669,7 @@ BEGIN:VEVENT
 SUMMARY:Kristian Valen – Bare visvas
 DTSTART;TZID=Europe/Oslo:20270410T183000
 DTEND;TZID=Europe/Oslo:20270410T203000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:kristian-valen-bare-visvas-20270410T1830@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/kristian-valen-bare-visvas/
@@ -681,7 +681,7 @@ BEGIN:VEVENT
 SUMMARY:Klatremus og de andre dyrene i Hakkebakkeskogen
 DTSTART;TZID=Europe/Oslo:20270411T120000
 DTEND;TZID=Europe/Oslo:20270411T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:klatremus-og-de-andre-dyrene-i-hakkebakkeskogen-20270411T1200@kulturhu
  set.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -695,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:Japansk vår & Dvořák 8. symfoni
 DTSTART;TZID=Europe/Oslo:20270421T190000
 DTEND;TZID=Europe/Oslo:20270421T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:japansk-var-dvorak-8-symfoni-20270421T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/japansk-var-dvorak-8-symfoni/
@@ -707,7 +707,7 @@ BEGIN:VEVENT
 SUMMARY:Så nære vi var – En hyllest til Lillebjørn Nilsen
 DTSTART;TZID=Europe/Oslo:20270422T190000
 DTEND;TZID=Europe/Oslo:20270422T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:sa-naere-vi-var-en-hyllest-til-lillebjorn-nilsen-20270422T1900@kulturh
  uset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -721,7 +721,7 @@ BEGIN:VEVENT
 SUMMARY:Nils-Ingar Aadne – Tenk det
 DTSTART;TZID=Europe/Oslo:20270424T190000
 DTEND;TZID=Europe/Oslo:20270424T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nils-ingar-aadne-tenk-det-20270424T1900@kulturhuset.tr.no
 LOCATION:Lillescenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nils-ingar-aadne-tenk-det/
@@ -733,7 +733,7 @@ BEGIN:VEVENT
 SUMMARY:Iran Mayen
 DTSTART;TZID=Europe/Oslo:20270424T203000
 DTEND;TZID=Europe/Oslo:20270424T223000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:iran-mayen-20270424T2030@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/iran-mayen/
@@ -745,7 +745,7 @@ BEGIN:VEVENT
 SUMMARY:Vidar Hansen – Kunsten å lese kroppsspråk
 DTSTART;TZID=Europe/Oslo:20270426T190000
 DTEND;TZID=Europe/Oslo:20270426T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:vidar-hansen-kunsten-a-lese-kroppssprak-20270426T1900@kulturhuset.tr.n
  o
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -759,7 +759,7 @@ BEGIN:VEVENT
 SUMMARY:Odyssé
 DTSTART;TZID=Europe/Oslo:20270429T190000
 DTEND;TZID=Europe/Oslo:20270429T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:odysse-20270429T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/odysse/
@@ -771,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:Terje Sporsem & John Brungot – Høy og mørk
 DTSTART;TZID=Europe/Oslo:20270430T183000
 DTEND;TZID=Europe/Oslo:20270430T203000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:terje-sporsem-john-brungot-hoy-og-mork-20270430T1830@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/terje-sporsem-john-brungot-hoy-o
@@ -784,7 +784,7 @@ BEGIN:VEVENT
 SUMMARY:Sangskatten Relæxt
 DTSTART;TZID=Europe/Oslo:20270504T180000
 DTEND;TZID=Europe/Oslo:20270504T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:sangskatten-relaext-3-20270504T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/sangskatten-relaext-3/
@@ -796,7 +796,7 @@ BEGIN:VEVENT
 SUMMARY:Riksteatret: 1984 dub
 DTSTART;TZID=Europe/Oslo:20270508T180000
 DTEND;TZID=Europe/Oslo:20270508T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:riksteatret-1984-dub-20270508T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/riksteatret-1984-dub/
@@ -808,7 +808,7 @@ BEGIN:VEVENT
 SUMMARY:Shrek – The Musical
 DTSTART;TZID=Europe/Oslo:20270520T180000
 DTEND;TZID=Europe/Oslo:20270520T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:shrek-the-musical-20270520T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/shrek-the-musical/
@@ -820,7 +820,7 @@ BEGIN:VEVENT
 SUMMARY:Shrek – The Musical
 DTSTART;TZID=Europe/Oslo:20270521T180000
 DTEND;TZID=Europe/Oslo:20270521T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:shrek-the-musical-20270521T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/shrek-the-musical/
@@ -832,7 +832,7 @@ BEGIN:VEVENT
 SUMMARY:Shrek – The Musical
 DTSTART;TZID=Europe/Oslo:20270522T130000
 DTEND;TZID=Europe/Oslo:20270522T150000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:shrek-the-musical-20270522T1300@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/shrek-the-musical/
@@ -844,7 +844,7 @@ BEGIN:VEVENT
 SUMMARY:Griegs a-mollkonsert
 DTSTART;TZID=Europe/Oslo:20270527T190000
 DTEND;TZID=Europe/Oslo:20270527T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:griegs-a-mollkonsert-20270527T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/griegs-a-mollkonsert/
@@ -856,7 +856,7 @@ BEGIN:VEVENT
 SUMMARY:ISELIN GUTTORMSEN – KOMMER – Jakten på org*asmen
 DTSTART;TZID=Europe/Oslo:20270529T183000
 DTEND;TZID=Europe/Oslo:20270529T203000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:iselin-guttormsen-kommer-20270529T1830@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/iselin-guttormsen-kommer/
@@ -868,7 +868,7 @@ BEGIN:VEVENT
 SUMMARY:HELDIGvis – Veronica Simoné aka YummyMummy
 DTSTART;TZID=Europe/Oslo:20270904T190000
 DTEND;TZID=Europe/Oslo:20270904T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:heldigvis-veronica-simone-aka-yummymummy-20270904T1900@kulturhuset.tr.
  no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -882,7 +882,7 @@ BEGIN:VEVENT
 SUMMARY:Erlend Osnes – Fire bokstaver
 DTSTART;TZID=Europe/Oslo:20270910T190000
 DTEND;TZID=Europe/Oslo:20270910T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:erlend-osnes-fire-bokstaver-20270910T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/erlend-osnes-fire-bokstaver/
@@ -894,7 +894,7 @@ BEGIN:VEVENT
 SUMMARY:Erlend Osnes – Fire bokstaver
 DTSTART;TZID=Europe/Oslo:20270911T190000
 DTEND;TZID=Europe/Oslo:20270911T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:erlend-osnes-fire-bokstaver-20270911T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/erlend-osnes-fire-bokstaver/
@@ -906,7 +906,7 @@ BEGIN:VEVENT
 SUMMARY:Riksteatret: Prima Facie
 DTSTART;TZID=Europe/Oslo:20270912T180000
 DTEND;TZID=Europe/Oslo:20270912T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:riksteatret-prima-facie-20270912T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/riksteatret-prima-facie/
@@ -918,7 +918,7 @@ BEGIN:VEVENT
 SUMMARY:Verdiløse Menn
 DTSTART;TZID=Europe/Oslo:20270924T190000
 DTEND;TZID=Europe/Oslo:20270924T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdilose-menn-2-20270924T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/verdilose-menn-2/
@@ -930,7 +930,7 @@ BEGIN:VEVENT
 SUMMARY:Tro\, håp og hælvete – Per Kjerstad
 DTSTART;TZID=Europe/Oslo:20271023T190000
 DTEND;TZID=Europe/Oslo:20271023T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tro-hap-og-haelvete-per-kjerstad-20271023T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/tro-hap-og-haelvete-per-kjerstad
@@ -944,7 +944,7 @@ SUMMARY:The Johnny Cash & June Carter Show – 15 years from Jackson to Fo
  lsom
 DTSTART;TZID=Europe/Oslo:20271106T190000
 DTEND;TZID=Europe/Oslo:20271106T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:the-johnny-cash-june-carter-show-15-years-from-jackson-to-folsom-20271
  106T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
@@ -958,7 +958,7 @@ BEGIN:VEVENT
 SUMMARY:Fredrik Fornes – Mitt liv som ansatt
 DTSTART;TZID=Europe/Oslo:20271112T190000
 DTEND;TZID=Europe/Oslo:20271112T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:fredrik-fornes-mitt-liv-som-ansatt-20271112T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/fredrik-fornes-mitt-liv-som-ansa
@@ -971,7 +971,7 @@ BEGIN:VEVENT
 SUMMARY:Vår Jul 2027
 DTSTART;TZID=Europe/Oslo:20271120T180000
 DTEND;TZID=Europe/Oslo:20271120T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:var-jul-2027-20271120T1800@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/var-jul-2027/
@@ -983,7 +983,7 @@ BEGIN:VEVENT
 SUMMARY:Nordic Tenors 2027
 DTSTART;TZID=Europe/Oslo:20271216T190000
 DTEND;TZID=Europe/Oslo:20271216T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:nordic-tenors-2027-20271216T1900@kulturhuset.tr.no
 LOCATION:Hovedscenen\, Kulturhuset Tromsø
 URL:https://kulturhuset.tr.no/arrangement/nordic-tenors-2027/
@@ -995,7 +995,7 @@ BEGIN:VEVENT
 SUMMARY:TIL — Start
 DTSTART;TZID=Europe/Oslo:20261206T170000
 DTEND;TZID=Europe/Oslo:20261206T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:til-20261206T1700-start@til.no
 LOCATION:Romssa Arena
 URL:https://www.til.no/terminliste
@@ -1006,142 +1006,9 @@ X-TROMSO-SOURCE:til
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Hunger Games Sunrise On The Reaping
-DTSTART;TZID=Europe/Oslo:20261203T120000
-DTEND;TZID=Europe/Oslo:20261203T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-115690-34805@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 2\, Tromsø
-URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
- 1398
-X-IMAGE:https://images.filmgrail.com/1793188381320-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Julenissens Verksted
-DTSTART;TZID=Europe/Oslo:20261203T120000
-DTEND;TZID=Europe/Oslo:20261203T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-110763-34647@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 1\, Tromsø
-URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
- ed-8297/backdrop/1792077315334?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ebenezer
-DTSTART;TZID=Europe/Oslo:20261203T140000
-DTEND;TZID=Europe/Oslo:20261203T160000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-114847-34816@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 1\, Tromsø
-URL:https://fokus.aurorakino.no/f/ebenezer/1588
-X-IMAGE:https://images.filmgrail.com/1794496346576-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexe Det Magiske Riket
-DTSTART;TZID=Europe/Oslo:20261203T171500
-DTEND;TZID=Europe/Oslo:20261203T191500
-DTSTAMP:20261203T084312Z
-UID:aurora-8-116060-34807@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 2\, Tromsø
-URL:https://fokus.aurorakino.no/f/hexe-det-magiske-riket/1590
-X-IMAGE:https://images.filmgrail.com/1795697043368-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:You Can See Everything
-DTSTART;TZID=Europe/Oslo:20261203T120000
-DTEND;TZID=Europe/Oslo:20261203T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-116758-34811@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
-URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
-X-IMAGE:https://images.filmgrail.com/1793796023868-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Markens Grode
-DTSTART;TZID=Europe/Oslo:20261203T120000
-DTEND;TZID=Europe/Oslo:20261203T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-111977-34808@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 4\, Tromsø
-URL:https://fokus.aurorakino.no/f/markens-grode/1574
-X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Velkommen Til Familien
-DTSTART;TZID=Europe/Oslo:20261203T203000
-DTEND;TZID=Europe/Oslo:20261203T223000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-115366-34819@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 3\, Tromsø
-URL:https://fokus.aurorakino.no/f/velkommen-til-familien/1733
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/velkommen-til-fami
- lien-9682/backdrop/1794305709358?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Violent Night
-DTSTART;TZID=Europe/Oslo:20261203T180000
-DTEND;TZID=Europe/Oslo:20261203T200000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-83047-34404@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 3\, Tromsø
-URL:https://fokus.aurorakino.no/f/violent-night/497
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-981/
- backdrop/1697195754959?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hope
-DTSTART;TZID=Europe/Oslo:20261203T200000
-DTEND;TZID=Europe/Oslo:20261203T220000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-116345-34813@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
-URL:https://fokus.aurorakino.no/f/hope/1691
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/hope-9731/backdrop
- /1795775211679?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Talent For Murder
-DTSTART;TZID=Europe/Oslo:20261203T140000
-DTEND;TZID=Europe/Oslo:20261203T160000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-115264-34815@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 3\, Tromsø
-URL:https://fokus.aurorakino.no/f/a-talent-for-murder/1719
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/a-talent-for-murde
- r-9599/backdrop/1794820509474?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Phoenix Of Stoke
-DTSTART;TZID=Europe/Oslo:20261203T193000
-DTEND;TZID=Europe/Oslo:20261203T213000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-115165-34237@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 1\, Tromsø
-URL:https://fokus.aurorakino.no/f/the-phoenix-of-stoke/1727
-X-IMAGE:https://images.filmgrail.com/1793806922633-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Hunger Games Sunrise On The Reaping
 DTSTART;TZID=Europe/Oslo:20261204T143000
 DTEND;TZID=Europe/Oslo:20261204T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115690-34827@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
@@ -1154,31 +1021,19 @@ BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART;TZID=Europe/Oslo:20261204T180000
 DTEND;TZID=Europe/Oslo:20261204T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115933-34868@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/violent-night-2/1569
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-2-93
- 73/backdrop/1793020523900?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Julenissens Verksted
-DTSTART;TZID=Europe/Oslo:20261204T164500
-DTEND;TZID=Europe/Oslo:20261204T184500
-DTSTAMP:20261203T084312Z
-UID:aurora-8-110763-34836@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 3\, Tromsø
-URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
- ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Katten Med Hatten
 DTSTART;TZID=Europe/Oslo:20261204T170000
 DTEND;TZID=Europe/Oslo:20261204T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115703-34863@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/katten-med-hatten/1541
@@ -1187,11 +1042,23 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Julenissens Verksted
+DTSTART;TZID=Europe/Oslo:20261204T164500
+DTEND;TZID=Europe/Oslo:20261204T184500
+DTSTAMP:20261204T143722Z
+UID:aurora-8-110763-34836@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 3\, Tromsø
+URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
+ ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wild Horse Nine
-DTSTART;TZID=Europe/Oslo:20261204T120000
-DTEND;TZID=Europe/Oslo:20261204T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-113932-34864@fokus.aurorakino.no
+DTSTART;TZID=Europe/Oslo:20261204T185000
+DTEND;TZID=Europe/Oslo:20261204T205000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-113932-34865@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/wild-horse-nine/1568
 X-IMAGE:https://images.filmgrail.com/1793881615325-blob?optimizer=image&wi
@@ -1202,7 +1069,7 @@ BEGIN:VEVENT
 SUMMARY:Ebenezer
 DTSTART;TZID=Europe/Oslo:20261204T184000
 DTEND;TZID=Europe/Oslo:20261204T204000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114847-34838@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/ebenezer/1588
@@ -1212,11 +1079,11 @@ X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:You Can See Everything
-DTSTART;TZID=Europe/Oslo:20261204T120000
-DTEND;TZID=Europe/Oslo:20261204T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-116758-34830@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 2\, Tromsø
+DTSTART;TZID=Europe/Oslo:20261204T200000
+DTEND;TZID=Europe/Oslo:20261204T220000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-116758-34831@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
 X-IMAGE:https://images.filmgrail.com/1793796023868-blob?optimizer=image&wi
  dth=1200
@@ -1226,7 +1093,7 @@ BEGIN:VEVENT
 SUMMARY:Asterix Kongeriket Nubia
 DTSTART;TZID=Europe/Oslo:20261204T164500
 DTEND;TZID=Europe/Oslo:20261204T184500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117126-34862@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684
@@ -1235,22 +1102,10 @@ X-IMAGE:https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?op
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Markens Grode
-DTSTART;TZID=Europe/Oslo:20261204T120000
-DTEND;TZID=Europe/Oslo:20261204T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-111977-34839@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 4\, Tromsø
-URL:https://fokus.aurorakino.no/f/markens-grode/1574
-X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pensjonskuppet
 DTSTART;TZID=Europe/Oslo:20261204T143000
 DTEND;TZID=Europe/Oslo:20261204T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112150-34841@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/pensjonskuppet/1550
@@ -1262,19 +1117,19 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn
 DTSTART;TZID=Europe/Oslo:20261204T203000
 DTEND;TZID=Europe/Oslo:20261204T223000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117417-34927@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/ray-gunn/1742
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/ray-gunn-10121/bac
- kdrop/1795086915879?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796290001691-59e58e00793e703c.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Velkommen Til Familien
 DTSTART;TZID=Europe/Oslo:20261204T143000
 DTEND;TZID=Europe/Oslo:20261204T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115366-34833@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/velkommen-til-familien/1733
@@ -1286,7 +1141,7 @@ BEGIN:VEVENT
 SUMMARY:Wildwood
 DTSTART;TZID=Europe/Oslo:20261204T171500
 DTEND;TZID=Europe/Oslo:20261204T191500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115498-34870@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/wildwood/1669
@@ -1298,7 +1153,7 @@ BEGIN:VEVENT
 SUMMARY:Nightborn
 DTSTART;TZID=Europe/Oslo:20261204T213000
 DTEND;TZID=Europe/Oslo:20261204T233000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112635-34871@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/nightborn/1682
@@ -1307,34 +1162,10 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/nightborn-9531/bac
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Everybody Digs Bill Evans
-DTSTART;TZID=Europe/Oslo:20261204T120000
-DTEND;TZID=Europe/Oslo:20261204T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-112624-34825@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 3\, Tromsø
-URL:https://fokus.aurorakino.no/f/everybody-digs-bill-evans/1679
-X-IMAGE:https://images.filmgrail.com/1793803106654-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose
-DTSTART;TZID=Europe/Oslo:20261204T143000
-DTEND;TZID=Europe/Oslo:20261204T163000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-112622-34872@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 3\, Tromsø
-URL:https://fokus.aurorakino.no/f/rose/1626
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/rose-9485/backdrop
- /1792228513282?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sangen Fra Skogene
 DTSTART;TZID=Europe/Oslo:20261204T211500
 DTEND;TZID=Europe/Oslo:20261204T231500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112854-34869@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/sangen-fra-skogene/1668
@@ -1343,10 +1174,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/sangen-fra-skogene
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Rose
+DTSTART;TZID=Europe/Oslo:20261204T143000
+DTEND;TZID=Europe/Oslo:20261204T163000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-112622-34872@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 3\, Tromsø
+URL:https://fokus.aurorakino.no/f/rose/1626
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/rose-9485/backdrop
+ /1792228513282?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Hunger Games Sunrise On The Reaping
 DTSTART;TZID=Europe/Oslo:20261205T143000
 DTEND;TZID=Europe/Oslo:20261205T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115690-34909@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
@@ -1359,31 +1202,19 @@ BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART;TZID=Europe/Oslo:20261205T180000
 DTEND;TZID=Europe/Oslo:20261205T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115933-34920@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/violent-night-2/1569
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-2-93
- 73/backdrop/1793020523900?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Julenissens Verksted
-DTSTART;TZID=Europe/Oslo:20261205T120000
-DTEND;TZID=Europe/Oslo:20261205T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-110763-34899@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 2\, Tromsø
-URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
- ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Katten Med Hatten
 DTSTART;TZID=Europe/Oslo:20261205T110000
 DTEND;TZID=Europe/Oslo:20261205T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115703-34916@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/katten-med-hatten/1541
@@ -1392,10 +1223,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Julenissens Verksted
+DTSTART;TZID=Europe/Oslo:20261205T120000
+DTEND;TZID=Europe/Oslo:20261205T140000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-110763-34899@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 2\, Tromsø
+URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
+ ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wild Horse Nine
 DTSTART;TZID=Europe/Oslo:20261205T203000
 DTEND;TZID=Europe/Oslo:20261205T223000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-113932-34923@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/wild-horse-nine/1568
@@ -1407,7 +1250,7 @@ BEGIN:VEVENT
 SUMMARY:Ebenezer
 DTSTART;TZID=Europe/Oslo:20261205T180000
 DTEND;TZID=Europe/Oslo:20261205T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114847-34910@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/ebenezer/1588
@@ -1419,7 +1262,7 @@ BEGIN:VEVENT
 SUMMARY:Hexe Det Magiske Riket
 DTSTART;TZID=Europe/Oslo:20261205T110000
 DTEND;TZID=Europe/Oslo:20261205T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116060-34894@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/hexe-det-magiske-riket/1590
@@ -1431,7 +1274,7 @@ BEGIN:VEVENT
 SUMMARY:You Can See Everything
 DTSTART;TZID=Europe/Oslo:20261205T140000
 DTEND;TZID=Europe/Oslo:20261205T160000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116758-34913@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
@@ -1443,7 +1286,7 @@ BEGIN:VEVENT
 SUMMARY:Asterix Kongeriket Nubia
 DTSTART;TZID=Europe/Oslo:20261205T140000
 DTEND;TZID=Europe/Oslo:20261205T160000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117126-34974@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684
@@ -1452,22 +1295,10 @@ X-IMAGE:https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?op
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Markens Grode
-DTSTART;TZID=Europe/Oslo:20261205T110000
-DTEND;TZID=Europe/Oslo:20261205T130000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-111977-34907@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 4\, Tromsø
-URL:https://fokus.aurorakino.no/f/markens-grode/1574
-X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pensjonskuppet
 DTSTART;TZID=Europe/Oslo:20261205T114500
 DTEND;TZID=Europe/Oslo:20261205T134500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112150-34917@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/pensjonskuppet/1550
@@ -1476,10 +1307,22 @@ X-IMAGE:https://images.filmgrail.com/1792763345445-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Markens Grode
+DTSTART;TZID=Europe/Oslo:20261205T110000
+DTEND;TZID=Europe/Oslo:20261205T130000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-111977-34907@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 4\, Tromsø
+URL:https://fokus.aurorakino.no/f/markens-grode/1574
+X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
+ dth=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Velkommen Til Familien
 DTSTART;TZID=Europe/Oslo:20261205T181500
 DTEND;TZID=Europe/Oslo:20261205T201500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115366-34918@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/velkommen-til-familien/1733
@@ -1491,7 +1334,7 @@ BEGIN:VEVENT
 SUMMARY:Bitter Jul
 DTSTART;TZID=Europe/Oslo:20261205T110000
 DTEND;TZID=Europe/Oslo:20261205T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112155-34925@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/bitter-jul/1580
@@ -1503,7 +1346,7 @@ BEGIN:VEVENT
 SUMMARY:Andre Rieus 2026 Christmas Concert Let It Snow
 DTSTART;TZID=Europe/Oslo:20261205T143000
 DTEND;TZID=Europe/Oslo:20261205T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117088-34405@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/andre-rieus-2026-christmas-concert-let-i
@@ -1516,7 +1359,7 @@ BEGIN:VEVENT
 SUMMARY:Nightborn
 DTSTART;TZID=Europe/Oslo:20261205T211500
 DTEND;TZID=Europe/Oslo:20261205T231500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112635-34926@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/nightborn/1682
@@ -1528,7 +1371,7 @@ BEGIN:VEVENT
 SUMMARY:The Hunger Games Sunrise On The Reaping
 DTSTART;TZID=Europe/Oslo:20261206T140000
 DTEND;TZID=Europe/Oslo:20261206T160000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115690-34939@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
@@ -1541,31 +1384,19 @@ BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART;TZID=Europe/Oslo:20261206T211500
 DTEND;TZID=Europe/Oslo:20261206T231500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115933-34930@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/violent-night-2/1569
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-2-93
- 73/backdrop/1793020523900?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Julenissens Verksted
-DTSTART;TZID=Europe/Oslo:20261206T110000
-DTEND;TZID=Europe/Oslo:20261206T130000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-110763-34952@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 1\, Tromsø
-URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
- ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Katten Med Hatten
 DTSTART;TZID=Europe/Oslo:20261206T141500
 DTEND;TZID=Europe/Oslo:20261206T161500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115703-34937@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/katten-med-hatten/1541
@@ -1574,10 +1405,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Julenissens Verksted
+DTSTART;TZID=Europe/Oslo:20261206T110000
+DTEND;TZID=Europe/Oslo:20261206T130000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-110763-34952@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 1\, Tromsø
+URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
+ ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wild Horse Nine
 DTSTART;TZID=Europe/Oslo:20261206T210000
 DTEND;TZID=Europe/Oslo:20261206T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-113932-34938@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/wild-horse-nine/1568
@@ -1589,7 +1432,7 @@ BEGIN:VEVENT
 SUMMARY:Ebenezer
 DTSTART;TZID=Europe/Oslo:20261206T141500
 DTEND;TZID=Europe/Oslo:20261206T161500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114847-34946@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/ebenezer/1588
@@ -1601,7 +1444,7 @@ BEGIN:VEVENT
 SUMMARY:Hexe Det Magiske Riket
 DTSTART;TZID=Europe/Oslo:20261206T111500
 DTEND;TZID=Europe/Oslo:20261206T131500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116060-34929@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/hexe-det-magiske-riket/1590
@@ -1613,7 +1456,7 @@ BEGIN:VEVENT
 SUMMARY:You Can See Everything
 DTSTART;TZID=Europe/Oslo:20261206T110000
 DTEND;TZID=Europe/Oslo:20261206T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116758-34948@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
@@ -1625,7 +1468,7 @@ BEGIN:VEVENT
 SUMMARY:Asterix Kongeriket Nubia
 DTSTART;TZID=Europe/Oslo:20261206T111500
 DTEND;TZID=Europe/Oslo:20261206T131500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117126-34975@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684
@@ -1637,7 +1480,7 @@ BEGIN:VEVENT
 SUMMARY:Markens Grode
 DTSTART;TZID=Europe/Oslo:20261206T110000
 DTEND;TZID=Europe/Oslo:20261206T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-111977-34951@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/markens-grode/1574
@@ -1649,19 +1492,19 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn
 DTSTART;TZID=Europe/Oslo:20261206T171500
 DTEND;TZID=Europe/Oslo:20261206T191500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117417-34945@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/ray-gunn/1742
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/ray-gunn-10121/bac
- kdrop/1795086915879?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796290001691-59e58e00793e703c.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Velkommen Til Familien
 DTSTART;TZID=Europe/Oslo:20261206T210000
 DTEND;TZID=Europe/Oslo:20261206T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115366-34954@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/velkommen-til-familien/1733
@@ -1673,7 +1516,7 @@ BEGIN:VEVENT
 SUMMARY:Andre Rieus 2026 Christmas Concert Let It Snow
 DTSTART;TZID=Europe/Oslo:20261206T143000
 DTEND;TZID=Europe/Oslo:20261206T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117088-34534@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/andre-rieus-2026-christmas-concert-let-i
@@ -1686,7 +1529,7 @@ BEGIN:VEVENT
 SUMMARY:Wildwood
 DTSTART;TZID=Europe/Oslo:20261206T173000
 DTEND;TZID=Europe/Oslo:20261206T193000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115498-34935@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/wildwood/1669
@@ -1698,7 +1541,7 @@ BEGIN:VEVENT
 SUMMARY:The Hunger Games Sunrise On The Reaping
 DTSTART;TZID=Europe/Oslo:20261207T171500
 DTEND;TZID=Europe/Oslo:20261207T191500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115690-34987@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
@@ -1711,31 +1554,19 @@ BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART;TZID=Europe/Oslo:20261207T204500
 DTEND;TZID=Europe/Oslo:20261207T224500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115933-34993@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/violent-night-2/1569
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-2-93
- 73/backdrop/1793020523900?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Julenissens Verksted
-DTSTART;TZID=Europe/Oslo:20261207T170000
-DTEND;TZID=Europe/Oslo:20261207T190000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-110763-34990@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 4\, Tromsø
-URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
- ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Katten Med Hatten
 DTSTART;TZID=Europe/Oslo:20261207T170000
 DTEND;TZID=Europe/Oslo:20261207T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115703-34996@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/katten-med-hatten/1541
@@ -1744,10 +1575,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Julenissens Verksted
+DTSTART;TZID=Europe/Oslo:20261207T170000
+DTEND;TZID=Europe/Oslo:20261207T190000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-110763-34990@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 4\, Tromsø
+URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
+ ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ebenezer
 DTSTART;TZID=Europe/Oslo:20261207T180000
 DTEND;TZID=Europe/Oslo:20261207T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114847-34995@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/ebenezer/1588
@@ -1759,7 +1602,7 @@ BEGIN:VEVENT
 SUMMARY:You Can See Everything
 DTSTART;TZID=Europe/Oslo:20261207T193000
 DTEND;TZID=Europe/Oslo:20261207T213000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116758-34992@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
@@ -1771,7 +1614,7 @@ BEGIN:VEVENT
 SUMMARY:Markens Grode
 DTSTART;TZID=Europe/Oslo:20261207T174500
 DTEND;TZID=Europe/Oslo:20261207T194500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-111977-34991@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/markens-grode/1574
@@ -1783,7 +1626,7 @@ BEGIN:VEVENT
 SUMMARY:Focker In Law
 DTSTART;TZID=Europe/Oslo:20261207T203000
 DTEND;TZID=Europe/Oslo:20261207T223000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114632-34998@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/focker-in-law/1567
@@ -1795,19 +1638,19 @@ BEGIN:VEVENT
 SUMMARY:Ray Gunn
 DTSTART;TZID=Europe/Oslo:20261207T173000
 DTEND;TZID=Europe/Oslo:20261207T193000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117417-34989@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/ray-gunn/1742
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/ray-gunn-10121/bac
- kdrop/1795086915879?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796290001691-59e58e00793e703c.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Buddy
 DTSTART;TZID=Europe/Oslo:20261207T210000
 DTEND;TZID=Europe/Oslo:20261207T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116872-34994@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/buddy/1737
@@ -1819,7 +1662,7 @@ BEGIN:VEVENT
 SUMMARY:November 1963
 DTSTART;TZID=Europe/Oslo:20261207T204500
 DTEND;TZID=Europe/Oslo:20261207T224500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116657-34997@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/november-1963/1677
@@ -1828,10 +1671,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/november-1963-9438
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=Europe/Oslo:20261208T120000
+DTEND;TZID=Europe/Oslo:20261208T140000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-115933-34886@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
+URL:https://fokus.aurorakino.no/f/violent-night-2/1569
+X-IMAGE:https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?op
+ timizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Hunger Games Sunrise On The Reaping
 DTSTART;TZID=Europe/Oslo:20261208T143000
 DTEND;TZID=Europe/Oslo:20261208T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115690-34874@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
@@ -1841,22 +1696,10 @@ X-IMAGE:https://images.filmgrail.com/1793188381320-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=Europe/Oslo:20261208T120000
-DTEND;TZID=Europe/Oslo:20261208T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-115933-34886@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
-URL:https://fokus.aurorakino.no/f/violent-night-2/1569
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-2-93
- 73/backdrop/1793020523900?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Julenissens Verksted
 DTSTART;TZID=Europe/Oslo:20261208T164500
 DTEND;TZID=Europe/Oslo:20261208T184500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-110763-34878@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
@@ -1868,7 +1711,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine
 DTSTART;TZID=Europe/Oslo:20261208T120000
 DTEND;TZID=Europe/Oslo:20261208T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-113932-34883@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/wild-horse-nine/1568
@@ -1880,7 +1723,7 @@ BEGIN:VEVENT
 SUMMARY:Ebenezer
 DTSTART;TZID=Europe/Oslo:20261208T210000
 DTEND;TZID=Europe/Oslo:20261208T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114847-34879@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/ebenezer/1588
@@ -1892,7 +1735,7 @@ BEGIN:VEVENT
 SUMMARY:Hexe Det Magiske Riket
 DTSTART;TZID=Europe/Oslo:20261208T170000
 DTEND;TZID=Europe/Oslo:20261208T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116060-34888@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/hexe-det-magiske-riket/1590
@@ -1904,7 +1747,7 @@ BEGIN:VEVENT
 SUMMARY:You Can See Everything
 DTSTART;TZID=Europe/Oslo:20261208T120000
 DTEND;TZID=Europe/Oslo:20261208T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116758-34876@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
@@ -1916,7 +1759,7 @@ BEGIN:VEVENT
 SUMMARY:Asterix Kongeriket Nubia
 DTSTART;TZID=Europe/Oslo:20261208T170000
 DTEND;TZID=Europe/Oslo:20261208T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117126-34882@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684
@@ -1925,22 +1768,10 @@ X-IMAGE:https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?op
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pensjonskuppet
-DTSTART;TZID=Europe/Oslo:20261208T120000
-DTEND;TZID=Europe/Oslo:20261208T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-112150-34884@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 5\, Tromsø
-URL:https://fokus.aurorakino.no/f/pensjonskuppet/1550
-X-IMAGE:https://images.filmgrail.com/1792763345445-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Focker In Law
 DTSTART;TZID=Europe/Oslo:20261208T191000
 DTEND;TZID=Europe/Oslo:20261208T211000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114632-34891@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/focker-in-law/1567
@@ -1952,7 +1783,7 @@ BEGIN:VEVENT
 SUMMARY:Buddy
 DTSTART;TZID=Europe/Oslo:20261208T143000
 DTEND;TZID=Europe/Oslo:20261208T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116872-34893@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/buddy/1737
@@ -1964,7 +1795,7 @@ BEGIN:VEVENT
 SUMMARY:Bitter Jul
 DTSTART;TZID=Europe/Oslo:20261208T174500
 DTEND;TZID=Europe/Oslo:20261208T194500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112155-34889@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/bitter-jul/1580
@@ -1976,7 +1807,7 @@ BEGIN:VEVENT
 SUMMARY:November 1963
 DTSTART;TZID=Europe/Oslo:20261208T143000
 DTEND;TZID=Europe/Oslo:20261208T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116657-34892@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/november-1963/1677
@@ -1985,34 +1816,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/november-1963-9438
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hope
-DTSTART;TZID=Europe/Oslo:20261208T201500
-DTEND;TZID=Europe/Oslo:20261208T221500
-DTSTAMP:20261203T084312Z
-UID:aurora-8-116345-34890@fokus.aurorakino.no
+SUMMARY:Paper Tiger
+DTSTART;TZID=Europe/Oslo:20261208T203000
+DTEND;TZID=Europe/Oslo:20261208T223000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-113356-35025@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
-URL:https://fokus.aurorakino.no/f/hope/1691
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/hope-9731/backdrop
- /1795775211679?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:No Good Men
-DTSTART;TZID=Europe/Oslo:20261208T143000
-DTEND;TZID=Europe/Oslo:20261208T163000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-114630-34887@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 5\, Tromsø
-URL:https://fokus.aurorakino.no/f/no-good-men/1683
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/no-good-men-8717/b
- ackdrop/1795177808598?optimizer=image&width=1200
+URL:https://fokus.aurorakino.no/f/paper-tiger/1739
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/paper-tiger-9466/b
+ ackdrop/1795433806554?optimizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Hunger Games Sunrise On The Reaping
 DTSTART;TZID=Europe/Oslo:20261209T143000
 DTEND;TZID=Europe/Oslo:20261209T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115690-34956@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
@@ -2025,19 +1844,19 @@ BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART;TZID=Europe/Oslo:20261209T143000
 DTEND;TZID=Europe/Oslo:20261209T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115933-34970@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/violent-night-2/1569
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-2-93
- 73/backdrop/1793020523900?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Julenissens Verksted
 DTSTART;TZID=Europe/Oslo:20261209T170000
 DTEND;TZID=Europe/Oslo:20261209T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-110763-34981@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
@@ -2049,7 +1868,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine
 DTSTART;TZID=Europe/Oslo:20261209T120000
 DTEND;TZID=Europe/Oslo:20261209T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-113932-34961@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/wild-horse-nine/1568
@@ -2061,7 +1880,7 @@ BEGIN:VEVENT
 SUMMARY:Ebenezer
 DTSTART;TZID=Europe/Oslo:20261209T181500
 DTEND;TZID=Europe/Oslo:20261209T201500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114847-34965@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/ebenezer/1588
@@ -2073,7 +1892,7 @@ BEGIN:VEVENT
 SUMMARY:Hexe Det Magiske Riket
 DTSTART;TZID=Europe/Oslo:20261209T171500
 DTEND;TZID=Europe/Oslo:20261209T191500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116060-34984@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/hexe-det-magiske-riket/1590
@@ -2085,7 +1904,7 @@ BEGIN:VEVENT
 SUMMARY:You Can See Everything
 DTSTART;TZID=Europe/Oslo:20261209T120000
 DTEND;TZID=Europe/Oslo:20261209T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116758-34958@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
@@ -2094,22 +1913,10 @@ X-IMAGE:https://images.filmgrail.com/1793796023868-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Markens Grode
-DTSTART;TZID=Europe/Oslo:20261209T120000
-DTEND;TZID=Europe/Oslo:20261209T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-111977-34967@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 4\, Tromsø
-URL:https://fokus.aurorakino.no/f/markens-grode/1574
-X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pensjonskuppet
 DTSTART;TZID=Europe/Oslo:20261209T120000
 DTEND;TZID=Europe/Oslo:20261209T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112150-34968@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/pensjonskuppet/1550
@@ -2118,22 +1925,34 @@ X-IMAGE:https://images.filmgrail.com/1792763345445-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Markens Grode
+DTSTART;TZID=Europe/Oslo:20261209T120000
+DTEND;TZID=Europe/Oslo:20261209T140000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-111977-34967@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 4\, Tromsø
+URL:https://fokus.aurorakino.no/f/markens-grode/1574
+X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
+ dth=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ray Gunn
 DTSTART;TZID=Europe/Oslo:20261209T200000
 DTEND;TZID=Europe/Oslo:20261209T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117417-34983@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/ray-gunn/1742
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/ray-gunn-10121/bac
- kdrop/1795086915879?optimizer=image&width=1200
+X-IMAGE:https://images.filmgrail.com/1796290001691-59e58e00793e703c.png?op
+ timizer=image&width=1200
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Buddy
 DTSTART;TZID=Europe/Oslo:20261209T143000
 DTEND;TZID=Europe/Oslo:20261209T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116872-34964@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/buddy/1737
@@ -2145,7 +1964,7 @@ BEGIN:VEVENT
 SUMMARY:Love Actually
 DTSTART;TZID=Europe/Oslo:20261209T180000
 DTEND;TZID=Europe/Oslo:20261209T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-82724-34465@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/love-actually/182
@@ -2157,7 +1976,7 @@ BEGIN:VEVENT
 SUMMARY:Wildwood
 DTSTART;TZID=Europe/Oslo:20261209T143000
 DTEND;TZID=Europe/Oslo:20261209T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115498-34986@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/wildwood/1669
@@ -2169,7 +1988,7 @@ BEGIN:VEVENT
 SUMMARY:Paper Tiger
 DTSTART;TZID=Europe/Oslo:20261209T120000
 DTEND;TZID=Europe/Oslo:20261209T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-113356-34982@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/paper-tiger/1739
@@ -2178,10 +1997,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/paper-tiger-9466/b
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Violent Night 2
+DTSTART;TZID=Europe/Oslo:20261210T120000
+DTEND;TZID=Europe/Oslo:20261210T140000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-115933-35010@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 2\, Tromsø
+URL:https://fokus.aurorakino.no/f/violent-night-2/1569
+X-IMAGE:https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?op
+ timizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Hunger Games Sunrise On The Reaping
 DTSTART;TZID=Europe/Oslo:20261210T143000
 DTEND;TZID=Europe/Oslo:20261210T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115690-35011@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/
@@ -2191,34 +2022,10 @@ X-IMAGE:https://images.filmgrail.com/1793188381320-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Violent Night 2
-DTSTART;TZID=Europe/Oslo:20261210T120000
-DTEND;TZID=Europe/Oslo:20261210T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-115933-35010@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 2\, Tromsø
-URL:https://fokus.aurorakino.no/f/violent-night-2/1569
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/violent-night-2-93
- 73/backdrop/1793020523900?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Julenissens Verksted
-DTSTART;TZID=Europe/Oslo:20261210T143000
-DTEND;TZID=Europe/Oslo:20261210T163000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-110763-35014@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 5\, Tromsø
-URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
-X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
- ed-8297/backdrop/1792077315334?optimizer=image&width=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Katten Med Hatten
 DTSTART;TZID=Europe/Oslo:20261210T171500
 DTEND;TZID=Europe/Oslo:20261210T191500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-115703-35019@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/katten-med-hatten/1541
@@ -2227,10 +2034,22 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Julenissens Verksted
+DTSTART;TZID=Europe/Oslo:20261210T143000
+DTEND;TZID=Europe/Oslo:20261210T163000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-110763-35014@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 5\, Tromsø
+URL:https://fokus.aurorakino.no/f/julenissens-verksted/1451
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/julenissens-verkst
+ ed-8297/backdrop/1792077315334?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wild Horse Nine
 DTSTART;TZID=Europe/Oslo:20261210T120000
 DTEND;TZID=Europe/Oslo:20261210T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-113932-35003@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/wild-horse-nine/1568
@@ -2240,9 +2059,9 @@ X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ebenezer
-DTSTART;TZID=Europe/Oslo:20261210T204500
-DTEND;TZID=Europe/Oslo:20261210T224500
-DTSTAMP:20261203T084312Z
+DTSTART;TZID=Europe/Oslo:20261210T180000
+DTEND;TZID=Europe/Oslo:20261210T200000
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114847-35006@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/ebenezer/1588
@@ -2254,7 +2073,7 @@ BEGIN:VEVENT
 SUMMARY:You Can See Everything
 DTSTART;TZID=Europe/Oslo:20261210T120000
 DTEND;TZID=Europe/Oslo:20261210T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-116758-34844@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/you-can-see-everything/1726
@@ -2263,22 +2082,10 @@ X-IMAGE:https://images.filmgrail.com/1793796023868-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Markens Grode
-DTSTART;TZID=Europe/Oslo:20261210T120000
-DTEND;TZID=Europe/Oslo:20261210T140000
-DTSTAMP:20261203T084312Z
-UID:aurora-8-111977-35017@fokus.aurorakino.no
-LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
-URL:https://fokus.aurorakino.no/f/markens-grode/1574
-X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
- dth=1200
-X-TROMSO-SOURCE:aurora
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pensjonskuppet
 DTSTART;TZID=Europe/Oslo:20261210T204500
 DTEND;TZID=Europe/Oslo:20261210T224500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112150-35015@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/pensjonskuppet/1550
@@ -2287,10 +2094,22 @@ X-IMAGE:https://images.filmgrail.com/1792763345445-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Markens Grode
+DTSTART;TZID=Europe/Oslo:20261210T120000
+DTEND;TZID=Europe/Oslo:20261210T140000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-111977-35017@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
+URL:https://fokus.aurorakino.no/f/markens-grode/1574
+X-IMAGE:https://images.filmgrail.com/1793186397637-blob?optimizer=image&wi
+ dth=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Focker In Law
 DTSTART;TZID=Europe/Oslo:20261210T143000
 DTEND;TZID=Europe/Oslo:20261210T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114632-35002@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 3\, Tromsø
 URL:https://fokus.aurorakino.no/f/focker-in-law/1567
@@ -2302,7 +2121,7 @@ BEGIN:VEVENT
 SUMMARY:Love Actually
 DTSTART;TZID=Europe/Oslo:20261210T180000
 DTEND;TZID=Europe/Oslo:20261210T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-82724-34402@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/love-actually/182
@@ -2314,7 +2133,7 @@ BEGIN:VEVENT
 SUMMARY:Bitter Jul
 DTSTART;TZID=Europe/Oslo:20261210T181500
 DTEND;TZID=Europe/Oslo:20261210T201500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-112155-35018@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/bitter-jul/1580
@@ -2323,10 +2142,36 @@ X-IMAGE:https://images.filmgrail.com/mediaserver/movies/bitter-jul-9209/ba
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hex En Film Om Fenomenet Witch Club Satan
+DTSTART;TZID=Europe/Oslo:20261210T204500
+DTEND;TZID=Europe/Oslo:20261210T224500
+DTSTAMP:20261204T143722Z
+UID:aurora-8-107088-34846@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 4\, Tromsø
+URL:https://fokus.aurorakino.no/f/hex-en-film-om-fenomenet-witch-club-sata
+ n/1659
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/hex-en-film-om-fen
+ omenet-witch-club-satan-8525/backdrop/1793276111106?optimizer=image&width=
+ 1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ebenezer
+DTSTART;TZID=Europe/Oslo:20261211T133000
+DTEND;TZID=Europe/Oslo:20261211T153000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-114847-35026@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 3\, Tromsø
+URL:https://fokus.aurorakino.no/f/ebenezer/1588
+X-IMAGE:https://images.filmgrail.com/1794496346576-blob?optimizer=image&wi
+ dth=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Memoirs From A Dream
 DTSTART;TZID=Europe/Oslo:20261211T183000
 DTEND;TZID=Europe/Oslo:20261211T203000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117033-34255@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/memoirs-from-a-dream/1731
@@ -2338,7 +2183,7 @@ BEGIN:VEVENT
 SUMMARY:Andre Rieus 2026 Christmas Concert Let It Snow
 DTSTART;TZID=Europe/Oslo:20261212T143000
 DTEND;TZID=Europe/Oslo:20261212T163000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-117088-34466@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 5\, Tromsø
 URL:https://fokus.aurorakino.no/f/andre-rieus-2026-christmas-concert-let-i
@@ -2351,7 +2196,7 @@ BEGIN:VEVENT
 SUMMARY:Dune Part Three
 DTSTART;TZID=Europe/Oslo:20261215T200000
 DTEND;TZID=Europe/Oslo:20261215T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114383-32564@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 1\, Tromsø
 URL:https://fokus.aurorakino.no/f/dune-part-three/1563
@@ -2363,7 +2208,7 @@ BEGIN:VEVENT
 SUMMARY:Viqueens
 DTSTART;TZID=Europe/Oslo:20261215T174500
 DTEND;TZID=Europe/Oslo:20261215T194500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114947-34754@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 2\, Tromsø
 URL:https://fokus.aurorakino.no/f/viqueens/1490
@@ -2375,7 +2220,7 @@ BEGIN:VEVENT
 SUMMARY:Avengers Doomsday
 DTSTART;TZID=Europe/Oslo:20261216T120000
 DTEND;TZID=Europe/Oslo:20261216T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114734-33180@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
 URL:https://fokus.aurorakino.no/f/avengers-doomsday/1561
@@ -2387,7 +2232,7 @@ BEGIN:VEVENT
 SUMMARY:Dune Part Three
 DTSTART;TZID=Europe/Oslo:20261216T121500
 DTEND;TZID=Europe/Oslo:20261216T141500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:aurora-8-114383-33813@fokus.aurorakino.no
 LOCATION:Aurora Kino\, Sal 4\, Tromsø
 URL:https://fokus.aurorakino.no/f/dune-part-three/1563
@@ -2396,10 +2241,58 @@ X-IMAGE:https://images.filmgrail.com/1792764490486-blob?optimizer=image&wi
 X-TROMSO-SOURCE:aurora
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Avengers Doomsday
+DTSTART;TZID=Europe/Oslo:20261217T120000
+DTEND;TZID=Europe/Oslo:20261217T140000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-114734-33189@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 6 - LUXUS by LEXUS\, Tromsø
+URL:https://fokus.aurorakino.no/f/avengers-doomsday/1561
+X-IMAGE:https://images.filmgrail.com/1794496809003-blob?optimizer=image&wi
+ dth=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune Part Three
+DTSTART;TZID=Europe/Oslo:20261217T171500
+DTEND;TZID=Europe/Oslo:20261217T191500
+DTSTAMP:20261204T143722Z
+UID:aurora-8-114383-34476@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 2\, Tromsø
+URL:https://fokus.aurorakino.no/f/dune-part-three/1563
+X-IMAGE:https://images.filmgrail.com/1792764490486-blob?optimizer=image&wi
+ dth=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Velkommen Til Familien
+DTSTART;TZID=Europe/Oslo:20261217T120000
+DTEND;TZID=Europe/Oslo:20261217T140000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-115366-35027@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 1\, Tromsø
+URL:https://fokus.aurorakino.no/f/velkommen-til-familien/1733
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/velkommen-til-fami
+ lien-9682/backdrop/1794305709358?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Holiday 2006
+DTSTART;TZID=Europe/Oslo:20261217T180000
+DTEND;TZID=Europe/Oslo:20261217T200000
+DTSTAMP:20261204T143722Z
+UID:aurora-8-104332-34475@fokus.aurorakino.no
+LOCATION:Aurora Kino\, Sal 5\, Tromsø
+URL:https://fokus.aurorakino.no/f/the-holiday-2006/1
+X-IMAGE:https://images.filmgrail.com/mediaserver/movies/the-holiday-2006-4
+ 021/backdrop/1795429072244?optimizer=image&width=1200
+X-TROMSO-SOURCE:aurora
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Førjulsballetten 2026
 DTSTART;TZID=Europe/Oslo:20261204T180000
 DTEND;TZID=Europe/Oslo:20261204T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:kulturskolen-36593-20261204T1800@kulturskolentromso.no
 LOCATION:Kulturskolen Tromsø
 URL:https://www.kulturskolentromso.no/praktisk-info/kommende-aktiviteter/?
@@ -2414,7 +2307,7 @@ BEGIN:VEVENT
 SUMMARY:Julekonsert i Kroken kirke
 DTSTART;TZID=Europe/Oslo:20261210T180000
 DTEND;TZID=Europe/Oslo:20261210T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:kulturskolen-36671-20261210T1800@kulturskolentromso.no
 LOCATION:Kulturskolen Tromsø
 URL:https://www.kulturskolentromso.no/praktisk-info/kommende-aktiviteter/?
@@ -2429,7 +2322,7 @@ BEGIN:VEVENT
 SUMMARY:Den Store Julereisa
 DTSTART;TZID=Europe/Oslo:20261211T180000
 DTEND;TZID=Europe/Oslo:20261211T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:kulturskolen-36930-20261211T1800@kulturskolentromso.no
 LOCATION:Kulturskolen Tromsø
 URL:https://www.kulturskolentromso.no/praktisk-info/kommende-aktiviteter/?
@@ -2444,7 +2337,7 @@ BEGIN:VEVENT
 SUMMARY:monday meditation
 DTSTART;TZID=Europe/Oslo:20261207T100000
 DTEND;TZID=Europe/Oslo:20261207T120000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:lovetann-2564194@tickettailor.com
 LOCATION:Løvetann\, Grønnegata 118A\, Tromsø
 URL:https://www.tickettailor.com/events/lovetann/2564194
@@ -2454,7 +2347,7 @@ BEGIN:VEVENT
 SUMMARY:pust & piano - kundalini yoga w/ Marina
 DTSTART;TZID=Europe/Oslo:20261208T180000
 DTEND;TZID=Europe/Oslo:20261208T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:lovetann-2561999@tickettailor.com
 LOCATION:Løvetann\, Grønnegata 118A\, Tromsø
 URL:https://www.tickettailor.com/events/lovetann/2561999
@@ -2464,7 +2357,7 @@ BEGIN:VEVENT
 SUMMARY:New Moon Ceremony w/ Olivia
 DTSTART;TZID=Europe/Oslo:20261209T180000
 DTEND;TZID=Europe/Oslo:20261209T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:lovetann-2559740@tickettailor.com
 LOCATION:Løvetann\, Grønnegata 118A\, Tromsø
 URL:https://www.tickettailor.com/events/lovetann/2559740
@@ -2474,101 +2367,18 @@ BEGIN:VEVENT
 SUMMARY:familiekonstellasjon m/ Steffen Rostock
 DTSTART;TZID=Europe/Oslo:20261216T180000
 DTEND;TZID=Europe/Oslo:20261216T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:lovetann-2543561@tickettailor.com
 LOCATION:Løvetann\, Grønnegata 118A\, Tromsø
 URL:https://www.tickettailor.com/events/lovetann/2543561
 X-TROMSO-SOURCE:lovetann
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Disputas – Master i folkehelse Linn Nilsen
-DTSTART;TZID=Europe/Oslo:20261203T101500
-DTEND;TZID=Europe/Oslo:20261203T121500
-DTSTAMP:20261203T084312Z
-UID:uit-945735@uit.no
-LOCATION:Auditorium Cortex\, plan 7\, MH Vest\, UiT Tromsø
-URL:https://uit.no/tavla/artikkel/945735/disputas_master_i_folkehelse_linn
- _nilsen
-X-IMAGE:https://uit.no/Content/945756/cache=20262011123325/transformation=
- scale10000x560/Linn%20Nilsen.jpg
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:uit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SHE-NORs Juleseminar om kvinnehelse
-DTSTART;TZID=Europe/Oslo:20261203T123000
-DTEND;TZID=Europe/Oslo:20261203T143000
-DTSTAMP:20261203T084312Z
-UID:uit-945876@uit.no
-LOCATION:U.08.316\, Aud. Cerebrum\, HelseFak\, UiT Tromsø
-URL:https://uit.no/tavla/artikkel/945876/she-nors_juleseminar_om_kvinnehel
- se
-X-IMAGE:https://uit.no/Content/945833/cache=20262311131204/transformation=
- scale10000x560/SHE-NOR_1_banner.jpg
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:uit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SHE-NOR Women's Health Network Christmas Seminar
-DTSTART;TZID=Europe/Oslo:20261203T123000
-DTEND;TZID=Europe/Oslo:20261203T143000
-DTSTAMP:20261203T084312Z
-UID:uit-945880@uit.no
-LOCATION:U.08.316\, Aud. Cerebrum\, HelseFak\, UiT Tromsø
-URL:https://uit.no/tavla/artikkel/945880/she-nor_women_s_health_network_ch
- ristmas_seminar
-X-IMAGE:https://uit.no/Content/945833/cache=20262311131204/transformation=
- scale10000x560/SHE-NOR_1_banner.jpg
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:uit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Utstillingsåpning | Amundsen: Menneskets triumf over naturen
-DTSTART;TZID=Europe/Oslo:20261203T190000
-DTEND;TZID=Europe/Oslo:20261203T210000
-DTSTAMP:20261203T084312Z
-UID:uit-945572@uit.no
-LOCATION:Polarmuseet\, UiT Tromsø
-URL:https://uit.no/tavla/artikkel/945572/utstillingsapning_amundsen_mennes
- kets_triumf_o
-X-IMAGE:https://uit.no/Content/945571/cache=20261711145228/transformation=
- scale10000x560/amundsen_kvadrat.jpg
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:uit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Disputas - Lars-Jøran Andersson
-DTSTART;TZID=Europe/Oslo:20261204T121500
-DTEND;TZID=Europe/Oslo:20261204T141500
-DTSTAMP:20261203T084312Z
-UID:uit-945799@uit.no
-LOCATION:Auditorium Cortex\, UiT Tromsø
-URL:https://uit.no/tavla/artikkel/945799/disputas_-_lars-joran_andersson
-X-IMAGE:https://uit.no/Content/945801/cache=20262311100426/transformation=
- scale10000x560/Lars-J%C3%B8ran%20Andersson.jpg
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:uit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Beredskapsseminaret på ISK: "Great Again: Gjenreisningsmyte og ko
- dede bilder i MAGA-bevegelsens visuelle retorikk"
-DTSTART;TZID=Europe/Oslo:20261204T131500
-DTEND;TZID=Europe/Oslo:20261204T151500
-DTSTAMP:20261203T084312Z
-UID:uit-www.arcticvoices.space@uit.no
-LOCATION:Teams\, UiT Tromsø
-URL:https://www.arcticvoices.space/sondre_beredskapsseminaret
-X-IMAGE:https://uit.no/Content/942477/cache=20260610144648/transformation=
- scale10000x560/Beredskap%20v4%20WEB%203-2.png
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:uit
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lørdagsuniversitetet: Fra dommedag til utopi: Hvor er vi på vei 
  med kunstig intelligens?
 DTSTART;TZID=Europe/Oslo:20261205T130000
 DTEND;TZID=Europe/Oslo:20261205T150000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945652@uit.no
 LOCATION:Rødbanken\, Tromsø\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945652/lordagsuniversitetet_fra_dommedag
@@ -2583,7 +2393,7 @@ SUMMARY:SKJØNN Closing Conference: Gender\, Discretion and Decision-Makin
  g in Academia
 DTSTART;TZID=Europe/Oslo:20261207T090000
 DTEND;TZID=Europe/Oslo:20261207T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-944557@uit.no
 LOCATION:TEO H! 1.512 "Oversikten"\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/944557/skjonn_closing_conference_gender_
@@ -2597,7 +2407,7 @@ BEGIN:VEVENT
 SUMMARY:How to turn your research into NVA?
 DTSTART;TZID=Europe/Oslo:20261207T121500
 DTEND;TZID=Europe/Oslo:20261207T141500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-941685@uit.no
 LOCATION:Café ArcHum\, FI/SKK\, 5. etasje\, Teorifagbygget hus 1\, UiT Tr
  omsø
@@ -2613,7 +2423,7 @@ SUMMARY:ENCODE seminar & debate: How I Learned to Stop Worrying and Love G
  eopolitics
 DTSTART;TZID=Europe/Oslo:20261207T131500
 DTEND;TZID=Europe/Oslo:20261207T151500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-944794@uit.no
 LOCATION:C-1007\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/944794/encode_seminar_debate_how_i_learn
@@ -2628,7 +2438,7 @@ SUMMARY:Philosophical Perspectives on Homelessness\, Home-making and Belon
  ging
 DTSTART;TZID=Europe/Oslo:20261208T094500
 DTEND;TZID=Europe/Oslo:20261208T114500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945824@uit.no
 LOCATION:HUM-SV Aud. E0101\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945824/philosophical_perspectives_on_hom
@@ -2643,7 +2453,7 @@ SUMMARY:Læring fra den andre. Mellom undring\, fortelling og generøsitet
   i kvalitativ forskning
 DTSTART;TZID=Europe/Oslo:20261209T121500
 DTEND;TZID=Europe/Oslo:20261209T141500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-944564@uit.no
 LOCATION:Handelshøyskolen Rom 2.414\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/944564/laering_fra_den_andre_mellom_undr
@@ -2657,7 +2467,7 @@ BEGIN:VEVENT
 SUMMARY:Disputas - Master of Science i psykologi Malin Gullsvåg
 DTSTART;TZID=Europe/Oslo:20261209T121500
 DTEND;TZID=Europe/Oslo:20261209T141500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946229@uit.no
 LOCATION:Auditorium Cortex\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/946229/disputas_-_master_of_science_i_ps
@@ -2671,7 +2481,7 @@ BEGIN:VEVENT
 SUMMARY:GBIF-OBIS FAIR data publishing workshop
 DTSTART;TZID=Europe/Oslo:20261210T090000
 DTEND;TZID=Europe/Oslo:20261210T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-944170@uit.no
 LOCATION:The Arctic University Museum of Norway\, Lars Thøringsveg 10\, T
  romsø\, UiT Tromsø
@@ -2686,9 +2496,9 @@ BEGIN:VEVENT
 SUMMARY:Ope seminar - Med naturen som arena for helsebringande arbeid
 DTSTART;TZID=Europe/Oslo:20261210T091500
 DTEND;TZID=Europe/Oslo:20261210T111500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-943529@uit.no
-LOCATION:Panopto\, UiT Tromsø
+LOCATION:Aud 2\, Teorifagbygget\, Hus 2\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/943529/ope_seminar_-_med_naturen_som_are
  na_for_helsebrin
 X-IMAGE:https://uit.no/Content/943530/cache=20262110104939/transformation=
@@ -2700,7 +2510,7 @@ BEGIN:VEVENT
 SUMMARY:Renewable Energy at the North (Academia meets Industry)
 DTSTART;TZID=Europe/Oslo:20261210T100000
 DTEND;TZID=Europe/Oslo:20261210T120000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946146@uit.no
 LOCATION:Auditorium Didaktikken (1.059) ILP bygget\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/946146/renewable_energy_at_the_north_aca
@@ -2714,7 +2524,7 @@ BEGIN:VEVENT
 SUMMARY:Disputas – cand.med. Lisa Jakobsen
 DTSTART;TZID=Europe/Oslo:20261210T101500
 DTEND;TZID=Europe/Oslo:20261210T121500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946398@uit.no
 LOCATION:Auditorium Cortex\, plan 7\, MH Vest\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/946398/disputas_cand_med_lisa_jakobsen
@@ -2727,7 +2537,7 @@ BEGIN:VEVENT
 SUMMARY:Avslutning for sykepleiestudenter (desentralisert\, deltid) D23
 DTSTART;TZID=Europe/Oslo:20261210T110000
 DTEND;TZID=Europe/Oslo:20261210T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945316@uit.no
 LOCATION:Aud Cerebrum\, MH2\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945316/avslutning_for_sykepleiestudenter
@@ -2743,7 +2553,7 @@ SUMMARY:IFF Research Seminar: Jørgen Pedersen (Høgskulen på Vestlandet)
  \, "Naturtap og global rettferdighet"
 DTSTART;TZID=Europe/Oslo:20261210T121500
 DTEND;TZID=Europe/Oslo:20261210T141500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-942307@uit.no
 LOCATION:Teorifagbygget HUS1\, Innsikten 1.524 and on Teams\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/942307/iff_research_seminar_jorgen_peder
@@ -2758,7 +2568,7 @@ SUMMARY:Arctic Institute for AI Seminar: On the Potential of Large Languag
  e Models for Youth Mental Health
 DTSTART;TZID=Europe/Oslo:20261210T131500
 DTEND;TZID=Europe/Oslo:20261210T151500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945969@uit.no
 LOCATION:Teknologibygget\, Auditorium 1.022 / Online\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945969/arctic_institute_for_ai_seminar_o
@@ -2769,10 +2579,24 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Disputas – Master i helsefag Elisabet Breivik
+DTSTART;TZID=Europe/Oslo:20261211T101500
+DTEND;TZID=Europe/Oslo:20261211T121500
+DTSTAMP:20261204T143722Z
+UID:uit-946531@uit.no
+LOCATION:Auditorium Cortex\, plan 7\, MH Vest\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/946531/disputas_master_i_helsefag_elisab
+ et_breivik
+X-IMAGE:https://uit.no/Content/946533/cache=20260212154047/transformation=
+ scale10000x560/Elisabet%20Breivik.jpg
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Stud-ent million-workshop
 DTSTART;TZID=Europe/Oslo:20261211T103000
 DTEND;TZID=Europe/Oslo:20261211T123000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946515@uit.no
 LOCATION:InnoHub\, biblioteket på MH\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/946515/stud-ent_million-workshop
@@ -2786,7 +2610,7 @@ SUMMARY:Musikalsk adventsvandring i utstillingene // Arctic Advent: A Musi
  cal Tour Through the Exhibitions
 DTSTART;TZID=Europe/Oslo:20261213T130000
 DTEND;TZID=Europe/Oslo:20261213T150000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946494@uit.no
 LOCATION:Norges arktiske universitetsmuseum\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/946494/musikalsk_adventsvandring_i_utsti
@@ -2801,7 +2625,7 @@ SUMMARY:Trial lecture and disputation MSc in Environmental Toxicology and
  Chemistry - Rosalie Dawn McKay
 DTSTART;TZID=Europe/Oslo:20261214T101500
 DTEND;TZID=Europe/Oslo:20261214T121500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946457@uit.no
 LOCATION:Strømmes fra Store auditorium (E-101)\, NFH-bygget\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/946457/trial_lecture_and_disputation_msc
@@ -2812,10 +2636,24 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Trial Lecture and Thesis Defense - Salma Tofaily
+DTSTART;TZID=Europe/Oslo:20261214T101500
+DTEND;TZID=Europe/Oslo:20261214T121500
+DTSTAMP:20261204T143722Z
+UID:uit-946632@uit.no
+LOCATION:Auditorium 1.022\, Teknologibygget\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/946632/trial_lecture_and_thesis_defense_
+ -_salma_tofaily
+X-IMAGE:https://uit.no/Content/946635/cache=20260412141026/transformation=
+ scale10000x560/Bilde_Salma%20Tofaily%2024.11.2026.jpg
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Helsefak Research Seminar - Maria Arlèn Larsen
 DTSTART;TZID=Europe/Oslo:20261214T121500
 DTEND;TZID=Europe/Oslo:20261214T141500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-932070@uit.no
 LOCATION:MH1 Store auditorium\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/932070/helsefak_research_seminar_-_maria
@@ -2829,7 +2667,7 @@ BEGIN:VEVENT
 SUMMARY:The English Book Club
 DTSTART;TZID=Europe/Oslo:20261214T171500
 DTEND;TZID=Europe/Oslo:20261214T191500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-917965@uit.no
 LOCATION:In person at Tromsdalen Library\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/917965/the_english_book_club
@@ -2839,16 +2677,72 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Symposium: 50 år siden Lov om økonomiske soner ble vedtatt
+SUMMARY:Disputas –  Inga Elda
+DTSTART;TZID=Europe/Oslo:20261215T101500
+DTEND;TZID=Europe/Oslo:20261215T121500
+DTSTAMP:20261204T143722Z
+UID:uit-946569@uit.no
+LOCATION:Auditorium Cortex\, plan 7\, MH Vest\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/946569/disputas_inga_elda
+X-IMAGE:https://uit.no/Content/946570/cache=20260312131505/transformation=
+ scale10000x560/Inga%20Elsa.jpg
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open lecture by Dr Sarah Morgan: New neuroinformatics approaches t
+ o predicting and understanding mental health conditions.
+DTSTART;TZID=Europe/Oslo:20261216T093000
+DTEND;TZID=Europe/Oslo:20261216T113000
+DTSTAMP:20261204T143722Z
+UID:uit-946553@uit.no
+LOCATION:Aud Tabletten\, Pharmacy building\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/946553/open_lecture_by_dr_sarah_morgan_n
+ ew_neuroinforma
+X-IMAGE:https://uit.no/Content/946560/cache=20260312104715/transformation=
+ scale10000x560/Sarah%20Morgan.jpg
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Help Desk: Research Data\, Coding & HPC
+DTSTART;TZID=Europe/Oslo:20261216T140000
+DTEND;TZID=Europe/Oslo:20261216T160000
+DTSTAMP:20261204T143722Z
+UID:uit-879633@uit.no
+LOCATION:UB 338\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/879633/help_desk_research_data_coding_hp
+ c
+X-IMAGE:https://uit.no/Content/904720/cache=20252808140324/transformation=
+ scale10000x560/promo_helpdesk_small.jpg
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Symposium geopolitikk: Norges 200-mils sone – 50 år
 DTSTART;TZID=Europe/Oslo:20261217T110000
 DTEND;TZID=Europe/Oslo:20261217T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946485@uit.no
 LOCATION:NFH Store Auditorium (E-101)\, UiT Tromsø
-URL:https://uit.no/tavla/artikkel/946485/symposium_50_ar_siden_lov_om_okon
- omiske_soner_bl
+URL:https://uit.no/tavla/artikkel/946485/_symposium_geopolitikk_norges_200
+ -mils_sone_50
 X-IMAGE:https://uit.no/Content/946487/cache=20260212085909/transformation=
  scale10000x560/Siri%20Jachlin_UiT_lite.png
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gudstjeneste 2. juledag i kirkekunst-utstillinga
+DTSTART;TZID=Europe/Oslo:20261226T110000
+DTEND;TZID=Europe/Oslo:20261226T130000
+DTSTAMP:20261204T143722Z
+UID:uit-916143@uit.no
+LOCATION:Norges arktiske universitetsmuseum\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/916143/gudstjeneste_2_juledag_i_kirkekun
+ st-utstillinga
+X-IMAGE:https://uit.no/Content/940085/cache=20260709110606/transformation=
+ scale10000x560/TSNK9.jpg
 X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
@@ -2856,7 +2750,7 @@ BEGIN:VEVENT
 SUMMARY:Northern Lights Deep Learning Conference 2027
 DTSTART;TZID=Europe/Oslo:20270111T080000
 DTEND;TZID=Europe/Oslo:20270111T100000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-921577@uit.no
 LOCATION:Teorifagbygget hus 1\, Auditorium 1\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/921577/northern_lights_deep_learning_con
@@ -2870,7 +2764,7 @@ BEGIN:VEVENT
 SUMMARY:Nasjonal Fagkonferanse i Statsvitenskap 2027 i Tromsø
 DTSTART;TZID=Europe/Oslo:20270112T130000
 DTEND;TZID=Europe/Oslo:20270112T150000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-924914@uit.no
 LOCATION:Tromsø\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/924914/nasjonal_fagkonferanse_i_statsvit
@@ -2884,7 +2778,7 @@ BEGIN:VEVENT
 SUMMARY:Åpent innspillsmøte om fremtidens utdanningsstøtte
 DTSTART;TZID=Europe/Oslo:20270112T150000
 DTEND;TZID=Europe/Oslo:20270112T170000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946224@uit.no
 LOCATION:Hiet. B.124\, Administrasjonsbygget \, Campus Breivika - MazeMap\
  , UiT Tromsø
@@ -2897,10 +2791,36 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NLDL 2027: Diversity in AI
+DTSTART;TZID=Europe/Oslo:20270112T151500
+DTEND;TZID=Europe/Oslo:20270112T171500
+DTSTAMP:20261204T143722Z
+UID:uit-946607@uit.no
+LOCATION:Auditorium 1\, Teorifagbygget hus 1\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/946607/nldl_2027_diversity_in_ai
+X-IMAGE:https://uit.no/Content/946606/cache=20260412091139/transformation=
+ scale10000x560/diversity.png
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NLDL 2027: Industry & AI
+DTSTART;TZID=Europe/Oslo:20270114T153000
+DTEND;TZID=Europe/Oslo:20270114T173000
+DTSTAMP:20261204T143722Z
+UID:uit-946611@uit.no
+LOCATION:Auditorium 1\, Teorifagbygget hus 1\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/946611/nldl_2027_industry_ai
+X-IMAGE:https://uit.no/Content/946609/cache=20260412091527/transformation=
+ scale10000x560/banner.png
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fremtidens utdanning ved UiT
 DTSTART;TZID=Europe/Oslo:20270121T090000
 DTEND;TZID=Europe/Oslo:20270121T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945270@uit.no
 LOCATION:TEO-H1 Auditorium 2\, UiT studiested Tromsø\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945270/fremtidens_utdanning_ved_uit
@@ -2913,7 +2833,7 @@ BEGIN:VEVENT
 SUMMARY:ERC Masterclass - inspirational seminar
 DTSTART;TZID=Europe/Oslo:20270121T091500
 DTEND;TZID=Europe/Oslo:20270121T111500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945650@uit.no
 LOCATION:tbc\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945650/erc_masterclass_-_inspirational_s
@@ -2924,10 +2844,24 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Solkonsert med Sandnessund Blandakor
+DTSTART;TZID=Europe/Oslo:20270124T130000
+DTEND;TZID=Europe/Oslo:20270124T150000
+DTSTAMP:20261204T143722Z
+UID:uit-917281@uit.no
+LOCATION:Norges arktiske universitetsmuseum\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/917281/solkonsert_med_sandnessund_blanda
+ kor
+X-IMAGE:https://uit.no/Content/917279/cache=20252312102502/transformation=
+ scale10000x560/Solfeiring.png
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Special curriculum in Agentic AI
 DTSTART;TZID=Europe/Oslo:20270125T090000
 DTEND;TZID=Europe/Oslo:20270125T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-944847@uit.no
 LOCATION:UiT\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/944847/special_curriculum_in_agentic_ai
@@ -2940,7 +2874,7 @@ BEGIN:VEVENT
 SUMMARY:TEKdagen 2027
 DTSTART;TZID=Europe/Oslo:20270210T090000
 DTEND;TZID=Europe/Oslo:20270210T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-@uit.no
 LOCATION:Lysgården\, Medisin og helsefagbygget\, UiT Tromsø
 URL:https://tekdagen.no/
@@ -2953,7 +2887,7 @@ BEGIN:VEVENT
 SUMMARY:ERC Masterclass - ERC course (AdG/SyG)
 DTSTART;TZID=Europe/Oslo:20270210T090000
 DTEND;TZID=Europe/Oslo:20270210T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945886@uit.no
 LOCATION:TBC\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945886/erc_masterclass_-_erc_course_adg_
@@ -2967,7 +2901,7 @@ BEGIN:VEVENT
 SUMMARY:MOKTA 2027
 DTSTART;TZID=Europe/Oslo:20270302T100000
 DTEND;TZID=Europe/Oslo:20270302T120000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945381@uit.no
 LOCATION:Campus Tromsø - nærmere informasjon kommer\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945381/mokta_2027
@@ -2981,7 +2915,7 @@ SUMMARY:NERA 2027: Navigating Change\, Risk and Resilience in Uncertain Ti
  mes
 DTSTART;TZID=Europe/Oslo:20270310T080000
 DTEND;TZID=Europe/Oslo:20270310T100000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-site.uit.no@uit.no
 LOCATION:Teorifagbygget og SVHUM\, UiT Tromsø
 URL:https://site.uit.no/nera2027/
@@ -2991,10 +2925,24 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:TIETO - kvensk kunnskapskonferanse
+DTSTART;TZID=Europe/Oslo:20270414T000000
+DTEND;TZID=Europe/Oslo:20270414T020000
+DTSTAMP:20261204T143722Z
+UID:uit-946567@uit.no
+LOCATION:Campus Alta\, UiT Tromsø
+URL:https://uit.no/tavla/artikkel/946567/tieto_-_kvensk_kunnskapskonferans
+ e
+X-IMAGE:https://uit.no/Content/946577/cache=20260312140248/transformation=
+ scale10000x560/utklippsmal.jpg
+X-TROMSO-FREE:TRUE
+X-TROMSO-SOURCE:uit
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The 21st Munin Conference
 DTSTART;TZID=Europe/Oslo:20270420T084500
 DTEND;TZID=Europe/Oslo:20270420T104500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-946269@uit.no
 LOCATION:Teorifagbygget Hus 1\, Aud 1 og 2\, Solhallen\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/946269/the_21st_munin_conference
@@ -3007,7 +2955,7 @@ BEGIN:VEVENT
 SUMMARY:How to write a successful proposal for ERC StG/CoG
 DTSTART;TZID=Europe/Oslo:20270429T090000
 DTEND;TZID=Europe/Oslo:20270429T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-945887@uit.no
 LOCATION:UiT\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/945887/how_to_write_a_successful_proposa
@@ -3021,7 +2969,7 @@ BEGIN:VEVENT
 SUMMARY:Nettverkssamling for kombinerte stillinger 2027
 DTSTART;TZID=Europe/Oslo:20270511T083000
 DTEND;TZID=Europe/Oslo:20270511T103000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-929753@uit.no
 LOCATION:kommer\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/929753/nettverkssamling_for_kombinerte_s
@@ -3035,7 +2983,7 @@ BEGIN:VEVENT
 SUMMARY:Experimental Health Research Conference EHRC 2027
 DTSTART;TZID=Europe/Oslo:20270609T083000
 DTEND;TZID=Europe/Oslo:20270609T103000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-944912@uit.no
 LOCATION:Teorifagbygget Hus 1\, Auditorium 1\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/944912/experimental_health_research_conf
@@ -3049,7 +2997,7 @@ BEGIN:VEVENT
 SUMMARY:Conference on Language\, Brain & Learning
 DTSTART;TZID=Europe/Oslo:20270624T080000
 DTEND;TZID=Europe/Oslo:20270624T100000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-931267@uit.no
 LOCATION:UiT The Arctic University of Norway\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/931267/conference_on_language_brain_lear
@@ -3063,7 +3011,7 @@ BEGIN:VEVENT
 SUMMARY:Fysikermøtet 2027
 DTSTART;TZID=Europe/Oslo:20270809T120000
 DTEND;TZID=Europe/Oslo:20270809T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-944036@uit.no
 LOCATION:Campus Breivika\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/944036/fysikermotet_2027
@@ -3076,7 +3024,7 @@ BEGIN:VEVENT
 SUMMARY:31st EU-US Transport Task Force Workshop
 DTSTART;TZID=Europe/Oslo:20270907T081500
 DTEND;TZID=Europe/Oslo:20270907T101500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:uit-936431@uit.no
 LOCATION:Radisson Blu Hotel Tromsø\, UiT Tromsø
 URL:https://uit.no/tavla/artikkel/936431/31st_eu-us_transport_task_force_w
@@ -3087,22 +3035,10 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:uit
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ONSDAGSFILMEN | BROEN TIL TERABITHIA
-DTSTART;TZID=Europe/Oslo:20261202T133000
-DTEND;TZID=Europe/Oslo:20261202T153000
-DTSTAMP:20261203T084312Z
-UID:verdensteatret-onsdagsfilmen-broen-til-terabithia-20261202T1330@verden
- steatret.no
-LOCATION:Verdensteatret\, Tromsø
-URL:https://www.verdensteatret.no/movie/onsdagsfilmen-broen-til-terabithia
-X-IMAGE:https://www.verdensteatret.no/img/_movieThumb/unnamed.jpg
-X-TROMSO-SOURCE:verdensteatret
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:IN BRUGES
 DTSTART;TZID=Europe/Oslo:20261203T170000
 DTEND;TZID=Europe/Oslo:20261203T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-in-bruges-20261203T1700@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/in-bruges
@@ -3113,7 +3049,7 @@ BEGIN:VEVENT
 SUMMARY:MOUNTAINS ON STAGE
 DTSTART;TZID=Europe/Oslo:20261203T190000
 DTEND;TZID=Europe/Oslo:20261203T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-mountains-on-stage-6-20261203T1900@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/arrangement/mountains-on-stage-6
@@ -3125,7 +3061,7 @@ BEGIN:VEVENT
 SUMMARY:IT'S A WONDERFUL LIFE
 DTSTART;TZID=Europe/Oslo:20261208T184500
 DTEND;TZID=Europe/Oslo:20261208T204500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-its-a-wonderful-life-6-20261208T1845@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/its-a-wonderful-life-6
@@ -3137,7 +3073,7 @@ BEGIN:VEVENT
 SUMMARY:DIE HARD
 DTSTART;TZID=Europe/Oslo:20261208T211500
 DTEND;TZID=Europe/Oslo:20261208T231500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-die-hard-2-20261208T2115@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/die-hard-2
@@ -3148,7 +3084,7 @@ BEGIN:VEVENT
 SUMMARY:HOME ALONE
 DTSTART;TZID=Europe/Oslo:20261210T170000
 DTEND;TZID=Europe/Oslo:20261210T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-home-alone-2-1-1-20261210T1700@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/home-alone-2-1-1
@@ -3159,7 +3095,7 @@ BEGIN:VEVENT
 SUMMARY:IT'S A WONDERFUL LIFE
 DTSTART;TZID=Europe/Oslo:20261210T190000
 DTEND;TZID=Europe/Oslo:20261210T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-its-a-wonderful-life-6-20261210T1900@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/its-a-wonderful-life-6
@@ -3171,7 +3107,7 @@ BEGIN:VEVENT
 SUMMARY:BARNAS CINEMATEK | TEDDYBJØRNENS JUL
 DTSTART;TZID=Europe/Oslo:20261212T120000
 DTEND;TZID=Europe/Oslo:20261212T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-barnas-cinematek-teddybjornens-jul-20261212T1200@verden
  steatret.no
 LOCATION:Verdensteatret\, Tromsø
@@ -3184,7 +3120,7 @@ BEGIN:VEVENT
 SUMMARY:HOME ALONE
 DTSTART;TZID=Europe/Oslo:20261215T184500
 DTEND;TZID=Europe/Oslo:20261215T204500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-home-alone-2-1-1-20261215T1845@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/home-alone-2-1-1
@@ -3195,7 +3131,7 @@ BEGIN:VEVENT
 SUMMARY:DIE HARD
 DTSTART;TZID=Europe/Oslo:20261215T210000
 DTEND;TZID=Europe/Oslo:20261215T230000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-die-hard-2-20261215T2100@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/die-hard-2
@@ -3206,7 +3142,7 @@ BEGIN:VEVENT
 SUMMARY:ONSDAGSFILMEN | GRINCHEN
 DTSTART;TZID=Europe/Oslo:20261216T133000
 DTEND;TZID=Europe/Oslo:20261216T153000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:verdensteatret-onsdagsfilmen-grinchen-20261216T1330@verdensteatret.no
 LOCATION:Verdensteatret\, Tromsø
 URL:https://www.verdensteatret.no/movie/onsdagsfilmen-grinchen
@@ -3215,26 +3151,10 @@ X-IMAGE:https://www.verdensteatret.no/img/_movieThumb/MV5BMjM5NTE1NjQ4OF5B
 X-TROMSO-SOURCE:verdensteatret
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Utsatt! - Vin til Jul
-DTSTART;TZID=Europe/Oslo:20261203T193000
-DTEND;TZID=Europe/Oslo:20261203T213000
-DTSTAMP:20261203T084312Z
-UID:amtmandens-3MVc31p0Z1Nggk6UADtLrDq4ABx@antitickets.com
-LOCATION:Amtmandens\, Tromsø
-URL:https://amtmandens.antitickets.com/event/vin-til-jul
-X-IMAGE:https://cdn3.antitickets.com/eyJidWNrZXQiOiJhbnRpdGlja2V0cy1pbWFnZ
- XMiLCJrZXkiOiI1ZmY0ZWNlNi0xYzZiLTRiMzMtYjhkNi0zMDllMjU4MGNiMjhcLzNNVmMzMXA
- wWjFOZ2drNlVBRHRMckRxNEFCeFwvNzQxZDgwYzYtM2IyNC00ZjA3LTg1ZGUtOGViNjE3OWI4N
- DcxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJoZWlnaHQiOjIwMCwid2lkdGgiOjM3MCwiZml
- 0IjoiY29udGFpbiJ9fX0=?signature=1e41476ec4b1a03a4b8b33691abf3da8b40cad79e7
- 08432f822ff9af1a9b5560
-X-TROMSO-SOURCE:amtmandens
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:I førjulstid
 DTSTART;TZID=Europe/Oslo:20261207T190000
 DTEND;TZID=Europe/Oslo:20261207T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3Mrvdpp7e2x108SHv6qiQdkyz7P@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://folkemolje.antitickets.com/event/i-foerjulstid
@@ -3250,7 +3170,7 @@ BEGIN:VEVENT
 SUMMARY:Skifilmkveld på Bakrommet
 DTSTART;TZID=Europe/Oslo:20261209T183000
 DTEND;TZID=Europe/Oslo:20261209T203000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3MBbRGDZ1qx58iHfFjYabKsH8Pm@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://amtmandens.antitickets.com/event/skifilmkveld-paa-bakrommet
@@ -3266,7 +3186,7 @@ BEGIN:VEVENT
 SUMMARY:TROMSØ: Torils alternative juleverksted
 DTSTART;TZID=Europe/Oslo:20261209T193000
 DTEND;TZID=Europe/Oslo:20261209T213000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3LWKo7Wnu583xgPB6Is9vUoVyB1@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://nordavin.antitickets.com/event/torils-alternative-juleverksted
@@ -3283,7 +3203,7 @@ BEGIN:VEVENT
 SUMMARY:ROMJULSJAZZ
 DTSTART;TZID=Europe/Oslo:20261227T180000
 DTEND;TZID=Europe/Oslo:20261227T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3IeSnwCK8eu7mTo756agnVY4lyW@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://tromsojazz.antitickets.com/event/romjulsjazz
@@ -3299,7 +3219,7 @@ BEGIN:VEVENT
 SUMMARY:Lær å smake vin - usnobbet vinopplæring
 DTSTART;TZID=Europe/Oslo:20270128T193000
 DTEND;TZID=Europe/Oslo:20270128T213000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3Me1qCeVQVbpFXMj6sIwE4BOYkb@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://nordavin.antitickets.com/event/laer-aa-smake-vin-usnobbet-vino
@@ -3316,7 +3236,7 @@ BEGIN:VEVENT
 SUMMARY:Stillhouse Duo - Steinar Raknes og Unni Wilhelmsen
 DTSTART;TZID=Europe/Oslo:20270213T170000
 DTEND;TZID=Europe/Oslo:20270213T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3KNcjantupuzhq7jQHaYdLRJW36@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://nordlysfestivalen.antitickets.com/event/stillhouse-duo
@@ -3332,7 +3252,7 @@ BEGIN:VEVENT
 SUMMARY:Emma Elliane
 DTSTART;TZID=Europe/Oslo:20270214T200000
 DTEND;TZID=Europe/Oslo:20270214T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3MJzQn3SNI1v6gnK2hkHWgQb597@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://nordlysfestivalen.antitickets.com/event/emma-elliane
@@ -3348,7 +3268,7 @@ BEGIN:VEVENT
 SUMMARY:Trio no Treble - Quizkonsert!
 DTSTART;TZID=Europe/Oslo:20270215T200000
 DTEND;TZID=Europe/Oslo:20270215T220000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:amtmandens-3JzvNb4GUjQa23bh3Cj3VEuhHPc@antitickets.com
 LOCATION:Amtmandens\, Tromsø
 URL:https://nordlysfestivalen.antitickets.com/event/trio-no-treble
@@ -3361,25 +3281,10 @@ X-IMAGE:https://cdn3.antitickets.com/eyJidWNrZXQiOiJhbnRpdGlja2V0cy1pbWFnZ
 X-TROMSO-SOURCE:amtmandens
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Drop-in lesesirkel med Heidi Elisabeth
-DTSTART;TZID=Europe/Oslo:20261203T120000
-DTEND;TZID=Europe/Oslo:20261203T140000
-DTSTAMP:20261203T084312Z
-UID:tromso-bibliotek-drop-lesesirkel-med-heidi-elisabeth-20261203T1200@tro
- mso.kommune.no
-LOCATION:Hovedbiblioteket\, Isbjørnrommet\, Tromsø
-URL:https://tromso.kommune.no/bibliotek/hendelse/2026/11/drop-lesesirkel-m
- ed-heidi-elisabeth
-X-IMAGE:https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420
- px_/public/2026-11/Drop-in%20lesesirkel%20Heidi%20E.png.webp?itok=IBOaUMGr
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:tromso_bibliotek
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Julehuset på Kvitnesgården
 DTSTART;TZID=Europe/Oslo:20261205T110000
 DTEND;TZID=Europe/Oslo:20261205T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-julehuset-pa-kvitnesgarden-20261205T1100@tromso.kommu
  ne.no
 LOCATION:Kvitnesgården\, Tromsø
@@ -3394,7 +3299,7 @@ BEGIN:VEVENT
 SUMMARY:Søndagsfilm
 DTSTART;TZID=Europe/Oslo:20261206T130000
 DTEND;TZID=Europe/Oslo:20261206T150000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-sondagsfilm-20261206T1300@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, undervisningsrommet\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/07/sondagsfilm
@@ -3407,7 +3312,7 @@ BEGIN:VEVENT
 SUMMARY:Tromsø bokklubb
 DTSTART;TZID=Europe/Oslo:20261207T180000
 DTEND;TZID=Europe/Oslo:20261207T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-tromso-bokklubb-20261207T1800@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, Isbjørnrommet\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/08/tromso-bokklubb
@@ -3420,7 +3325,7 @@ BEGIN:VEVENT
 SUMMARY:Babytreff på biblioteket
 DTSTART;TZID=Europe/Oslo:20261208T130000
 DTEND;TZID=Europe/Oslo:20261208T150000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-babytreff-pa-biblioteket-20261208T1300@tromso.kommune
  .no
 LOCATION:Hovedbiblioteket\, Eventyrrommet\, Tromsø
@@ -3436,7 +3341,7 @@ BEGIN:VEVENT
 SUMMARY:Strikkekafé
 DTSTART;TZID=Europe/Oslo:20261209T170000
 DTEND;TZID=Europe/Oslo:20261209T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-strikkekafe-20261209T1700@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, møterommet\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/12/strikkekafe
@@ -3449,7 +3354,7 @@ BEGIN:VEVENT
 SUMMARY:Advokatvakta
 DTSTART;TZID=Europe/Oslo:20261210T163000
 DTEND;TZID=Europe/Oslo:20261210T183000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-advokatvakta-20261210T1630@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/08/advokatvakta
@@ -3462,7 +3367,7 @@ BEGIN:VEVENT
 SUMMARY:Kreativ lørdag
 DTSTART;TZID=Europe/Oslo:20261212T120000
 DTEND;TZID=Europe/Oslo:20261212T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-kreativ-lordag-20261212T1200@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, barneavdelingen\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/07/kreativ-lordag
@@ -3475,7 +3380,7 @@ BEGIN:VEVENT
 SUMMARY:Lohkkanboddu sámegillii - Lesestund på samisk
 DTSTART;TZID=Europe/Oslo:20261213T120000
 DTEND;TZID=Europe/Oslo:20261213T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-lohkkanboddu-samegillii-lesestund-pa-samisk-20261213T
  1200@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, Eventyrrommet\, Tromsø
@@ -3490,7 +3395,7 @@ BEGIN:VEVENT
 SUMMARY:Brettspilltorsdag
 DTSTART;TZID=Europe/Oslo:20270128T170000
 DTEND;TZID=Europe/Oslo:20270128T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-brettspilltorsdag-20270128T1700@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, barneavdelingen\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/11/brettspilltorsdag
@@ -3503,7 +3408,7 @@ BEGIN:VEVENT
 SUMMARY:Futures Festival Tromsø 2027
 DTSTART;TZID=Europe/Oslo:20270220T110000
 DTEND;TZID=Europe/Oslo:20270220T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-futures-festival-tromso-2027-20270220T1100@tromso.kom
  mune.no
 LOCATION:Hovedbiblioteket\, plan 2 og Barneavdelinga\, Tromsø
@@ -3516,10 +3421,10 @@ X-TROMSO-SOURCE:tromso_bibliotek
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Julestrikkekafé!
-DTSTART;TZID=Europe/Oslo:20261202T170000
-DTEND;TZID=Europe/Oslo:20261202T190000
-DTSTAMP:20261203T084312Z
-UID:tromso-bibliotek-julestrikkekafe-20261202T1700@tromso.kommune.no
+DTSTART;TZID=Europe/Oslo:20271202T170000
+DTEND;TZID=Europe/Oslo:20271202T190000
+DTSTAMP:20261204T143722Z
+UID:tromso-bibliotek-julestrikkekafe-20271202T1700@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, møterommet\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/12/julestrikkekafe
 X-IMAGE:https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420
@@ -3532,7 +3437,7 @@ BEGIN:VEVENT
 SUMMARY:Lesesirkel: Kjøtt
 DTSTART;TZID=Europe/Oslo:20271201T173000
 DTEND;TZID=Europe/Oslo:20271201T193000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-lesesirkel-kjott-20271201T1730@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, møterommet\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/05/lesesirkel-kjott
@@ -3545,7 +3450,7 @@ BEGIN:VEVENT
 SUMMARY:Åpent møte med besøk fra Island
 DTSTART;TZID=Europe/Oslo:20271128T113000
 DTEND;TZID=Europe/Oslo:20271128T133000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-apent-mote-med-besok-fra-island-20271128T1130@tromso.
  kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3560,7 +3465,7 @@ BEGIN:VEVENT
 SUMMARY:Fredagseventyret
 DTSTART;TZID=Europe/Oslo:20271127T110000
 DTEND;TZID=Europe/Oslo:20271127T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-fredagseventyret-20271127T1100@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, Eventyrrommet\, Tromsø
 URL:https://tromso.kommune.no/bibliotek/hendelse/2026/07/fredagseventyret
@@ -3574,7 +3479,7 @@ BEGIN:VEVENT
 SUMMARY:Drop-in lesesirkel - formiddag
 DTSTART;TZID=Europe/Oslo:20271126T103000
 DTEND;TZID=Europe/Oslo:20271126T123000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-drop-lesesirkel-formiddag-20271126T1030@tromso.kommun
  e.no
 LOCATION:Hovedbiblioteket\, Isbjørnrommet\, Tromsø
@@ -3590,7 +3495,7 @@ SUMMARY:Internasjonalt seminar:1178 netter – historien om et tvangsektes
  kap
 DTSTART;TZID=Europe/Oslo:20271125T190000
 DTEND;TZID=Europe/Oslo:20271125T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-internasjonalt-seminar-1178-netter-historien-om-et-tv
  angsekteskap-20271125T1900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3605,7 +3510,7 @@ BEGIN:VEVENT
 SUMMARY:Hvordan påvirker KI kulturen og samfunnet vårt?
 DTSTART;TZID=Europe/Oslo:20271124T190000
 DTEND;TZID=Europe/Oslo:20271124T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-hvordan-pavirker-ki-kulturen-og-samfunnet-vart-202711
  24T1900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3621,7 +3526,7 @@ BEGIN:VEVENT
 SUMMARY:Drop-in lesesirkel - ettermiddag
 DTSTART;TZID=Europe/Oslo:20271124T173000
 DTEND;TZID=Europe/Oslo:20271124T193000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-drop-lesesirkel-ettermiddag-20271124T1730@tromso.komm
  une.no
 LOCATION:Hovedbiblioteket\, møterommet\, Tromsø
@@ -3637,7 +3542,7 @@ BEGIN:VEVENT
 SUMMARY:Lansering: Kulturkart Tromsø
 DTSTART;TZID=Europe/Oslo:20271119T120000
 DTEND;TZID=Europe/Oslo:20271119T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-lansering-kulturkart-tromso-20271119T1200@tromso.komm
  une.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3652,7 +3557,7 @@ BEGIN:VEVENT
 SUMMARY:HVORFOR SER NORDLANDSBÅTEN UT SOM DEN GJØR?
 DTSTART;TZID=Europe/Oslo:20271117T190000
 DTEND;TZID=Europe/Oslo:20271117T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-hvorfor-ser-nordlandsbaten-ut-som-den-gjor-20271117T1
  900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3667,7 +3572,7 @@ BEGIN:VEVENT
 SUMMARY:Åpen barnehage på Tromsø bibliotek
 DTSTART;TZID=Europe/Oslo:20271117T110000
 DTEND;TZID=Europe/Oslo:20271117T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-apen-barnehage-pa-tromso-bibliotek-20271117T1100@trom
  so.kommune.no
 LOCATION:Hovedbiblioteket\, Eventyrrommet\, Tromsø
@@ -3684,7 +3589,7 @@ SUMMARY:Internasjonalt seminar:Geopolitisk spenning i Arktis– Hva med sa
  meksistens\, fred og miljø?
 DTSTART;TZID=Europe/Oslo:20271112T190000
 DTEND;TZID=Europe/Oslo:20271112T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-internasjonalt-seminar-geopolitisk-spenning-i-arktis-
  hva-med-20271112T1900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3700,7 +3605,7 @@ BEGIN:VEVENT
 SUMMARY:Bli med på bokklubb - vi leser Alberte og Jakob! (fulltegnet)
 DTSTART;TZID=Europe/Oslo:20271112T173000
 DTEND;TZID=Europe/Oslo:20271112T193000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-bli-med-pa-bokklubb-vi-leser-alberte-og-jakob-fullteg
  net-20271112T1730@tromso.kommune.no
 LOCATION:Hovedbiblioteket ++\, Tromsø
@@ -3715,7 +3620,7 @@ BEGIN:VEVENT
 SUMMARY:TO KJØNN?Fortellinger om mangfold fra historien og biologien
 DTSTART;TZID=Europe/Oslo:20271112T170000
 DTEND;TZID=Europe/Oslo:20271112T190000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-kjonn-fortellinger-om-mangfold-fra-historien-og-biolo
  gien-20271112T1700@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3730,7 +3635,7 @@ BEGIN:VEVENT
 SUMMARY:Sensur av bøker: amerikanske tilstander også i Norge?
 DTSTART;TZID=Europe/Oslo:20271112T120000
 DTEND;TZID=Europe/Oslo:20271112T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-sensur-av-boker-amerikanske-tilstander-ogsa-i-norge-2
  0271112T1200@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3746,7 +3651,7 @@ BEGIN:VEVENT
 SUMMARY:DKS: Arktiske mysterier
 DTSTART;TZID=Europe/Oslo:20271112T090000
 DTEND;TZID=Europe/Oslo:20271112T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-dks-arktiske-mysterier-20271112T0900@tromso.kommune.n
  o
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3761,7 +3666,7 @@ BEGIN:VEVENT
 SUMMARY:Avspark for Ibsen200 (påmelding)
 DTSTART;TZID=Europe/Oslo:20271111T110000
 DTEND;TZID=Europe/Oslo:20271111T130000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-avspark-ibsen200-pamelding-20271111T1100@tromso.kommu
  ne.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3776,7 +3681,7 @@ BEGIN:VEVENT
 SUMMARY:Arctic Pride: Forfattermøte med Mari Grydeland
 DTSTART;TZID=Europe/Oslo:20271111T090000
 DTEND;TZID=Europe/Oslo:20271111T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-arctic-pride-forfattermote-med-mari-grydeland-2027111
  1T0900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3792,7 +3697,7 @@ BEGIN:VEVENT
 SUMMARY:BANG! - Litteraturfestival for barn
 DTSTART;TZID=Europe/Oslo:20271107T100000
 DTEND;TZID=Europe/Oslo:20271107T120000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-bang-litteraturfestival-barn-20271107T1000@tromso.kom
  mune.no
 LOCATION:Hovedbiblioteket\, Tromsø
@@ -3808,7 +3713,7 @@ BEGIN:VEVENT
 SUMMARY:Forfattersamtale med April Alexandersdottir
 DTSTART;TZID=Europe/Oslo:20271106T120000
 DTEND;TZID=Europe/Oslo:20271106T140000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-forfattersamtale-med-april-alexandersdottir-20271106T
  1200@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3823,7 +3728,7 @@ BEGIN:VEVENT
 SUMMARY:Ordkalotten:Forfatterstudentene leser
 DTSTART;TZID=Europe/Oslo:20271106T100000
 DTEND;TZID=Europe/Oslo:20271106T120000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-ordkalotten-forfatterstudentene-leser-20271106T1000@t
  romso.kommune.no
 LOCATION:Tromsø bibliotek
@@ -3838,7 +3743,7 @@ BEGIN:VEVENT
 SUMMARY:Ordkalotten:Poetikkseminar med Kristin Vego
 DTSTART;TZID=Europe/Oslo:20271106T090000
 DTEND;TZID=Europe/Oslo:20271106T110000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-ordkalotten-poetikkseminar-med-kristin-vego-20271106T
  0900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3854,7 +3759,7 @@ SUMMARY:Internasjonalt seminar:Helse på naturens bekostning– Hvordan ka
  n helsetjenesten helbrede uten å skade?
 DTSTART;TZID=Europe/Oslo:20271105T190000
 DTEND;TZID=Europe/Oslo:20271105T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-internasjonalt-seminar-helse-pa-naturens-bekostning-h
  vordan-kan-20271105T1900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3870,7 +3775,7 @@ BEGIN:VEVENT
 SUMMARY:Ordkalotten:Festivalåpning
 DTSTART;TZID=Europe/Oslo:20271105T160000
 DTEND;TZID=Europe/Oslo:20271105T180000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-ordkalotten-festivalapning-20271105T1600@tromso.kommu
  ne.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3885,7 +3790,7 @@ BEGIN:VEVENT
 SUMMARY:Bibliotekets litteraturpris 2026 – utdeling!
 DTSTART;TZID=Europe/Oslo:20271104T190000
 DTEND;TZID=Europe/Oslo:20271104T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-bibliotekets-litteraturpris-2026-utdeling-20271104T19
  00@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3900,7 +3805,7 @@ BEGIN:VEVENT
 SUMMARY:Lesesirkel: Tenk for en jubel
 DTSTART;TZID=Europe/Oslo:20271103T173000
 DTEND;TZID=Europe/Oslo:20271103T193000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-lesesirkel-tenk-en-jubel-20271103T1730@tromso.kommune
  .no
 LOCATION:Hovedbiblioteket\, møterommet\, Tromsø
@@ -3917,7 +3822,7 @@ SUMMARY:Tromsø World Festival:CULTURE AND CLIMATE: BUILDING A SUSTAINABLE
   FESTIVAL SECTOR
 DTSTART;TZID=Europe/Oslo:20271031T121500
 DTEND;TZID=Europe/Oslo:20271031T141500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-tromso-world-festival-culture-and-climate-building-su
  stainable-festival-20271031T1215@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3933,7 +3838,7 @@ SUMMARY:Tromsø World Festival:TOURISM VS. LOCAL CULTURE: BUILDING PLACES
  WITHOUT LOSING IDENTITY
 DTSTART;TZID=Europe/Oslo:20271031T111500
 DTEND;TZID=Europe/Oslo:20271031T131500
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-tromso-world-festival-tourism-vs-local-culture-buildi
  ng-places-without-20271031T1115@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3948,7 +3853,7 @@ BEGIN:VEVENT
 SUMMARY:Internasjonalt seminar:Palestinsk motstand- håp\, mål og midler
 DTSTART;TZID=Europe/Oslo:20271029T190000
 DTEND;TZID=Europe/Oslo:20271029T210000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:tromso-bibliotek-internasjonalt-seminar-palestinsk-motstand-hap-mal-og
  -midler-20271029T1900@tromso.kommune.no
 LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
@@ -3960,26 +3865,10 @@ X-TROMSO-FREE:TRUE
 X-TROMSO-SOURCE:tromso_bibliotek
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Foredrag:Jürgen Habermas – etterkrigstidens viktigste europeisk
- e intellektuelle
-DTSTART;TZID=Europe/Oslo:20271028T180000
-DTEND;TZID=Europe/Oslo:20271028T200000
-DTSTAMP:20261203T084312Z
-UID:tromso-bibliotek-foredrag-jurgen-habermas-etterkrigstidens-viktigste-e
- uropeiske-20271028T1800@tromso.kommune.no
-LOCATION:Hovedbiblioteket\, plan 2\, Tromsø
-URL:https://tromso.kommune.no/bibliotek/hendelse/2026/10/foredrag-jurgen-h
- abermas-etterkrigstidens-viktigste-europeiske
-X-IMAGE:https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420
- px_/public/2026-10/Habermas.png.webp?itok=XuyAwxhU
-X-TROMSO-FREE:TRUE
-X-TROMSO-SOURCE:tromso_bibliotek
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Flamenco Aften i Tromsø
 DTSTART;TZID=Europe/Oslo:20261205T180000
 DTEND;TZID=Europe/Oslo:20261205T200000
-DTSTAMP:20261203T084312Z
+DTSTAMP:20261204T143722Z
 UID:radstua-flamenco-aften-i-tromso-20261205T1800@radstua.no
 LOCATION:Rådstua Teaterhus\, Tromsø
 URL:https://www.radstua.no/aktuelt-program/flamenco-aften-i-tromso
