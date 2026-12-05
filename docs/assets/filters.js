@@ -18,7 +18,18 @@
   const dateInput = document.querySelector('[data-date-input]');
   // Ingen tidsfaner: lista er kronologisk, så «i dag» står først av seg sjølv.
   // Då viser sida alltid alt som ikkje er ferdig — ho kan aldri sjå tom ut.
-  const chosen = {category:new Set(), audience:new Set(), free:false, date:null};
+  const chosen = {category:new Set(), audience:new Set(), free:false, date:null, q:''};
+  // Søk (Henrik 2026-12-05): tittel + sted + kategori, diakritikk-folda, så
+  // «halogaland» finn «Hålogaland». Kombinerast med dei andre filtera (OG).
+  const searchInput = document.querySelector('[data-search]');
+  const fold = s => String(s || '').toLowerCase()
+    .replace(/æ/g,'a').replace(/ø/g,'o').replace(/å/g,'a').replace(/ä/g,'a').replace(/ö/g,'o')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  for (const card of cards) {
+    const title = card.querySelector('h3');
+    card.dataset.hay = fold((title ? title.textContent : '') + ' ' + (card.dataset.sted || '') + ' ' + (card.dataset.categories || '').replace(/\|/g,' '));
+  }
+  const okSearch = card => !chosen.q || chosen.q.split(/\s+/).filter(Boolean).every(w => card.dataset.hay.includes(w));
   function osloNow() {
     const parts = new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Oslo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date());
     return parts.replace(' ','T');
@@ -35,14 +46,14 @@
       const okAudience = chosen.audience.size === 0 || has(card.dataset.audience, chosen.audience);
       const okFree = !chosen.free || card.dataset.free === '1';
       const okDate = !chosen.date || (card.dataset.start.slice(0,10) <= chosen.date && card.dataset.end.slice(0,10) >= chosen.date);
-      const visible = card.dataset.end > now && okCategory && okAudience && okFree && okDate;
+      const visible = card.dataset.end > now && okCategory && okAudience && okFree && okDate && okSearch(card);
       card.hidden = !visible;
       if(visible) shown++;
     }
     for (const group of groups) group.hidden = !group.querySelector('[data-event]:not([hidden])');
     empty.hidden = shown !== 0;
     if (count) count.textContent = shown + ' ' + (lang==='no' ? (shown===1?'arrangement':'arrangementer') : (shown===1?'event':'events'));
-    if (reset) reset.hidden = !chosen.category.size && !chosen.audience.size && !chosen.free && !chosen.date;
+    if (reset) reset.hidden = !chosen.category.size && !chosen.audience.size && !chosen.free && !chosen.date && !chosen.q;
   }
   function toggle(set, key, button) {
     set.has(key) ? set.delete(key) : set.add(key);
@@ -51,6 +62,14 @@
   for (const button of categoryButtons) button.addEventListener('click',()=>{toggle(chosen.category,button.dataset.categoryFilter,button);update();});
   for (const button of audienceButtons) button.addEventListener('click',()=>{toggle(chosen.audience,button.dataset.audienceFilter,button);update();});
   if (freeButton) freeButton.addEventListener('click',()=>{chosen.free=!chosen.free;freeButton.setAttribute('aria-pressed',String(chosen.free));update();});
+
+  // --- søk: fritekst mot tittel, sted og kategori ---
+  if (searchInput) {
+    searchInput.addEventListener('input',()=>{ chosen.q = fold(searchInput.value.trim()); update(); });
+    searchInput.addEventListener('keydown',e=>{
+      if (e.key === 'Escape') { searchInput.value = ''; chosen.q = ''; update(); }
+    });
+  }
 
   // --- datofilter: chip med vald dato, knappen opnar native kalender ---
   const dateChip = dateBtn ? (() => {
@@ -96,7 +115,8 @@
   });
 
   if (reset) reset.addEventListener('click',()=>{
-    chosen.category.clear(); chosen.audience.clear(); chosen.free=false;
+    chosen.category.clear(); chosen.audience.clear(); chosen.free=false; chosen.q='';
+    if (searchInput) searchInput.value='';
     for (const b of [...categoryButtons,...audienceButtons,...(freeButton?[freeButton]:[])]) b.setAttribute('aria-pressed','false');
     setDate(null);
     update();
