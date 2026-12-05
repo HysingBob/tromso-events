@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-07-i-forjulstid",
+  "start": "2026-12-07T19:00",
+  "slutt": "2026-12-07T20:00",
+  "sted": "Amtmandens Eftf., Bakrommet",
+  "sted_kort": "Bakrommet",
+  "adresse": "Grønnegata 83, 9008 Tromsø",
+  "pris": "Student: 100 kr; ordinær: 250 kr; barn under 16: gratis",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Konsert"
+  ],
+  "malgruppe": [
+    "Familie"
+  ],
+  "no": {
+    "tittel": "I førjulstid",
+    "ingress": "Scene Nord inviterer til en førjulskonsert med julemusikk for både store og små.",
+    "tekst": "Gitaristene Jørgen Skogmo og Bendik Lund Haanshus spiller sammen med vokalist og tangentspiller Lena Jinnegren. De gir kjente julemelodier og svenske julefavoritter nye klanger med lutt, akustisk gitar og trøorgel. Konserten veksler mellom trio, duo og solo.\n\nKonserten starter mandag 7. desember kl. 19.00 på Bakrommet hos Amtmandens Eftf., Grønnegata 83. Dørene åpner kl. 18.30. Studentbillett koster 100 kr, ordinærbillett 250 kr, og barn under 16 år kommer inn gratis. [Les mer og se billetter hos arrangøren](https://folkemolje.antitickets.com/event/i-foerjulstid)."
+  },
+  "en": {
+    "title": "I førjulstid",
+    "lead": "Scene Nord presents a pre-Christmas concert of seasonal music for all ages.",
+    "text": "Guitarists Jørgen Skogmo and Bendik Lund Haanshus perform with vocalist and keyboard player Lena Jinnegren. They give familiar Christmas songs and Swedish seasonal favourites new colours with lute, acoustic guitar and harmonium. The concert moves between trio, duo and solo performances.\n\nThe concert starts on Monday 7 December at 19:00 at Bakrommet, Amtmandens Eftf., Grønnegata 83. Doors open at 18:30. Student tickets cost NOK 100, standard tickets NOK 250, and children under 16 enter free. [Event details and tickets from the organiser](https://folkemolje.antitickets.com/event/i-foerjulstid)."
+  },
+  "bilde": "https://cdn3.antitickets.com/eyJidWNrZXQiOiJhbnRpdGlja2V0cy1pbWFnZXMiLCJrZXkiOiIwZGZmMDAxNC0wMTZkLTRkYzYtYWZiNy02M2FhYTUwY2E4ZWNcLzNNcnZkcHA3ZTJ4MTA4U0h2NnFpUWRreXo3UFwvNGY2MmJhODYtNWFiYi00ZDIyLWI0YjMtNjg2ODJkYmQzNzVjLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6OTUwLCJmaXQiOiJpbnNpZGUifX19?signature=7b7ae2436655c18977c653ea252a27e5c4de73d684dd36b834bd76b9136fab81",
+  "bildetekst_no": "Jørgen Skogmo, Bendik Lund Haanshus og Lena Jinnegren spiller på førjulskonserten.",
+  "bildetekst_en": "Jørgen Skogmo, Bendik Lund Haanshus and Lena Jinnegren perform at the pre-Christmas concert.",
+  "kilde_navn": "Amtmandens Eftf. / Scene Nord",
+  "kilde_url": "https://folkemolje.antitickets.com/event/i-foerjulstid",
+  "status": "publisert"
+}
