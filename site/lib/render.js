@@ -65,6 +65,10 @@ function catSlug(kats) {
    (Hålogaland Teater) skal IKKJE stå på korta — berre huset. Heile namnet
    står att på arrangementsida (facts/detalj). */
 const cardSted = s => (s||'').replace(/\s*,?\s*Scene\s+(?:Øst|Vest)$/u,'');
+// Arrangør (Henrik 2026-12-05): valfritt felt `arrangor` i staging-JSON er
+// autoritativt. Manglar det, fell søket tilbake på `kilde_navn`, som i praksis
+// er arrangør/arena for nesten alle filene. Berre søk — vert ikkje vist.
+function arrangorOf(e){return e.arrangor || e.kilde_navn || '';}
 function card(e,lang,now=new Date()) {
   const title=e[lang]?.[lang==='no'?'tittel':'title'];
   /* Kicker (Bob 2026-11-23): sted – ukedag, dd/mm. Kategorien står IKKJE på
@@ -73,7 +77,7 @@ function card(e,lang,now=new Date()) {
   const thumb = `images/cards/${e.id}.webp`;
   const cardImage = localArt(e.id,'cards') || localArt(e.id) || e.bilde;
   const variant = 1 + ([...e.id].reduce((a,c)=>a+c.charCodeAt(0),0) % 3);
-  return `<a class="event-card" data-variant="${variant}" href="${eventUrl(e,lang)}" data-event data-start="${esc(e.start)}" data-end="${esc(e.slutt||e.start)}" data-time="${timeBucket(e.start,now)}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}" data-audience="${esc((e.malgruppe||[]).join('|'))}" data-free="${e.gratis?'1':'0'}" data-sted="${esc(e.sted||'')}"><div class="card-art"><img src="${esc(imageUrl(cardImage))}" alt="${esc(imageAlt)}" loading="lazy" width="750" height="500">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="card-body"><div class="card-kicker">${(e.sted||e.sted_kort)?esc(e.sted_kort||cardSted(e.sted))+' <span aria-hidden="true">–</span> ':''}${esc(dayName(e.start,lang))}, ${esc(shortDate(e.start))}</div><hr><h3>${esc(title)}</h3><p class="card-meta">${esc(eventTimes(e,lang))}${e.gratis?' <span class="free">'+tr(lang,'Gratis','Free')+'</span>':e.pris?' <span aria-hidden="true">·</span> '+esc(e.pris):''}</p>${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL','FICTIONAL EXAMPLE')}</span>`:''}</div></a>`;
+  return `<a class="event-card" data-variant="${variant}" href="${eventUrl(e,lang)}" data-event data-start="${esc(e.start)}" data-end="${esc(e.slutt||e.start)}" data-time="${timeBucket(e.start,now)}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}" data-arrangor="${esc(arrangorOf(e))}" data-audience="${esc((e.malgruppe||[]).join('|'))}" data-free="${e.gratis?'1':'0'}" data-sted="${esc(e.sted||'')}"><div class="card-art"><img src="${esc(imageUrl(cardImage))}" alt="${esc(imageAlt)}" loading="lazy" width="750" height="500">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="card-body"><div class="card-kicker">${(e.sted||e.sted_kort)?esc(e.sted_kort||cardSted(e.sted))+' <span aria-hidden="true">–</span> ':''}${esc(dayName(e.start,lang))}, ${esc(shortDate(e.start))}</div><hr><h3>${esc(title)}</h3><p class="card-meta">${esc(eventTimes(e,lang))}${e.gratis?' <span class="free">'+tr(lang,'Gratis','Free')+'</span>':e.pris?' <span aria-hidden="true">·</span> '+esc(e.pris):''}</p>${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL','FICTIONAL EXAMPLE')}</span>`:''}</div></a>`;
 }
 // Éi klynge med knappar rett under logoen — ingen radoverskrifter, ingen tidsfaner.
 // Målgrupper (Familie) er tekne ut av klynga (Bob 2026-11-12: for vag) — berre
@@ -99,7 +103,7 @@ function dateFilter(lang,upcoming=[]) {
   return `<span class="date-wrap"><button type="button" class="chip-date" data-date-filter aria-pressed="false" aria-label="${esc(label)}">${calendarIcon()}<span>${esc(label)}</span></button><input type="date" class="date-native" id="date-input" data-date-input aria-hidden="true" tabindex="-1"${maxDate>'0000-00-00'?` min="${minDate}" max="${maxDate}"`:''}></span>`;
 }
 function searchField(lang) {
-  const ph=tr(lang,'Søk etter arrangement eller sted','Search events or venues');
+  const ph=tr(lang,'Søk etter arrangement, stad eller arrangør','Search events, venues or organisers');
   return `<div class="chip-search"><input type="search" data-search placeholder="${esc(ph)}" aria-label="${esc(ph)}" autocomplete="off" spellcheck="false"></div>`;
 }
 function filters(lang,upcoming=[],opts={}) {

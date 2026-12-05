@@ -212,16 +212,27 @@ test('v8-framsida får wood-plank-2-dark som bakgrunn (spek 2026-11-23)', () => 
   assert.ok(css.includes('body.page-front{background-image:url("/assets/textures/wood-plank-2-dark.webp");background-color:#3C5150}'), 'v8-framsida manglar wood-plank-2-dark-bakgrunn');
 });
 
-// Søk (Henrik 2026-12-05): fritekst mot tittel, sted og kategori — berre på
-// «Hva skjer»-sida, ikkje på framsida eller kategorisidene.
+// Søk (Henrik 2026-12-05): fritekst mot tittel, sted, arrangør og kategori —
+// berre på «Hva skjer»-sida, ikkje på framsida eller kategorisidene.
 test('søkefeltet finst på hva-skjer/whats-on, men ikkje på framsida', () => {
   for (const p of ['no/hva-skjer', 'en/whats-on']) {
     assert.match(html(p), /<input type="search" data-search[^>]*>/, `${p} manglar søkefelt`);
-    assert.match(html(p), /S(ø|o)k etter arrangement eller sted|Search events or venues/, `${p} manglar plasshaldetekst`);
+    assert.match(html(p), /arrangement, stad eller arrangør|events, venues or organisers/, `${p} manglar plasshaldetekst`);
   }
   assert.doesNotMatch(html('no/'), /data-search/, 'framsida skal ikkje ha søkefelt');
   assert.doesNotMatch(html('no/kategori/konsert'), /data-search/, 'kategorisida skal ikkje ha søkefelt');
   const js = fs.readFileSync(path.join(root, 'src', 'assets', 'filters.js'), 'utf8');
   assert.match(js, /dataset\.hay/, 'filters.js manglar søkefelt-indeksen');
+  assert.match(js, /dataset\.arrangor/, 'filters.js manglar arrangør i søkeindeksen');
   assert.match(js, /normalize\('NFD'\)/, 'filters.js manglar diakritikk-folding');
+});
+
+// Kvart kort ber arrangør (feltet `arrangor`, elles kjeldenamnet), så søket
+// kan treffe arrangørnamn som ikkje står i tittelen.
+test('kvart kort ber data-arrangor', () => {
+  const list = html('no/hva-skjer/');
+  const cards = list.match(/<a class="event-card"[^>]*>/g) || [];
+  assert.ok(cards.length, 'ingen kort å måle');
+  for (const c of cards) assert.match(c, /data-arrangor="/, 'kort manglar data-arrangor');
+  assert.ok(cards.some(c => /data-arrangor="Aurora kino/.test(c)), 'venta minst eitt kort med arrangørnamn');
 });

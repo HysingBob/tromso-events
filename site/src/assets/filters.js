@@ -27,7 +27,7 @@
     .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   for (const card of cards) {
     const title = card.querySelector('h3');
-    card.dataset.hay = fold((title ? title.textContent : '') + ' ' + (card.dataset.sted || '') + ' ' + (card.dataset.categories || '').replace(/\|/g,' '));
+    card.dataset.hay = fold((title ? title.textContent : '') + ' ' + (card.dataset.sted || '') + ' ' + (card.dataset.arrangor || '') + ' ' + (card.dataset.categories || '').replace(/\|/g,' '));
   }
   const okSearch = card => !chosen.q || chosen.q.split(/\s+/).filter(Boolean).every(w => card.dataset.hay.includes(w));
   function osloNow() {
