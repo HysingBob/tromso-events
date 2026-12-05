@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-05-eiki-friends-prelaten",
+  "start": "2026-12-05T23:00",
+  "sted": "Prelaten Bar & Scene",
+  "sted_kort": "Prelaten",
+  "adresse": "Sjøgata 12, 9008 Tromsø",
+  "pris": "Earlybird 105 kr; ordinær 158 kr",
+  "gratis": false,
+  "aldersgrense": "20",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "EIKI & FRIENDS // PRELATEN",
+    "ingress": "EIKI, David Moca og DJ Schena spiller på Prelaten.",
+    "tekst": "EIKI, David Moca og DJ Schena står på scenen på Prelaten Bar & Scene. Arrangøren oppgir aldersgrense 20 år.\n\nLørdag 5. desember 2026 kl. 23.00 på Prelaten Bar & Scene, Sjøgata 12 i Tromsø. Earlybird-billett koster 105 kr, ordinærbillett 158 kr. Et servicegebyr på 15 kr per billett, maksimalt 30 kr per bestilling, legges til ved utsjekk. [Les mer hos arrangøren](https://tikkio.com/events/67778-eiki-friends-prelaten)."
+  },
+  "en": {
+    "title": "EIKI & FRIENDS // PRELATEN",
+    "lead": "EIKI, David Moca and DJ Schena play at Prelaten.",
+    "text": "EIKI, David Moca and DJ Schena take the stage at Prelaten Bar & Scene. The organiser lists an age limit of 20.\n\nSaturday 5 December 2026 at 23:00 at Prelaten Bar & Scene, Sjøgata 12 in Tromsø. Early bird tickets cost NOK 105; standard tickets cost NOK 158. A service fee of NOK 15 per ticket, up to NOK 30 per order, is added at checkout. [More information from the organiser](https://tikkio.com/events/67778-eiki-friends-prelaten)."
+  },
+  "bilde": "https://cdn.tikkio.com/static/1.0.3495/uploads/event/c_7ce2455db54f02ada72fb18761dc2271.webp?class=w768",
+  "bildetekst_no": "Arrangørbilde for EIKI & FRIENDS // PRELATEN.",
+  "bildetekst_en": "Organizer image for EIKI & FRIENDS // PRELATEN.",
+  "kilde_navn": "MACK BAR AS / Tikkio",
+  "kilde_url": "https://tikkio.com/events/67778-eiki-friends-prelaten",
+  "status": "publisert"
+}
