@@ -3,26 +3,26 @@
   "start": "2026-12-05T19:00",
   "sted": "Tromsø Kunstforening",
   "sted_kort": "Tromsø Kunstforening",
-  "adresse": "Mellomvegen 82, 9007 Tromsø",
+  "adresse": "Mellomvegen 82, 9008 Tromsø",
   "pris": "",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "",
   "kategori": [
     "Film"
   ],
   "no": {
     "tittel": "Polar Film Lab – 10 år: Visning og fest",
-    "ingress": "Polar Film Lab markerer ti år med en filmvisning ved Gaëlle Rouard og et DJ-sett med grisha223.",
-    "tekst": "Polar Film Lab inviterer til en filmvisning med den franske filmkunstneren Gaëlle Rouard. Etter visningen fortsetter tiårsmarkeringen med et DJ-sett fra Tromsø-baserte grisha223. Det blir også bar og snacks.\n\nVisningen starter lørdag 5. desember kl. 19.00 på Tromsø Kunstforening, tredje etasje, Mellomvegen 82. DJ-settet begynner kl. 21.00. [Les mer hos Tromsø Kunstforening](https://www.tromsokunstforening.no/events/polar-film-lab-10-years)."
+    "ingress": "Polar Film Lab markerer ti år med en eksperimentell filmvisning ved Gaëlle Rouard og fest med DJ grisha223.",
+    "tekst": "Polar Film Lab inviterer til en filmvisning med den franske filmkunstneren Gaëlle Rouard. Etter visningen fortsetter feiringen av filmkollektivets tiårsjubileum med et DJ-sett fra Tromsø-baserte grisha223. Det blir også bar og snacks. Arrangementet strekker seg fra lørdag 5. til søndag 6. desember.\n\nVisningen starter lørdag 5. desember kl. 19.00 på Tromsø Kunstforening, tredje etasje, Mellomvegen 82. DJ-settet begynner kl. 21.00. [Les mer hos Tromsø Kunstforening](https://www.tromsokunstforening.no/events/polar-film-lab-10-years)."
   },
   "en": {
     "title": "Polar Film Lab – 10 Years: Screening and party",
-    "lead": "Polar Film Lab marks its tenth anniversary with a screening by Gaëlle Rouard, followed by a DJ set from grisha223.",
-    "text": "Polar Film Lab invites everyone interested in film to a screening with French film artist Gaëlle Rouard. The tenth-anniversary celebration continues afterwards with a DJ set by Tromsø-based artist grisha223. There will also be a bar and snacks.\n\nThe screening starts at 19:00 on Saturday 5 December at Tromsø Kunstforening, third floor, Mellomvegen 82. The DJ set begins at 21:00. [More information from Tromsø Kunstforening](https://www.tromsokunstforening.no/events/polar-film-lab-10-years)."
+    "lead": "Polar Film Lab celebrates ten years with an experimental film screening by Gaëlle Rouard, followed by a party with DJ grisha223.",
+    "text": "Polar Film Lab invites everyone passionate about film to a screening with French film artist Gaëlle Rouard. The screening is followed by a party celebrating the collective’s tenth anniversary, with a DJ set by Tromsø-based artist grisha223. There will also be a bar and snacks. The event runs from Saturday 5 into Sunday 6 December.\n\nThe screening starts at 19:00 on Saturday 5 December at Tromsø Kunstforening, third floor, Mellomvegen 82. The DJ set begins at 21:00. [More information from Tromsø Kunstforening](https://www.tromsokunstforening.no/events/polar-film-lab-10-years)."
   },
   "bilde": "https://cdn.sanity.io/images/ob088ud4/production/6ec7a1ee19ef56fbf11ee2900a61a91ead07cc68-1448x2048.jpg",
-  "bildetekst_no": "Polar Film Lab markerer ti år med filmvisning og fest.",
-  "bildetekst_en": "Polar Film Lab celebrates ten years with a screening and party.",
+  "bildetekst_no": "Gaëlle Rouard står for filmvisningen under Polar Film Labs tiårsjubileum.",
+  "bildetekst_en": "Gaëlle Rouard presents the screening at Polar Film Lab’s tenth-anniversary celebration.",
   "kilde_navn": "Tromsø Kunstforening",
   "kilde_url": "https://www.tromsokunstforening.no/events/polar-film-lab-10-years",
   "status": "publisert"
