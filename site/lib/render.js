@@ -98,8 +98,13 @@ function dateFilter(lang,upcoming=[]) {
   const minDate=new Date().toLocaleDateString('sv-SE');
   return `<span class="date-wrap"><button type="button" class="chip-date" data-date-filter aria-pressed="false" aria-label="${esc(label)}">${calendarIcon()}<span>${esc(label)}</span></button><input type="date" class="date-native" id="date-input" data-date-input aria-hidden="true" tabindex="-1"${maxDate>'0000-00-00'?` min="${minDate}" max="${maxDate}"`:''}></span>`;
 }
-function filters(lang,upcoming=[]) {
-  return `<section class="filter-area" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}"><div class="category-controls filter-cluster js-only" role="group" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}">${chipCluster(lang)}${dateFilter(lang,upcoming)}</div><p class="filter-foot js-only"><button type="button" class="filter-reset" data-filter-reset>${tr(lang,'Nullstill','Reset')}</button></p><p class="nojs-note"><noscript>${tr(lang,'Alle kommende arrangementer vises. Aktiver JavaScript for å filtrere.','All upcoming events are shown. Enable JavaScript to filter.')}</noscript></p></section>`;
+function searchField(lang) {
+  const ph=tr(lang,'Søk etter arrangement eller sted','Search events or venues');
+  return `<div class="chip-search"><input type="search" data-search placeholder="${esc(ph)}" aria-label="${esc(ph)}" autocomplete="off" spellcheck="false"></div>`;
+}
+function filters(lang,upcoming=[],opts={}) {
+  const search = opts.search===false ? '' : searchField(lang);
+  return `<section class="filter-area" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}"><div class="category-controls filter-cluster js-only" role="group" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}">${search}${chipCluster(lang)}${dateFilter(lang,upcoming)}</div><p class="filter-foot js-only"><button type="button" class="filter-reset" data-filter-reset>${tr(lang,'Nullstill','Reset')}</button></p><p class="nojs-note"><noscript>${tr(lang,'Alle kommende arrangementer vises. Aktiver JavaScript for å filtrere.','All upcoming events are shown. Enable JavaScript to filter.')}</noscript></p></section>`;
 }
 function dayGroups(list,lang) {
   const byDay=new Map();
@@ -110,7 +115,7 @@ function dayGroups(list,lang) {
   }
   return [...byDay].map(([key,items])=>({key,items}));
 }
-function listing(lang,upcoming,now=new Date(),category=null) {
+function listing(lang,upcoming,now=new Date(),category=null,opts={}) {
   const list=category?upcoming.filter(e=>e.kategori?.includes(category.key)):upcoming;
   const heading=category?category[lang]:tr(lang,'Alt som skjer i Tromsø','Everything happening in Tromsø');
   const intro=category?tr(lang,'Et lite utsnitt av kalenderen, samlet på ett sted.','A closer look at one corner of the calendar.'):tr(lang,'En håndplukket oversikt over byens små og store øyeblikk.','A considered guide to the city’s little and large moments.');
@@ -118,7 +123,7 @@ function listing(lang,upcoming,now=new Date(),category=null) {
   const groups=dayGroups(list,lang).map(g=>`<section class="day-group" data-day="${g.key}"><div class="event-grid">${g.items.map(e=>card(e,lang,now)).join('')}</div></section>`).join('');
   const head=front?'':`<div class="page-heading"><h1>${esc(heading)}</h1><p>${intro}</p></div>`;
   const body=`${head}<section class="results" aria-label="${tr(lang,'Kommende arrangementer','Upcoming events')}"><div data-filter-list>${groups}</div><div class="empty-state" data-empty ${list.length?'hidden':''}><img class="empty-art" src="/assets/quiet-waters.webp" alt="" width="600" height="400"><h3>${tr(lang,'Stille i farvannet akkurat nå','Quiet waters for now')}</h3><p>${tr(lang,'Prøv en annen dag eller kategori.','Try another date or category.')}</p></div></section>`;
-  return shell(lang,heading,body,category?catUrl(category,lang==='no'?'en':'no'):root(lang==='no'?'en':'no'),filters(lang,upcoming),'page-front');
+  return shell(lang,heading,body,category?catUrl(category,lang==='no'?'en':'no'):root(lang==='no'?'en':'no'),filters(lang,upcoming,{search:!!opts.search}),'page-front');
 }
 function fact(label,value){return value?`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`:'';}
 function eventPage(lang,e,all,now=new Date()) {
