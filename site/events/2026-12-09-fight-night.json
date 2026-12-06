@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-09-fight-night",
+  "start": "2026-12-09T16:00",
+  "slutt": "2026-12-09T17:00",
+  "sted": "Tvibit",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Fight Night",
+    "ingress": "Tvibit og Tromsø Fighting Games Community inviterer til spillkveld med slåssespill og turnering.",
+    "tekst": "Hver onsdag møtes Tromsø Fighting Games Community på Tvibit for å spille slåssespill. Spillkveldene kan by på turneringer i blant annet Street Fighter, Super Smash Bros., Tekken og Guilty Gear.\n\nOnsdag 9. desember kl. 16.00–17.00 på Tvibit, Parkgata 27/29, 9008 Tromsø. Arrangøren oppgir ingen pris på arrangementssiden. [Les mer hos Tvibit](https://tvibit.net/aktivitetskalender/2026/11/4/fight-night-neakt-mbxa9-tdzs7-pwfrx-wx32b)."
+  },
+  "en": {
+    "title": "Fight Night",
+    "lead": "Tvibit and the Tromsø Fighting Games Community invite you to a games night featuring fighting games and tournaments.",
+    "text": "The Tromsø Fighting Games Community meets at Tvibit every Wednesday to play fighting games. The evenings may include tournaments in games such as Street Fighter, Super Smash Bros., Tekken and Guilty Gear.\n\nWednesday 9 December, 16:00–17:00 at Tvibit, Parkgata 27/29, 9008 Tromsø. The organiser does not list a price on the event page. [Read more at Tvibit](https://tvibit.net/aktivitetskalender/2026/11/4/fight-night-neakt-mbxa9-tdzs7-pwfrx-wx32b)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/571895b7356fb0279228bcdc/1793263333042-62F3QGQ7OLEL55O16Y2U/FIGHT+NIGHT.png",
+  "bildetekst_no": "Arrangørens bilde for Fight Night.",
+  "bildetekst_en": "Organizer image for Fight Night.",
+  "kilde_navn": "Tvibit",
+  "arrangor": "TFGC – Tromsø Fighting Games Community",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/2026/11/4/fight-night-neakt-mbxa9-tdzs7-pwfrx-wx32b",
+  "status": "publisert"
+}
