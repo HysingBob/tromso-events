@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-10-juleavslutning-pa-tvibit",
+  "start": "2026-12-10T17:00",
+  "slutt": "2026-12-10T20:00",
+  "sted": "Tvibit",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Juleavslutning på Tvibit",
+    "ingress": "Tvibit inviterer til juleavslutning med programslipp fra TIFF UNG, rebus og konkurranser.",
+    "tekst": "På programmet står slipp av TIFF UNG-programmet, rebus og konkurranser. Hybelmiddag med pinnekjøtt er omtalt i arrangørens invitasjon, men har et eget arrangementskort. Konserten med Samsara og SKØLL er også oppført separat.\n\nTorsdag 10. desember kl. 17.00–20.00 på Tvibit, Parkgata 27/29, 9008 Tromsø. Arrangøren oppgir ikke egen pris for juleavslutningen. [Les mer hos Tvibit](https://tvibit.net/aktivitetskalender/2026/12/10/95hnxadhftij8k8v7477hn1anyr62c)."
+  },
+  "en": {
+    "title": "Christmas Celebration at Tvibit",
+    "lead": "Tvibit invites you to a Christmas celebration with the TIFF UNG programme launch, a quiz trail and competitions.",
+    "text": "The programme includes the TIFF UNG programme launch, a quiz trail and competitions. The organiser’s invitation mentions a Hybel dinner with pinnekjøtt, which has its own event listing. A concert by Samsara and SKØLL is also listed separately.\n\nThursday 10 December, 17:00–20:00 at Tvibit, Parkgata 27/29, 9008 Tromsø. The organiser does not list a separate price for the Christmas celebration. [Read more at Tvibit](https://tvibit.net/aktivitetskalender/2026/12/10/95hnxadhftij8k8v7477hn1anyr62c)."
+  },
+  "bilde": "https://static1.squarespace.com/static/571895b7356fb0279228bcdc/57c43714e4fcb561cb8c7b0a/6b0705cdd9487124ed7a9da1/1796381614826/DU+ER+INVITERT+TIL+%283%29.png?format=1500w",
+  "bildetekst_no": "Arrangørens bilde for Juleavslutning på Tvibit.",
+  "bildetekst_en": "Organizer image for the Christmas Celebration at Tvibit.",
+  "kilde_navn": "Tvibit",
+  "arrangor": "Tvibit",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/2026/12/10/95hnxadhftij8k8v7477hn1anyr62c",
+  "status": "publisert"
+}
