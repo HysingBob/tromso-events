@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-09-skifilmkveld-pa-bakrommet",
+  "start": "2026-12-09T19:00",
+  "slutt": "2026-12-09T21:30",
+  "sted": "Amtmandens Eftf., Bakrommet",
+  "sted_kort": "Amtmandens Eftf.",
+  "adresse": "Grønnegata 83, 9008 Tromsø",
+  "pris": "Ordinær: 190 kr; student: 130 kr",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Film"
+  ],
+  "no": {
+    "tittel": "Skifilmkveld på Bakrommet",
+    "ingress": "Amtmandens inviterer til en kveld med fire skifilmer fra Nord-Norge og Lyngsalpene.",
+    "tekst": "På programmet står Skippers Line, Samme vei, Vaddas og 75 Seconds, med skikjøring fra Nord-Norge og Lyngsalpene.\n\nFilmene starter onsdag 9. desember kl. 19.00 på Bakrommet hos Amtmandens Eftf., Grønnegata 83, 9008 Tromsø. Ordinærbillett koster 190 kr, studentbillett 130 kr. [Les mer og se billetter hos arrangøren](https://amtmandens.antitickets.com/event/skifilmkveld-paa-bakrommet)."
+  },
+  "en": {
+    "title": "Ski Film Night at Bakrommet",
+    "lead": "Amtmandens invites you to an evening of four ski films from Northern Norway and the Lyngen Alps.",
+    "text": "The programme features Skippers Line, Samme vei, Vaddas and 75 Seconds, with skiing from Northern Norway and the Lyngen Alps.\n\nThe films start on Wednesday 9 December at 19:00 at Bakrommet, Amtmandens Eftf., Grønnegata 83, 9008 Tromsø. Standard tickets cost NOK 190 and student tickets NOK 130. [Event details and tickets from the organiser](https://amtmandens.antitickets.com/event/skifilmkveld-paa-bakrommet)."
+  },
+  "bilde": "https://cdn3.antitickets.com/eyJidWNrZXQiOiJhbnRpdGlja2V0cy1pbWFnZXMiLCJrZXkiOiI1ZmY0ZWNlNi0xYzZiLTRiMzMtYjhkNi0zMDllMjU4MGNiMjhcLzNNQmJSR0RaMXF4NThpSGZGallhYktzSDhQbVwvM2Y5NmE3MDMtOTljNy00MTZlLTgyN2QtNWMxZTk4OWE2OTIyLkpQRUciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjk1MCwiZml0IjoiaW5zaWRlIn19fQ==?signature=47a1fffcd554dfe51d1fdebb9acc6e6823847a449b30e4178f6f563d658b0de1",
+  "bildetekst_no": "Arrangørens bilde for Skifilmkveld på Bakrommet.",
+  "bildetekst_en": "Organizer image for Ski Film Night at Bakrommet.",
+  "kilde_navn": "Amtmandens Eftf.",
+  "arrangor": "Amtmandens Eftf.",
+  "kilde_url": "https://amtmandens.antitickets.com/event/skifilmkveld-paa-bakrommet",
+  "status": "publisert"
+}
