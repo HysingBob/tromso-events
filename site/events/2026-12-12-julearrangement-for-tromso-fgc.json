@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-12-julearrangement-for-tromso-fgc",
+  "start": "2026-12-12T12:00",
+  "slutt": "2026-12-12T22:00",
+  "sted": "Tvibit, Parkgata 27/29",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Julearrangement for Tromsø FGC",
+    "ingress": "Tromsø Fighting Games Community feirer jul med en hel dag med slåssespill på Tvibit.",
+    "tekst": "TFGC – Tromsø Fighting Games Community – møtes på Tvibit for å dele gleden med slåssespill. Denne lørdagen blir det juleutgave: en hel dag med spill, sosialt samvær og turnering i ett eller flere av spillene. Du finner blant annet Street Fighter, Super Smash Bros., Tekken og Guilty Gear. Arrangementet er for deg som vil spille selv – ta med deg det du vil, og bli med i fellesskapet.\n\nLørdag 12. desember kl. 12.00–22.00 på Tvibit, Parkgata 27/29 i Tromsø. Kilden oppgir ingen billettpris; ta kontakt med Tvibit eller TFGC om du lurer på noe praktisk. Du kan også bli med i [TFGCs Discord-server](https://discord.gg/czBNHVK2TS). [Se arrangementet på Tvibits kalender](https://tvibit.net/aktivitetskalender/2026/11/4/fight-night-neakt-mbxa9-tdzs7-pwfrx-wx32b-fc92p).",
+    "bildetekst": "Arrangørens plakatbilde for slåssespillkvelden på Tvibit."
+  },
+  "en": {
+    "title": "Christmas event for Tromsø FGC",
+    "lead": "The Tromsø Fighting Games Community celebrates Christmas with a full day of fighting games at Tvibit.",
+    "text": "TFGC – the Tromsø Fighting Games Community – meets at Tvibit to share a love of fighting games. This Saturday is the Christmas edition: a full day of games, socialising and a tournament in one or more of the titles on offer. You will find games such as Street Fighter, Super Smash Bros., Tekken and Guilty Gear. The event is for people who want to play – bring what you like and join the community.\n\nSaturday 12 December, 12:00–22:00 at Tvibit, Parkgata 27/29 in Tromsø. The source lists no ticket price; contact Tvibit or TFGC if you have practical questions. You can also join the [TFGC Discord server](https://discord.gg/czBNHVK2TS). [See the event in Tvibit’s calendar](https://tvibit.net/aktivitetskalender/2026/11/4/fight-night-neakt-mbxa9-tdzs7-pwfrx-wx32b-fc92p).",
+    "bildetekst": "The organiser’s poster image for the fighting game night at Tvibit."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/571895b7356fb0279228bcdc/1793263333042-62F3QGQ7OLEL55O16Y2U/FIGHT+NIGHT.png",
+  "bildetekst_no": "Arrangørens plakatbilde for slåssespillkvelden på Tvibit.",
+  "bildetekst_en": "The organiser’s poster image for the fighting game night at Tvibit.",
+  "kilde_navn": "Tvibit",
+  "arrangor": "Tvibit / TFGC",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/2026/11/4/fight-night-neakt-mbxa9-tdzs7-pwfrx-wx32b-fc92p",
+  "status": "publisert"
+}
