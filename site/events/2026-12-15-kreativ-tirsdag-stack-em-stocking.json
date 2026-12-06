@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-15-kreativ-tirsdag-stack-em-stocking",
+  "start": "2026-12-15T17:00",
+  "slutt": "2026-12-15T20:00",
+  "sted": "Tvibit",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Kreativ Tirsdag – Stack 'em Stocking",
+    "ingress": "Tvibit inviterer til årets siste Kreativ Tirsdag, der deltakerne lager små julestrømper.",
+    "tekst": "Det er tid for årets siste Kreativ Tirsdag. Finn fram saks, nål og tråd og lag din egen lille julestrømpe, som kan henges opp hjemme på julaften.\n\nTirsdag 15. desember kl. 17.00–20.00 på Tvibit, Parkgata 27/29, 9008 Tromsø. [Les mer hos Tvibit](https://tvibit.net/aktivitetskalender/h3626abfd9r8bjf-43rns-tbfc2-366e3-afffe-exzj7-hw939-jjstc-dbx66-m9rrm-w65wg)."
+  },
+  "en": {
+    "title": "Creative Tuesday – Stack 'em Stocking",
+    "lead": "Tvibit invites participants to the final Creative Tuesday of the year to make small Christmas stockings.",
+    "text": "It is time for the final Creative Tuesday of the year. Bring out scissors, needle and thread to make your own small Christmas stocking to hang at home on Christmas Eve.\n\nTuesday 15 December, 17:00–20:00 at Tvibit, Parkgata 27/29, 9008 Tromsø. [Read more at Tvibit](https://tvibit.net/aktivitetskalender/h3626abfd9r8bjf-43rns-tbfc2-366e3-afffe-exzj7-hw939-jjstc-dbx66-m9rrm-w65wg)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/571895b7356fb0279228bcdc/1669730795535-DO6IX6O99P0L8JVRR2HG/Nettsidekalender+%281%29.png",
+  "bildetekst_no": "Arrangørens bilde for Kreativ Tirsdag – Stack em Stocking.",
+  "bildetekst_en": "Organizer image for Creative Tuesday – Stack em Stocking.",
+  "kilde_navn": "Tvibit",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/h3626abfd9r8bjf-43rns-tbfc2-366e3-afffe-exzj7-hw939-jjstc-dbx66-m9rrm-w65wg",
+  "status": "publisert"
+}
