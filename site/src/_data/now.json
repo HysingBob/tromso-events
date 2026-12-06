@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-06T07:26:29.147Z",
-  "fetched_at_oslo": "2026-12-06T08:26",
+  "fetched_at": "2026-12-06T16:36:09.592Z",
+  "fetched_at_oslo": "2026-12-06T17:36",
   "weather": {
-    "symbol_code": "heavyrain",
-    "temperature": 2.1,
-    "wind": 1.8,
-    "series_time": "2026-12-06T07:00:00Z",
+    "symbol_code": "sleet",
+    "temperature": 2.2,
+    "wind": 5.9,
+    "series_time": "2026-12-06T16:00:00Z",
     "source": "MET Norway",
-    "updated": "2026-12-06T07:26:29.895Z"
+    "updated": "2026-12-06T16:36:10.253Z"
   },
   "light": {
     "date": "2026-12-06",
@@ -23,10 +23,10 @@
     }
   },
   "moon": {
-    "phase": 0.8938,
+    "phase": 0.9067,
     "name": "oppadgående",
     "source": "tromso.net (berekna)",
-    "updated": "2026-12-06T07:26:39.244Z"
+    "updated": "2026-12-06T16:36:18.251Z"
   },
   "stats": {
     "people": {
@@ -34,7 +34,7 @@
       "note": "Q3 2026",
       "source": "SSB · Kommunefakta",
       "url": "https://www.ssb.no/kommunefakta/tromso",
-      "updated": "2026-12-06T07:26:40.686Z"
+      "updated": "2026-12-06T16:36:20.344Z"
     }
   }
 }
