@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-15-viqueens",
+  "start": "2026-12-15T17:45",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "185 kr (ordinær); 165 kr (honnør og barn); 160 kr (Ung kulturrabatt 13–19 år); 155 kr (familiebillett, min. 4 personer, maks. 2 voksne); 150 kr (student)",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Film"
+  ],
+  "malgruppe": [
+    "Familie"
+  ],
+  "no": {
+    "tittel": "ViQueens",
+    "ingress": "Ingrid og Hedvig legger ut på en reise fra Lofotr til Kina i dette norske familieeventyret.",
+    "tekst": "I vikingriket Lofotr følger Ingrid, kongens datter, og bestevennen Hedvig en ung blindpassasjer hjem til Kina. Reisen går via iskalde fjorder og Silkeveien til keiserens palass. Underveis oppdager de at foreldrene deres ikke er heltene de trodde, og bestemmer seg for å stå imot plyndringene.\n\nTirsdag 15. desember kl. 17.45 i Sal 2 på Aurora kino Fokus. Filmen har norsk tale og tekst. Ordinærbillett koster 185 kr; andre billettpriser er oppgitt nedenfor. [Les mer hos Aurora kino](https://fokus.aurorakino.no/f/viqueens/1490)."
+  },
+  "en": {
+    "title": "ViQueens",
+    "lead": "Ingrid and Hedvig set out on a journey from Lofotr to China in this Norwegian family adventure.",
+    "text": "In the Viking kingdom of Lofotr, Ingrid, the king’s daughter, and her best friend Hedvig accompany a young stowaway home to China. Their journey takes them across icy fjords and along the Silk Road to the emperor’s palace. Along the way, they discover that their parents are not the heroes they believed them to be, and decide to stand against the raids.\n\nTuesday 15 December at 17:45 in Hall 2 at Aurora Kino Fokus. The film is in Norwegian with subtitles. The regular ticket costs NOK 185; other ticket prices are listed below. [Read more at Aurora Kino](https://fokus.aurorakino.no/f/viqueens/1490)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image",
+  "bildetekst_no": "Arrangørens bakgrunnsbilde for ViQueens.",
+  "bildetekst_en": "Organizer-provided backdrop image for ViQueens.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/viqueens/1490",
+  "status": "publisert"
+}
