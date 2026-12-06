@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-10-hybelmiddag-pinnekjott-juleavslutning",
+  "start": "2026-12-10T16:00",
+  "slutt": "2026-12-10T17:00",
+  "sted": "Tvibit",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "Pinnekjøtt: 30 kr; vegetarisk alternativ: pris ikke oppgitt",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Hybelmiddag – pinnekjøtt (juleavslutning)",
+    "ingress": "Tvibit inviterer ungdom og unge voksne til en rimelig middag med pinnekjøtt og vegetarisk alternativ.",
+    "tekst": "Hybelmiddagen er for deg mellom 15 og 25 år. På menyen står pinnekjøtt til 30 kr, og det finnes også et vegetarisk alternativ. Arrangøren ber deg opplyse om allergier.\n\nTorsdag 10. desember kl. 16.00–17.00 på Tvibit, Parkgata 27/29, 9008 Tromsø. [Les mer hos Tvibit](https://tvibit.net/aktivitetskalender/zbmhle9fxnbbkdp-p3lm9-kbhbs-ff76c-2b399-7j3z2-jwfmk-wryzx-ecjp3-5n844)."
+  },
+  "en": {
+    "title": "Hybel Dinner – Pinnekjøtt (Christmas Closing)",
+    "lead": "Tvibit invites young people to an affordable dinner with pinnekjøtt and a vegetarian option.",
+    "text": "The dinner is for young people aged 15 to 25. The menu includes pinnekjøtt for NOK 30, and a vegetarian option is also available. The organiser asks guests to mention any allergies.\n\nThursday 10 December, 16:00–17:00 at Tvibit, Parkgata 27/29, 9008 Tromsø. [Read more at Tvibit](https://tvibit.net/aktivitetskalender/zbmhle9fxnbbkdp-p3lm9-kbhbs-ff76c-2b399-7j3z2-jwfmk-wryzx-ecjp3-5n844)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/571895b7356fb0279228bcdc/1795987154182-6L59CSO30UKRCRDPDG9C/pinnekj%C3%B8tt+%281%29.png",
+  "bildetekst_no": "Arrangørens bilde for Hybelmiddag med pinnekjøtt.",
+  "bildetekst_en": "Organizer image for the Hybel Dinner with pinnekjøtt.",
+  "kilde_navn": "Tvibit",
+  "arrangor": "Tvibit",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/zbmhle9fxnbbkdp-p3lm9-kbhbs-ff76c-2b399-7j3z2-jwfmk-wryzx-ecjp3-5n844",
+  "status": "publisert"
+}
