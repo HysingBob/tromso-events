@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-10-mal-pa-keramikk-paint-on-pots",
+  "start": "2026-12-10T11:00",
+  "slutt": "2026-12-10T17:00",
+  "sted": "Skaperlaget, Storgata 32",
+  "sted_kort": "Skaperlaget",
+  "adresse": "Storgata 32, 9008 Tromsø",
+  "pris": "Kursavgift: 200 kr per person (inkl. mva)",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "malgruppe": [
+    "Familie"
+  ],
+  "no": {
+    "tittel": "Mal på keramikk / Paint on pots",
+    "ingress": "Hos Skaperlaget kan du male din egen keramikk – velg et objekt, dekorér det slik du vil, og få det glasert og brent.",
+    "tekst": "Skaperlaget keramikkverksted inviterer til malekafé i butikkens åpningstid. Du kan komme innom når det passer mellom kl. 11.00 og 17.00, og du trenger ingen forkunnskaper. Verkstedet har et stort utvalg keramikk du kan male på, både praktiske bruksgjenstander og skulpturer.\n\nDe fleste bruker mellom halvannen og to og en halv time på malestunden. Det ligger klar instruksjon ved bordet, og de ansatte hjelper deg underveis. Etterpå glaseres og brennes det du har laget, og det kan hentes senere – dette kan ta inntil tre uker. De ferdige produktene blir mattrygge, men tåler ikke oppvaskmaskin.\n\nBarn er velkommen, så dette passer like godt for familier som for voksne som vil lage noe eget. Kursavgiften er 200 kr per person, inkludert mva.\n\nTorsdag 10. desember kl. 11.00–17.00 hos Skaperlaget, Storgata 32 i Tromsø. [Les mer og bestill hos arrangøren](https://event.checkin.no/235654/)."
+  },
+  "en": {
+    "title": "Paint on pots",
+    "lead": "At Skaperlaget you can paint your own ceramics – pick a piece, decorate it as you like, and have it glazed and fired.",
+    "text": "Skaperlaget ceramics workshop invites you to a painting café during shop opening hours. Drop in whenever suits you between 11:00 and 17:00; no experience is needed. The workshop has a large selection of ceramics to paint, both practical household items and sculptures.\n\nMost people spend between one and a half and two and a half hours painting. Clear instructions are provided at each table, and the staff help you along the way. Afterwards your work is glazed and fired, and it can be collected later – this may take up to three weeks. The finished pieces are food safe, but not dishwasher safe.\n\nChildren are welcome, so this suits families as well as adults who want to make something of their own. The course fee is NOK 200 per person, VAT included.\n\nThursday 10 December, 11:00–17:00 at Skaperlaget, Storgata 32 in Tromsø. [Read more and book with the organiser](https://event.checkin.no/235654/)."
+  },
+  "bilde": "https://app.checkin.no/static/15854/event_235654/image700.jpg",
+  "bildetekst_no": "Arrangørens bilde fra keramikkverkstedet.",
+  "bildetekst_en": "The organiser’s image from the ceramics workshop.",
+  "kilde_navn": "Skaperlaget Keramikkverksted",
+  "arrangor": "SKAPERLAGET KERAMIKKVERKSTED AS",
+  "kilde_url": "https://event.checkin.no/235654/",
+  "status": "publisert"
+}
