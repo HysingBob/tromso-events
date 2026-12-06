@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-15-dune-part-three",
+  "start": "2026-12-15T20:00",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "195 kr (ordinær); 175 kr (honnør); 170 kr (Ung kulturrabatt 13–19 år); 160 kr (student)",
+  "gratis": false,
+  "aldersgrense": "15 år",
+  "kategori": [
+    "Film"
+  ],
+  "visningstider": [
+    "20:00",
+    "20:15"
+  ],
+  "no": {
+    "tittel": "Dune: Part Three",
+    "ingress": "Den episke avslutningen på Denis Villeneuves Dune-trilogi følger Paul Atreides som keiser, nesten tjue år etter at han tok kontroll over imperiet.",
+    "tekst": "Paul møter følgene av styret sitt idet tidligere allierte vender tilbake, nye trusler oppstår og en konspirasjon samler seg rundt Chani. Opprør og fiender tvinger ham til å møte maktens pris og skjebnen til dem han er glad i.\n\nTirsdag 15. desember kl. 20.00 og 20.15 på Aurora kino Fokus. Filmen har 15-årsgrense. Ordinærbilletten koster 195 kr; andre billettpriser er oppgitt nedenfor. [Les mer hos Aurora kino](https://fokus.aurorakino.no/f/dune-part-three/1563)."
+  },
+  "en": {
+    "title": "Dune: Part Three",
+    "lead": "The epic conclusion to Denis Villeneuve’s Dune trilogy follows Paul Atreides as emperor, nearly two decades after taking control of the empire.",
+    "text": "Paul faces the consequences of his rule as former allies return, new threats emerge and a conspiracy gathers around Chani. With rebellion brewing and enemies closing in, he must confront the cost of power and the fate of those he loves.\n\nTuesday 15 December at 20:00 and 20:15 at Aurora Kino Fokus. The film is rated 15. The regular ticket costs NOK 195; other ticket prices are listed below. [Read more at Aurora Kino](https://fokus.aurorakino.no/f/dune-part-three/1563)."
+  },
+  "bilde": "https://images.filmgrail.com/1792764490486-blob?optimizer=image&width=1200",
+  "bildetekst_no": "Arrangørens bilde for Dune: Part Three.",
+  "bildetekst_en": "Organizer-provided image for Dune: Part Three.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "status": "publisert"
+}
