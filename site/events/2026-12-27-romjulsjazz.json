@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-27-romjulsjazz",
+  "start": "2026-12-27T18:00",
+  "slutt": "2026-12-27T23:59",
+  "sted": "Amtmandens Eftf.",
+  "sted_kort": "Amtmandens",
+  "adresse": "Skippergata 4, 9008 Tromsø",
+  "pris": "Ordinær: 450 kr. Student: 200 kr",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Romjulsjazz",
+    "ingress": "Tromsø jazzklubbs lengste tradisjon: tredje juledag fylles Amtmandens av flere band og byens publikum.",
+    "tekst": "I mer enn tretti år har Romjulsjazz samlet byens befolkning og mange av våre dyktigste musikere til en kveld i jazzens tegn tredje juledag. En rekke band skal i ilden, og kanskje får vi en overraskelse med på kjøpet.\n\nSøndag 27. desember kl. 18.00 hos Amtmandens Eftf. Ordinær billett koster 450 kr, studentbillett 200 kr. Arrangementet har 18-års aldersgrense. [Se billetter og mer informasjon hos Tromsø jazzklubb](https://tromsojazz.antitickets.com/event/romjulsjazz)."
+  },
+  "en": {
+    "title": "Romjulsjazz",
+    "lead": "Tromsø Jazz Club's longest tradition: on the third day of Christmas, Amtmandens fills with several bands and the city's audience.",
+    "text": "For more than thirty years, Romjulsjazz has gathered the city and many of our finest musicians for an evening of jazz on the third day of Christmas. A number of bands will play, and perhaps there is a surprise in store as well.\n\nSunday 27 December at 18:00 at Amtmandens Eftf. A regular ticket costs NOK 450, a student ticket NOK 200. The event has an 18-year age limit. [See tickets and more information at Tromsø Jazz Club](https://tromsojazz.antitickets.com/event/romjulsjazz)."
+  },
+  "bilde": "https://cdn3.antitickets.com/eyJidWNrZXQiOiJhbnRpdGlja2V0cy1pbWFnZXMiLCJrZXkiOiI0M2JiOTU3YS1lY2QxLTRmODItYTlkNy1lMDQzZWE5YzUxMjhcLzNJZVNud0NLOGV1N21Ubzc1NmFnblZZNGx5V1wvM2NiOTgyMDItYjI3NS00MTU4LTg1NjctYmUxMzJmNmQ5NTNlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6OTUwLCJmaXQiOiJpbnNpZGUifX19?signature=83a73478b3d3b89b401acfe093fa25ce5527578ed3170314ad7580e96334105c",
+  "bildetekst_no": "Arrangørens bilde for Romjulsjazz.",
+  "bildetekst_en": "Organizer image for Romjulsjazz.",
+  "kilde_navn": "Tromsø jazzklubb / AntiTickets",
+  "arrangor": "Tromsø jazzklubb",
+  "kilde_url": "https://tromsojazz.antitickets.com/event/romjulsjazz",
+  "status": "publisert"
+}
