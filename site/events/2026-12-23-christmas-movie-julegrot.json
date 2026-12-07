@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-23-christmas-movie-julegrot",
+  "start": "2026-12-23T19:00",
+  "slutt": "2026-12-23T21:30",
+  "sted": "Løvetann Studios",
+  "sted_kort": "Løvetann Studios",
+  "adresse": "Grønnegata 118A, 9008 Tromsø",
+  "pris": "Standard: 111 kr. Medlem av Løvetann: gratis",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Film"
+  ],
+  "no": {
+    "tittel": "Julefilm og julegrøt",
+    "ingress": "Løvetann viser sin favorittjulefilm og serverer julegrøt til alle – med en overraskelse til den heldige som får mandelen.",
+    "tekst": "Kom og del julefreden når Løvetann setter på sin favorittjulefilm. Julegrøt serveres til alle, og den som får mandelen får en overraskelse.\n\nKom 15 minutter før, siden filmen starter kl. 19.00.\n\nOnsdag 23. desember kl. 19.00–21.30 hos Løvetann Studios, Grønnegata 118A, 9008 Tromsø. Standardbillett koster 111 kr; medlemmer av Løvetann kommer gratis inn. [Se billetter og mer informasjon hos Løvetann på Ticket Tailor](https://www.tickettailor.com/events/lovetann/2570017)."
+  },
+  "en": {
+    "title": "Christmas Movie and Julegrøt",
+    "lead": "Løvetann screens its favourite Christmas movie and serves julegrøt to everyone – with a surprise for the lucky one who finds the almond.",
+    "text": "Come and share the Christmas spirit when Løvetann puts on its favourite Christmas movie. Julegrøt is served for everyone, and whoever finds the almond gets a surprise.\n\nPlease arrive 15 minutes early, as the film starts at 19:00.\n\nWednesday 23 December, 19:00–21:30 at Løvetann Studios, Grønnegata 118A, 9008 Tromsø. A standard ticket costs NOK 111; members of Løvetann get in free. [See tickets and more information at Løvetann on Ticket Tailor](https://www.tickettailor.com/events/lovetann/2570017)."
+  },
+  "bilde": "https://uploads.tickettailorassets.com/c_crop,dpr_1.0,h_262,q_100,w_826,x_0,y_317/c_scale,g_center,h_373,q_85,w_1172/v1/production/userfiles/u8sn4iravdjuqcqknktf.jpg?_a=BAAAEvGY",
+  "bildetekst_no": "Arrangørens bilde for julefilm og julegrøt.",
+  "bildetekst_en": "Organizer image for the Christmas movie and julegrøt.",
+  "kilde_navn": "Løvetann / Ticket Tailor",
+  "arrangor": "Løvetann",
+  "kilde_url": "https://www.tickettailor.com/events/lovetann/2570017",
+  "status": "publisert"
+}
