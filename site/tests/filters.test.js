@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { loadEvents } = require('../lib/events');
+const { loadEvents, osloNow } = require('../lib/events');
 const root = path.join(__dirname, '..');
 const output = path.join(root, '_site');
 const eventsDir = path.join(root, 'events');
@@ -117,16 +117,23 @@ test('framsida har kalenderknapp som opnar datoveljaren direkte', () => {
 });
 
 
-test('Annet-knappen viser TIL-kampene som er publisert i kategorien', () => {
+test('Annet-knappen viser den seinaste publiserte kampen i kategorien, ikkje eldre', () => {
   const list = html('no/hva-skjer/');
-  const publishedSports = raw().filter(e => e.status === 'publisert' && e.kategori.includes('Annet'));
-  assert.ok(publishedSports.some(e => e.id === '2026-11-21-til-viking'));
-  assert.ok(publishedSports.some(e => e.id === '2026-12-06-til-start'));
   assert.match(list, /data-category-filter="Annet"/);
-  // Viking-kampen (21.11) er passert og skal ute av oversikten — berre
-  // kommande kampar står i lista. Start-kampen (06.12) står att.
-  assert.doesNotMatch(list, /Tromsø IL – Viking/);
-  assert.match(list, /Tromsø IL – Start/);
+  // Datoberekning i staden for hardkoda id/dato/tittel: kvar publisert
+  // Annet-hending blir samanlikna med dagens dato, så testen ikkje ròtnar
+  // når ein kamp blir fortid (Henrik 07.12.2026).
+  const now = osloNow();
+  const published = raw().filter(e => e.status === 'publisert' && e.kategori.includes('Annet'));
+  assert.ok(published.length > 0, 'fixturen treng minst éi publisert Annet-hending');
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  for (const e of published) {
+    const shown = new RegExp(esc(e.no.tittel)).test(list);
+    const kommande = (e.slutt || e.start) >= now;
+    assert.equal(shown, kommande, kommande
+      ? `kommande hending manglar i oversikten: ${e.id}`
+      : `passert hending står att i oversikten: ${e.id}`);
+  }
 });
 // Kategorifargar (spek 2026-11-23 «event colour spec»): kvile/blomstre-par
 // per kategori — korta kviler i dempa kategorifarge og blomstrar på hover/fokus,
