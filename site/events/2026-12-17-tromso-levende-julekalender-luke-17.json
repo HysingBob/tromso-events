@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-17-tromso-levende-julekalender-luke-17",
+  "start": "2026-12-17T18:00",
+  "slutt": "2026-12-17T18:15",
+  "sted": "Tvibit",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "Gratis",
+  "gratis": true,
+  "aldersgrense": "",
+  "kategori": [
+    "Scene"
+  ],
+  "malgruppe": [
+    "Familie"
+  ],
+  "no": {
+    "tittel": "Tromsø levende julekalender – luke 17",
+    "ingress": "Tvibit er luke nummer 17 i Tromsø levende julekalender: et lite kvarter med julestemning utendørs, helt gratis.",
+    "tekst": "Hver dag fra 1. til 23. desember åpner Tromsø levende julekalender en ny luke kl. 18.00, med en liten opplevelse et sted i byen som varer et kvarter. Torsdag 17. desember er det Tvibit som står for luka.\n\nDet blir koselig stemning, friskt vær og liv i byen – utendørs og helt gratis. Arrangøren oppfordrer til å følge @tromsolevendejulekalender på Instagram for oppdateringer.\n\nTorsdag 17. desember kl. 18.00–18.15 på Tvibit, Parkgata 27/29. [Les mer hos Tvibit](https://tvibit.net/aktivitetskalender/2026/12/17/troms-levende-julekalender)."
+  },
+  "en": {
+    "title": "Tromsø Living Advent Calendar – window 17",
+    "lead": "Tvibit is window number 17 in the Tromsø Living Advent Calendar: a quarter of an hour of Christmas atmosphere outdoors, completely free.",
+    "text": "Every day from 1 to 23 December, the Tromsø Living Advent Calendar opens a new window at 18:00, with a small experience somewhere in the city lasting about fifteen minutes. On Thursday 17 December, Tvibit hosts the window.\n\nExpect a cosy atmosphere, fresh air and life in the city – outdoors and completely free. The organiser encourages following @tromsolevendejulekalender on Instagram for updates.\n\nThursday 17 December, 18:00–18:15 at Tvibit, Parkgata 27/29. [Read more at Tvibit](https://tvibit.net/aktivitetskalender/2026/12/17/troms-levende-julekalender)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/571895b7356fb0279228bcdc/1795512027374-93J8DLXG63UVB0FMH6TY/levdne.png",
+  "bildetekst_no": "Arrangørens bilde for Tromsø levende julekalender.",
+  "bildetekst_en": "Organizer image for the Tromsø Living Advent Calendar.",
+  "kilde_navn": "Tvibit",
+  "arrangor": "Tvibit",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/2026/12/17/troms-levende-julekalender",
+  "status": "publisert"
+}
