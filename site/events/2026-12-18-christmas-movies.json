@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-18-christmas-movies",
+  "start": "2026-12-18T15:00",
+  "slutt": "2026-12-18T19:00",
+  "sted": "Tvibit",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Film"
+  ],
+  "no": {
+    "tittel": "Christmas movies",
+    "ingress": "Tvibit inviterer til julefilmkveld på scenen: to morsomme julefilmer å velge mellom, pepperkaker og julebrus til alle som kommer.",
+    "tekst": "Kom til Tvibit-scenen og vær med å velge mellom to morsomme julefilmer. Ta med venner til en julenatt med film, pepperkaker og julebrus til alle som kommer – og husk julehatten.\n\nKvelden er for deg mellom 15 og 30 år. Arrangøren oppgir ingen pris for kvelden.\n\nFredag 18. desember kl. 15.00–19.00 på Tvibit, Parkgata 27/29, 9008 Tromsø. [Les mer hos Tvibit](https://tvibit.net/aktivitetskalender/2026/12/18/christmas-movies)."
+  },
+  "en": {
+    "title": "Christmas movies",
+    "lead": "Tvibit invites you to a Christmas movie night on stage: two funny Christmas films to choose between, with gingerbread cookies and Christmas soda for everyone.",
+    "text": "Come to the Tvibit stage and help choose between two funny Christmas movies. Bring your friends for a Christmas night with film, gingerbread cookies and Christmas soda for everyone who comes – and remember your Christmas hat.\n\nThe evening is for you between 15 and 30 years old. The organiser does not list a price for the evening.\n\nFriday 18 December, 15:00–19:00 at Tvibit, Parkgata 27/29, 9008 Tromsø. [Read more at Tvibit](https://tvibit.net/aktivitetskalender/2026/12/18/christmas-movies)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/571895b7356fb0279228bcdc/1795599079841-JIUO2D8MSTCKYFY679D5/Kateryna+Div+Nettsidekalender+%281%29.png",
+  "bildetekst_no": "Arrangørens bilde for Christmas movies.",
+  "bildetekst_en": "Organizer image for Christmas movies.",
+  "kilde_navn": "Tvibit",
+  "arrangor": "Tvibit",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/2026/12/18/christmas-movies",
+  "status": "publisert"
+}
