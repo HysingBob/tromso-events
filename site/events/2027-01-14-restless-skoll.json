@@ -9,6 +9,7 @@
     "Konsert"
   ],
   "gratis": true,
+  "pris": "Gratis",
   "no": {
     "tittel": "Konsert med Restless og SKØLL",
     "ingress": "Gratis konsert med nordnorsk punk, metal og hardcore.",
@@ -24,5 +25,5 @@
   "bildetekst_en": "Event image for Konsert med Restless og SKØLL",
   "kilde_navn": "Tvibit",
   "kilde_url": "https://tvibit.net/aktivitetskalender/2027/1/14/konsert-med-restless-og-skll",
-  "status": "venter"
+  "status": "publisert"
 }
