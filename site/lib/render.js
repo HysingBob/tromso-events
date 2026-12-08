@@ -44,6 +44,7 @@ const AGE_EN = {
   '9 år (barn ned til 6 år sammen med voksne)': '9 years (children from 6 accompanied by an adult)',
   'passer for barn fra 5 år': 'Suitable for children from 5 years',
   'fra 6 år': 'From 6 years',
+  'anbefales ikke for barn under 10 år': 'Not recommended for children under 10',
 };
 const ageLimit = (value,lang)=>{
   let v=String(value??'').trim();
@@ -52,6 +53,15 @@ const ageLimit = (value,lang)=>{
   // tal først, så slepp 40+ filer å bli reemittert for eit mekanisk suffiks.
   v=v.replace(/^(\d+)\s*(?:år|\+)$/i,'$1');
   if(/^\d+$/.test(v)) return `${v} ${tr(lang,'år','years')}`;
+  // Fotnote-forma «9 år (barn ned til 6 år sammen med voksne)» er mønster, ikkje
+  // fritekst: same setninga kvar gong, berre tala skiftar. Omset henne strukturelt.
+  const fotnote=v.match(/^(\d+)\s*år\s*\(barn ned til ([\d.,]+)\s*år sammen med voksne\)$/i);
+  if(fotnote){
+    const [,grense,fra]=fotnote;
+    return lang==='no'
+      ? `${grense} år (barn ned til ${fra} år sammen med voksne)`
+      : `${grense} years (children from ${fra.replace(',','.')} accompanied by an adult)`;
+  }
   if(lang==='no') return v;
   return AGE_EN[v.toLowerCase().replace(/\s+/g,' ')] ?? v;
 };

@@ -62,6 +62,12 @@ test('suffikset «år» og «+» vert normalisert til reint tal', () => {
   assert.equal(row('en', '12+'), '12 years');
 });
 
+test('fotnote-forma vert omsett strukturelt, med komma → punktum i EN', () => {
+  assert.equal(row('no', '12 år (barn ned til 9 år sammen med voksne)'), '12 år (barn ned til 9 år sammen med voksne)');
+  assert.equal(row('en', '12 år (barn ned til 9 år sammen med voksne)'), '12 years (children from 9 accompanied by an adult)');
+  assert.equal(row('en', '6 år (barn ned til 1,5 år sammen med voksne)'), '6 years (children from 1.5 accompanied by an adult)');
+});
+
 test('kjeldeformer med årstal i fritekst går framleis via kartet', () => {
   assert.equal(row('en', 'Fra 6 år'), 'From 6 years');
   assert.equal(row('en', '9 år (barn ned til 6 år sammen med voksne)'), '9 years (children from 6 accompanied by an adult)');
