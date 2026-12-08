@@ -126,7 +126,10 @@ test('Annet-knappen viser den seinaste publiserte kampen i kategorien, ikkje eld
   const now = osloNow();
   const published = raw().filter(e => e.status === 'publisert' && e.kategori.includes('Annet'));
   assert.ok(published.length > 0, 'fixturen treng minst éi publisert Annet-hending');
-  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  // Tittel med «&» kjem HTML-escapa ut i lista («&amp;»), så regexen må
+  // byggjast på den escapa forma — elles feilar kvar hending med & i tittelen.
+  const htmlEsc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const esc = s => htmlEsc(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   for (const e of published) {
     const shown = new RegExp(esc(e.no.tittel)).test(list);
     const kommande = (e.slutt || e.start) >= now;
