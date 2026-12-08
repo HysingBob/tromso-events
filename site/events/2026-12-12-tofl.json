@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-tofl",
-  "start": "2026-12-12T20:00",
+  "start": "2026-12-12T21:00",
   "sted": "Bryggeriet Scene",
   "sted_kort": "Bryggeriet",
   "kategori": [
@@ -22,5 +22,8 @@
   "bildetekst_en": "Organizer photo of four people in brightly coloured rain suits at a shelter.",
   "kilde_navn": "Bryggeriet Scene",
   "kilde_url": "https://www.bryggerietscene.no/program2/tfl",
-  "status": "publisert"
+  "status": "publisert",
+  "aldersgrense": "18",
+  "pris": "",
+  "adresse": ""
 }
