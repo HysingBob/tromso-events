@@ -36,10 +36,13 @@ const merkeText = (e,lang)=>{const m=e.merke; if(!m) return ''; return typeof m=
 // redaksjonelt innhald: kjende verdiar får engelsk ordlyd via AGE_EN, ukjende går
 // uendra gjennom — dei skal aldri forsvinne stille. Nøkkelen er lowercasa +
 // whitespace-normalisert.
+// Fritekst som ikkje er ei aldersgrense i det heile: sensurstatus og opne fraser.
+// Editor 08.12: «Ikke sensurert» er sensurstatus, ikkje alder — han høyrer i
+// prosaen, og skal difor gje inga rad i aldersfeltet (ikkje «Unrated» der).
+const AGE_NO_ROW = new Set(['ikke sensurert']);
 const AGE_EN = {
   'fri aldersgrense': 'No age limit',
   'tillatt for alle': 'All ages admitted',
-  'ikke sensurert': 'Unrated',
   'alle aldre': 'All ages',
   '9 år (barn ned til 6 år sammen med voksne)': '9 years (children from 6 accompanied by an adult)',
   'passer for barn fra 5 år': 'Suitable for children from 5 years',
@@ -49,6 +52,7 @@ const AGE_EN = {
 const ageLimit = (value,lang)=>{
   let v=String(value??'').trim();
   if(!v) return '';
+  if(AGE_NO_ROW.has(v.toLowerCase().replace(/\s+/g,' '))) return '';
   // Staging kan ha «18», «18 år» eller «18+» om kvarandre — normaliser til reint
   // tal først, så slepp 40+ filer å bli reemittert for eit mekanisk suffiks.
   v=v.replace(/^(\d+)\s*(?:år|\+)$/i,'$1');

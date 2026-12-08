@@ -37,7 +37,6 @@ test('kjend fritekst har engelsk ordlyd på EN-sida og uendra norsk på NO-sida'
   const cases = [
     ['Fri aldersgrense', 'No age limit'],
     ['Tillatt for alle', 'All ages admitted'],
-    ['Ikke sensurert', 'Unrated'],
     ['Alle aldre', 'All ages'],
     ['Passer for barn fra 5 år', 'Suitable for children from 5 years'],
     ['Fra 6 år', 'From 6 years'],
@@ -76,4 +75,10 @@ test('kjeldeformer med årstal i fritekst går framleis via kartet', () => {
 test('ukjend fritekst går uendra gjennom — aldri tomt', () => {
   assert.equal(row('en', 'Kun for voksne over 20'), 'Kun for voksne over 20');
   assert.equal(row('no', 'Kun for voksne over 20'), 'Kun for voksne over 20');
+});
+
+test('«Ikke sensurert» er sensurstatus, ikkje alder — inga rad i aldersfeltet', () => {
+  assert.equal(row('no', 'Ikke sensurert'), null);
+  assert.equal(row('en', 'Ikke sensurert'), null);
+  assert.equal(row('en', '  ikke   SENSURERT '), null);
 });
