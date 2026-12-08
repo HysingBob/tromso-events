@@ -9,6 +9,7 @@
     "Konsert"
   ],
   "gratis": true,
+  "pris": "Gratis",
   "no": {
     "tittel": "Gratis konsert med LAMÆLE",
     "ingress": "Fri improvisasjon, tunge riff og transeinduserende rytmer.",
@@ -24,5 +25,5 @@
   "bildetekst_en": "Event image for Gratis konsert med LAMÆLE",
   "kilde_navn": "Tvibit",
   "kilde_url": "https://tvibit.net/aktivitetskalender/2027/1/21/gratis-konsert-med-lamle",
-  "status": "venter"
+  "status": "publisert"
 }
