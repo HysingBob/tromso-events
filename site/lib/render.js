@@ -31,10 +31,30 @@ const date = (value,lang)=>new Intl.DateTimeFormat(lang==='no'?'nb-NO':'en-GB',{
 const time = s=>s?.slice(11,16);
 const eventTimes = (e,lang)=>{const list=Array.isArray(e.visningstider)?e.visningstider:[time(e.start)];return [...new Set(list.filter(Boolean))].join(tr(lang,', ', ', '));};
 const merkeText = (e,lang)=>{const m=e.merke; if(!m) return ''; return typeof m==='object' ? (m[lang]||m.no||'') : m;};
-// Aldersgrense: staging lagrar berre talet («18»). Suffikset høyrer til
-// visingslaget og vert omsett per språk. Fritekst («alle», «ungdom») går
-// uendra gjennom — det er redaksjonelt innhald, ikkje eit tal.
-const ageLimit = (value,lang)=>{const v=String(value??'').trim(); if(!v) return ''; return /^\d+$/.test(v) ? `${v} ${tr(lang,'år','years')}` : v;};
+// Aldersgrense: staging lagrar talet («18») eller arrangøren sin eigen fritekst.
+// Suffikset på tal høyrer til visingslaget og vert omsett per språk. Fritekst er
+// redaksjonelt innhald: kjende verdiar får engelsk ordlyd via AGE_EN, ukjende går
+// uendra gjennom — dei skal aldri forsvinne stille. Nøkkelen er lowercasa +
+// whitespace-normalisert.
+const AGE_EN = {
+  'fri aldersgrense': 'No age limit',
+  'tillatt for alle': 'All ages admitted',
+  'ikke sensurert': 'Unrated',
+  'alle aldre': 'All ages',
+  '9 år (barn ned til 6 år sammen med voksne)': '9 years (children from 6 accompanied by an adult)',
+  'passer for barn fra 5 år': 'Suitable for children from 5 years',
+  'fra 6 år': 'From 6 years',
+};
+const ageLimit = (value,lang)=>{
+  let v=String(value??'').trim();
+  if(!v) return '';
+  // Staging kan ha «18», «18 år» eller «18+» om kvarandre — normaliser til reint
+  // tal først, så slepp 40+ filer å bli reemittert for eit mekanisk suffiks.
+  v=v.replace(/^(\d+)\s*(?:år|\+)$/i,'$1');
+  if(/^\d+$/.test(v)) return `${v} ${tr(lang,'år','years')}`;
+  if(lang==='no') return v;
+  return AGE_EN[v.toLowerCase().replace(/\s+/g,' ')] ?? v;
+};
 const dayName = (value,lang)=>new Intl.DateTimeFormat(lang==='no'?'nb-NO':'en-GB',{weekday:'long'}).format(new Date(value.slice(0,10)+'T12:00:00Z'));
 const imageUrl = (value)=>/^https?:\/\//i.test(String(value||'')) ? String(value) : `/${String(value||'').replace(/^\/+/, '')}`;
 // Lokal kopi vinn over arrangørens URL: cdn.*-vertar er blokkerte i forsida
