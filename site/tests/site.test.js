@@ -63,3 +63,24 @@ test('cinema cards and detail pages show all verified same-day showtimes', () =>
   const pageHtml = render.eventPage('no',event,[event]);
   assert.match(pageHtml,/17:30, 20:15/);
 });
+
+// Fleirdagars sceneproduksjonar lagrar fulle ISO-verdiar i visningstider. Dei skal
+// aldri hamne rå i Tid-feltet, og datoen skal med når visningane ligg på ulike dagar.
+test('ISO showtimes render as date + time, never raw timestamps', () => {
+  const event = { id:'2027-05-20-test-scene', start:'2027-05-20T18:00', sted:'Kulturhuset', kategori:['Scene'], gratis:false,
+    visningstider:['2027-05-20T18:00','2027-05-21T18:00','2027-05-22T13:00','2027-05-22T18:00'],
+    no:{tittel:'Testscene',ingress:'',tekst:''}, en:{title:'Test Stage',lead:'',text:''} };
+  const cardHtml = render.card(event,'no');
+  assert.match(cardHtml,/20\/05 18:00, 21\/05 18:00, 22\/05 13:00, 22\/05 18:00/);
+  assert.doesNotMatch(cardHtml,/card-meta">[^<]*T\d{2}:/);
+  const pageHtml = render.eventPage('no',event,[event]);
+  assert.match(pageHtml,/20\/05 18:00/);
+  assert.doesNotMatch(pageHtml,/<dt>Tid<\/dt><dd>[^<]*T\d{2}:/);
+});
+
+test('single-day ISO showtimes drop the redundant date', () => {
+  const event = { id:'2027-05-20-test-scene2', start:'2027-05-20T18:00', sted:'Kulturhuset', kategori:['Scene'], gratis:false,
+    visningstider:['2027-05-20T18:00','2027-05-20T21:00'],
+    no:{tittel:'Testscene 2',ingress:'',tekst:''}, en:{title:'Test Stage 2',lead:'',text:''} };
+  assert.match(render.card(event,'no'),/card-meta">18:00, 21:00/);
+});

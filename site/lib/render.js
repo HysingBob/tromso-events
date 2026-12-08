@@ -29,7 +29,17 @@ const eventUrl = (e,lang)=>`${root(lang)}${lang==='no'?'hendelse':'event'}/${e.i
 const catUrl = (c,lang)=>`${root(lang)}${lang==='no'?'kategori':'category'}/${lang==='no'?c.key.toLowerCase().replaceAll(' ','-').replace('og-drikke','og-drikke'):c.slug}/`;
 const date = (value,lang)=>new Intl.DateTimeFormat(lang==='no'?'nb-NO':'en-GB',{day:'numeric',month:'long',year:'numeric'}).format(new Date(value.slice(0,10)+'T12:00:00Z'));
 const time = s=>s?.slice(11,16);
-const eventTimes = (e,lang)=>{const list=Array.isArray(e.visningstider)?e.visningstider:[time(e.start)];return [...new Set(list.filter(Boolean))].join(tr(lang,', ', ', '));};
+// Visningstider kan vere reine klokkeslett («17:30», kinopresedensen) eller fulle
+// ISO-verdiar («2027-05-22T18:00», fleirdagars sceneproduksjonar). ISO-verdiar må
+// formast om her — elles hamnar rå «2027-05-22T18:00» rett i Tid-feltet. Datoen
+// vert berre teken med når visningane ligg på ulike dagar.
+const eventTimes = (e,lang)=>{
+  const raw=(Array.isArray(e.visningstider)&&e.visningstider.length?e.visningstider:[e.start]).filter(Boolean).map(String);
+  const iso=raw.filter(v=>/T\d{2}:\d{2}/.test(v));
+  const days=new Set(iso.map(v=>v.slice(0,10)));
+  const out=[...new Set(raw.map(v=>iso.includes(v)?(days.size>1?`${shortDate(v)} ${time(v)}`:time(v)):v))];
+  return out.join(tr(lang,', ', ', '));
+};
 const merkeText = (e,lang)=>{const m=e.merke; if(!m) return ''; return typeof m==='object' ? (m[lang]||m.no||'') : m;};
 // Aldersgrense: staging lagrar talet («18») eller arrangøren sin eigen fritekst.
 // Suffikset på tal høyrer til visingslaget og vert omsett per språk. Fritekst er
