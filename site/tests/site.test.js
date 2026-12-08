@@ -21,8 +21,28 @@ test('Eleventy builds both languages and all four page types without third-party
   assert.match(html('no/'),/data-filter-list/);
   assert.match(html(''),/href="\/no\/"/);
   assert.match(html('no/hva-skjer/'),/class="empty-art" src="\/assets\/quiet-waters.webp"/);
-  assert.match(html('no/'),/<noscript>/);
-  assert.doesNotMatch(html('no/'),/https?:\/\/(fonts|www\.google|unpkg|cdn\.)/);
+  // Utan JavaScript skal lista framleis visast — med ei forklarande line, ikkje
+  // med «hent JavaScript»-vegg. Nota har vore i render.js sidan sync-commiten
+  // 7ead4095; den gamle «ingen <noscript>»-vakta var skriven då noscript tydde
+  // skjult innhald. No er han ei pliktig opplysning, so han vert kravd, ikkje forboden.
+  assert.match(html('no/'),/<noscript>[^<]*Alle kommende arrangementer vises/);
+  assert.match(html('en/'),/<noscript>[^<]*All upcoming events are shown/);
+  // Ingen eksterne *ressursar* — skript, stilark, iframe, preconnect — på nokon
+  // side. Arrangørens bilet-URL-ar og vanlege lenkjer er tillatne: Bobs regel er
+  // at arrangørens eigen URL skal stå uendra (krediteringssetninga fylgjer med),
+  // og dei vert difor trekte ut før kontrollen. Testen namngjev ingen vert —
+  // kva som helst eksternt i <script>/<link>/<iframe> er feil, ikkje berre dei
+  // vertane vi har sett til no. (Erstatta den gamle (fonts|google|unpkg|cdn.)-lista.)
+  const withoutMedia = p => html(p)
+    .replace(/<img\b[^>]*>/gi,'')
+    .replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,'');
+  for (const p of ['no/','no/hva-skjer/','no/kategori/konsert/','en/']) {
+    const rest = withoutMedia(p);
+    for (const tag of ['script','link','iframe','source','video','audio']) {
+      const re = new RegExp(`<${tag}\\b[^>]*\\b(?:src|href)="https?://`,'i');
+      assert.doesNotMatch(rest, re, `${p}: ekstern <${tag}>-ressurs`);
+    }
+  }
   assert.match(html('no/'),/style-v8.css/);
 
   const events=loadEvents();
