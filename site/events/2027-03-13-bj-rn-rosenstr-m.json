@@ -1,0 +1,29 @@
+{
+  "id": "2027-03-13-bj-rn-rosenstr-m",
+  "start": "2027-03-13T20:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Björn Rosenström",
+    "ingress": "Björn Rosenström kommer til Tromsø og Bryggeriet Scene.",
+    "tekst": "Björn Rosenström spiller på Bryggeriet Scene lørdag 13. mars. Konserten starter kl. 20.00.\n\nLørdag 13. mars kl. 20.00 på Bryggeriet Scene. [Les meir hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/bjrn-rosenstrm)."
+  },
+  "en": {
+    "title": "Björn Rosenström",
+    "lead": "Björn Rosenström is coming to Tromsø and Bryggeriet Scene.",
+    "text": "Björn Rosenström plays at Bryggeriet Scene on Saturday 13 March. The concert starts at 20:00.\n\nSaturday 13 March at 20:00 at Bryggeriet Scene. [Read more at Bryggeriet Scene](https://www.bryggerietscene.no/program2/bjrn-rosenstrm)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6abf9bec7e21011a082e784b/1795078190463/pressbild_version1+%281%29.jpg?format=1500w",
+  "bildetekst_no": "Arrangørens pressebilde av Björn Rosenström.",
+  "bildetekst_en": "The organiser's press photo of Björn Rosenström.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/bjrn-rosenstrm",
+  "status": "publisert"
+}
