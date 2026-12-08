@@ -17,5 +17,11 @@
   "bildetekst_no": "Arrangørens bilde for Deep Peace.",
   "kilde_navn": "Fellesskapet Hagen",
   "kilde_url": "https://www.hagentromso.no/event/deep-peace-1",
-  "status": "publisert"
+  "status": "publisert",
+  "en": {
+    "title": "Deep Peace",
+    "lead": "Free meditation and relaxation at Hagen.",
+    "text": "A free session for meditation and relaxation at Hagen.\n\nTuesday 8 December at 18:00 at Hagen, Storgata 132A."
+  },
+  "bildetekst_en": "The organiser’s image for Deep Peace."
 }
