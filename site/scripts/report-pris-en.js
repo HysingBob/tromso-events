@@ -16,7 +16,11 @@ const { priceFalls, priceText } = require('../lib/render.js');
 const ARGS = process.argv.slice(2);
 const AS_JSON = ARGS.includes('--json');
 
-const dir = path.join(__dirname, '..', 'events');
+// Kjelda er staging når ho finst: repo/events ligg alltid eit hakk bakover (ein
+// venter-fil er enno ikkje synka), og rapporten skal seie kva som *kjem* på
+// EN-sida, ikkje berre kva som alt står der. Fallback til repo/events.
+const STAGING = path.join(__dirname, '..', '..', '..', 'staging', 'events');
+const dir = fs.existsSync(STAGING) ? STAGING : path.join(__dirname, '..', 'events');
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
 
 const counts = new Map();   // prisverdi -> førekomst
