@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-30-stavangerkameratene",
+  "start": "2027-01-30T20:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Stavangerkameratene",
+    "ingress": "Stavangerkameratene kommer til Tromsø og spiller på Bryggeriet Scene.",
+    "tekst": "Stavangerkameratene kommer til Tromsø og spiller på Bryggeriet Scene lørdag 30. januar, kl. 20.00–23.00. Arrangøren kaller det en konsert; billetter selges via Ticketmaster-lenken på Bryggeriet sine sider.\n\nLørdag 30. januar kl. 20.00–23.00 på Bryggeriet Scene. [Les meir hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/stavangerkameratene)."
+  },
+  "en": {
+    "title": "Stavangerkameratene",
+    "lead": "Stavangerkameratene are coming to Tromsø to play at Bryggeriet Scene.",
+    "text": "Stavangerkameratene are coming to Tromsø and play at Bryggeriet Scene on Saturday 30 January, 20:00–23:00. The organiser lists it as a concert; tickets are sold via the Ticketmaster link on Bryggeriet's pages.\n\nSaturday 30 January, 20:00–23:00 at Bryggeriet Scene. [Read more at Bryggeriet Scene](https://www.bryggerietscene.no/program2/stavangerkameratene)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6ab0f117ba7cf87864c3d22f/1795078094674/0F8A6032.jpg?format=1500w",
+  "bildetekst_no": "Arrangørens bilde for Stavangerkameratene.",
+  "bildetekst_en": "The organiser's image for Stavangerkameratene.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/stavangerkameratene",
+  "status": "publisert"
+}
