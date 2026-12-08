@@ -1,0 +1,29 @@
+{
+  "id": "2027-04-29-odyss",
+  "start": "2027-04-29T19:00",
+  "sted": "Kulturhuset i Tromsø (hovedscenen)",
+  "sted_kort": "Kulturhuset",
+  "adresse": "",
+  "pris": "350 kr; Ordinær sone B: 265 kr; Rullestol sone A: 305 kr; Rullestol sone B: 245 kr; Under 35 år: 200 kr; Honnør sone A: 290 kr; Honnør sone B: 230 kr; Scenekort: 162 kr; Student/elev/lærling: 100 kr",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Odyssé",
+    "ingress": "Havmyter og sirenesang med kammerorkesteret: Arktisk Filharmoni tar oss med under overflaten, med Malin Broman som spillende leder og Ben Goldscheider på horn.",
+    "tekst": "Havet har alltid vært mer enn det vi ser. I denne konserten møter vi fire komponister som på hver sin måte har latt seg inspirere av det store og gåtefulle.\n\nVi starter ved kysten i Wales, der Grace Williams' Sea Sketches tegner havets stemninger i fem bilder: vinden, en seilas, tåkeluren, kraftige brenninger og til slutt blikkstille sommerhav. Så går turen inn i den mytologiske verdenen, der sirenenes sang har lokket sjøfarere ut av kurs i hundrevis av år. Ben Goldscheider er solist når Anna Clynes Sirens får norgespremiere.\n\nI Sebastian Fagerlunds Beneath går vi ned under overflaten, med en mørk og gåtefull solofiolin som trekker oss nedover mens langsomme orkestertoner stiger opp fra dypet. Til slutt lander vi ved en helt annen kyst: I Sally Beamish' Opus California, inspirert av Beethovens fjerde strykekvartett, blandes jazz og amerikansk klassisk tradisjon i bilder av strandpromenaden i Santa Cruz, Golden Gate og klippeformasjonene ved Natural Bridges.\n\nMedvirkende: Malin Broman (spillende leder), Ben Goldscheider (horn) og kammerorkester."
+  },
+  "en": {
+    "title": "Odyssey",
+    "lead": "Sea myths and siren song with the chamber orchestra: the Arctic Philharmonic takes us beneath the surface, led from the violin by Malin Broman with Ben Goldscheider on horn.",
+    "text": "The sea has always been more than what we can see. In this concert we meet four composers who have each in their own way drawn inspiration from something vast and enigmatic.\n\nWe begin on the Welsh coast, where Grace Williams' Sea Sketches paints the moods of the sea in five pictures: the wind, a voyage, the foghorn, heavy surf and finally a flat, still summer sea. Then we move into the mythological world, where sirens' song has lured sailors off course for hundreds of years. Ben Goldscheider is the soloist when Anna Clyne's Sirens receives its Norwegian premiere.\n\nIn Sebastian Fagerlund's Beneath we go under the surface, with a dark and mysterious solo violin drawing us downwards while slow orchestral tones rise from the depths. Finally we arrive at a very different coast: in Sally Beamish's Opus California, inspired by Beethoven's fourth string quartet, jazz and the American classical tradition meet in images of the Santa Cruz boardwalk, the Golden Gate and the rock formations at Natural Bridges.\n\nPerformers: Malin Broman (leader and violin), Ben Goldscheider (horn) and chamber orchestra."
+  },
+  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/10/Digital-Plakat-liggende-1360-x-768-AF-var-3.jpg",
+  "bildetekst_no": "Odyssé med Arktisk Filharmoni.",
+  "bildetekst_en": "Odyssey with the Arctic Philharmonic.",
+  "kilde_navn": "KulturHuset Tromsø",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/odysse/",
+  "status": "publisert"
+}
