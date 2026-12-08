@@ -1,0 +1,29 @@
+{
+  "id": "2027-04-02-sval",
+  "start": "2027-04-02T21:00",
+  "sted": "Bryggeriet Scene, Tankrommet",
+  "sted_kort": "Bryggeriet",
+  "adresse": "",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "SVAL",
+    "ingress": "SVAL tar med det norskspråklige prosjektet Svanehjertet til Tankrommet.",
+    "tekst": "SVAL kommer til Bryggeriet Scene fredag 2. april og har med seg Svanehjertet, et norskspråklig prosjekt som utforsker kjærlighetens mange sider – hvordan det som gjør vondt også kan være veldig fint. Gjennom et nært og personlig musikalsk univers inviterer hun publikum inn i en kveld som rommer sårbarhet, kjærlighetssorg og håp.\n\nTankrommet åpner kl. 18.00, og konserten starter kl. 21.00. Aldersgrense 18 år.\n\n[Les meir hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/sval)."
+  },
+  "en": {
+    "title": "SVAL",
+    "lead": "SVAL brings the Norwegian-language project Svanehjertet to Tankrommet.",
+    "text": "SVAL comes to Bryggeriet Scene on Friday 2 April with Svanehjertet, a Norwegian-language project that explores the many sides of love – how the things that hurt can also be very beautiful. Through a close and personal musical universe she invites the audience into an evening of vulnerability, heartbreak and hope.\n\nTankrommet opens at 18:00 and the concert starts at 21:00. Age limit 18.\n\n[Read more at Bryggeriet Scene](https://www.bryggerietscene.no/program2/sval)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6b0d8d95e0b427097dbc5319/1796051550339/Jeg+L%C3%B8y_Presse_00.JPG?format=1500w",
+  "bildetekst_no": "Arrangørens pressebilde av SVAL.",
+  "bildetekst_en": "The organiser's press photo of SVAL.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/sval",
+  "status": "publisert"
+}
