@@ -67,6 +67,14 @@ test('alt-eller-inkje: ingen segment er delvis omsett (strukturtest)', () => {
   }
 });
 
+test('talrekkje og radintervall: NOK framfor prisen, ikkje framfor intervallet', () => {
+  assert.equal(priceText('350 kr (inkl. 25 kr gebyr)', 'en'), 'NOK 350 (incl. 25 fee)');
+  assert.equal(
+    priceText('earlybird: ordinær 667 kr, rad 6–17 769 kr, rad 18–22 667 kr, balkong 565 kr', 'en'),
+    'Earlybird: Standard NOK 667, row 6–17 NOK 769, row 18–22 NOK 667, balcony NOK 565');
+  assert.equal(priceText('Ordinær: 779 kr; rad 6–17: 899 kr', 'en'), 'Standard: NOK 779; Row 6–17: NOK 899');
+});
+
 test('engelsk kjelde vert ikkje omsett vidare, men kr vert NOK', () => {
   assert.equal(priceText('General: 333 kr; member: 111 kr', 'en'), 'General: NOK 333; Member: NOK 111');
   assert.equal(priceText('Standard: 888 kr. Medlem av Løvetann: 444 kr', 'en'),

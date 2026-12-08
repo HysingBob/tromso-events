@@ -124,8 +124,10 @@ const PRICE_PHRASES = [
   ['pris ikke oppgitt', 'price not stated'],
   ['ikke-medlem', 'non-member'],
   ['inkl. mva', 'incl. VAT'],
-  ['inkl', 'incl.'],
-  ['ekskl', 'excl.'],
+  ['inkl.', 'incl.'],
+  ['inkl', 'incl'],
+  ['ekskl.', 'excl.'],
+  ['ekskl', 'excl'],
   ['inkl. gebyr', 'incl. fee'],
   ['familiebillett', 'family ticket'],
   ['rullestolplass', 'wheelchair space'],
@@ -290,18 +292,22 @@ const priceSegment = (seg) => {
   return { text: out, rest };
 };
 
-// «123 kr» → «NOK 123». Fyrste tal i kvart segment får «NOK», ikkje kvart tal
-// («100/50 kr» → «NOK 100/50»).
+// «123 kr» → «NOK 123». Heile talrekkja før «kr» får éin «NOK» (fyrste tal, ikkje
+// kvart): «100/50 kr» → «NOK 100/50», «1 699 kr» → «NOK 1 699», «165,50 kr» →
+// «NOK 165,50». I «rad 6–17 769 kr» er 769 prisen, 6–17 radintervallet — der vert
+// «NOK» sett framfor prisen, ikkje framfor intervallet.
 const withNok = (seg) => {
   let seen = false;
-  return seg.replace(/(\d[\d\s.,]*?(?:\s*\/\s*\d[\d\s.,]*?)?)\s*(?:kr\.?|kroner)\b/gi, (m, num) => {
-    const n = num.trim();
-    if (seen) return n;
+  return seg.replace(/(\d[\d\s.,\/–-]*\d|\d)\s*(?:kr\.?|kroner)\b/gi, (m, raw) => {
+    let run = raw.trim();
+    let prefix = '';
+    const range = /^(.*?\d+[–-]\d+)\s+(\d[\d\s.,]*)$/.exec(run);
+    if (range) { prefix = range[1] + ' '; run = range[2].trim(); }
+    if (seen) return prefix + run;
     seen = true;
-    return 'NOK ' + n;
+    return prefix + 'NOK ' + run;
   });
 };
-
 const priceText = (value, lang) => {
   const v = String(value ?? '').trim();
   if (!v || lang === 'no') return v;
