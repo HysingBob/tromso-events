@@ -186,6 +186,28 @@ const PRICE_PHRASES = [
   ['min', 'min'],
   ['rad', 'row'],
   ['fra', 'from'],
+  /* Editor 2026-12-09: dei 11 gjennomfalla i gjennomfall-rapporten 08.12.
+     Kvar ukjende eining fekk norsk + engelsk ordlyd, som AGE_EN. Eigennamn
+     (Tromsø Filmklubb, UiT-studenter, Samarbeidspartnere) er omsette som
+     frasar, ikkje nøytrale — dei skal lesast på engelsk òg. */
+  ['Tromsø Filmklubb', 'Tromsø Film Club'],
+  ['inngang juleshow', 'Christmas show admission'],
+  ['arrangørteksten oppgir', 'the organiser states'],
+  ['øvrige priser', 'other prices'],
+  ['vegetarisk alternativ', 'vegetarian alternative'],
+  ['kommer i kassen', 'is added at checkout'],
+  ['i servicegebyr per billett', 'service fee per ticket'],
+  ['UiT-studenter', 'UiT students'],
+  ['Samarbeidspartnere', 'partner organisations'],
+  ['Julebuffet', 'Christmas buffet'],
+  ['restauranten', 'the restaurant'],
+  ['julemessa', 'the Christmas fair'],
+  ['kaféen', 'the café'],
+  ['juleshow', 'Christmas show'],
+  ['ungdom', 'youth'],
+  ['verge', 'guardian'],
+  ['bestilling', 'order'],
+  ['ung', 'young'],
   // Funksjonsord: utan dei står norsk preposisjonsbruk att mellom etikettane
   // («children under 18 years og …»). Frasar over vinn uansett på lengd.
   ['og', 'and'],
@@ -221,6 +243,8 @@ const PRICE_PHRASES = [
 // Ord som står urørt utan å telje som attverande norsk: eigennamn og valuta.
 const PRICE_NEUTRAL = new Set([
   'scenekort', 'dramakort', 'earlybird', 'løvetann', 'lovetann',
+  // rettsnamn (Editor 2026-12-09): står urørt, som scenekort
+  'pinnekjøtt',
   'kr', 'kr.', 'kroner', 'nok',
   // engelske etikettar som alt står i kjeldene
   'general',
@@ -296,17 +320,25 @@ const priceSegment = (seg) => {
 // kvart): «100/50 kr» → «NOK 100/50», «1 699 kr» → «NOK 1 699», «165,50 kr» →
 // «NOK 165,50». I «rad 6–17 769 kr» er 769 prisen, 6–17 radintervallet — der vert
 // «NOK» sett framfor prisen, ikkje framfor intervallet.
+// Parentes opnar ei ny prisopplysning: «(maks. 30 kr per bestilling)» → «(max.
+// NOK 30 per order)». Utan resetten mista andre beløpet i parentesen «kr» heilt
+// («max. 30 per order») — Editor 09.12.
 const withNok = (seg) => {
-  let seen = false;
-  return seg.replace(/(\d[\d\s.,\/–-]*\d|\d)\s*(?:kr\.?|kroner)\b/gi, (m, raw) => {
-    let run = raw.trim();
+  let out = '', last = 0, seen = false;
+  const re = /(\d[\d\s.,\/–-]*\d|\d)\s*(?:kr\.?|kroner)\b/gi;
+  let m;
+  while ((m = re.exec(seg))) {
+    const gap = seg.slice(last, m.index);
+    if (/[()]/.test(gap)) seen = false;
+    let run = m[1].trim();
     let prefix = '';
     const range = /^(.*?\d+[–-]\d+)\s+(\d[\d\s.,]*)$/.exec(run);
     if (range) { prefix = range[1] + ' '; run = range[2].trim(); }
-    if (seen) return prefix + run;
+    out += gap + prefix + (seen ? run : 'NOK ' + run);
     seen = true;
-    return prefix + 'NOK ' + run;
-  });
+    last = m.index + m[0].length;
+  }
+  return out + seg.slice(last);
 };
 const priceText = (value, lang) => {
   const v = String(value ?? '').trim();
