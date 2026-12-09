@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { loadEvents,osloNow } = require('../lib/events');
+const { loadEvents,osloNow,prepareEvents } = require('../lib/events');
 const render = require('../lib/render');
 const root = path.join(__dirname,'..');
 const output = path.join(root,'_site');
@@ -55,11 +55,22 @@ test('Eleventy builds both languages and all four page types without third-party
   // Merk: tidene i events/ er Oslo-lokal tid, så «no» må reknast i Oslo, ikkje UTC —
   // elles trur testen at eit arrangement som enda for under ein time sidan er komande.
   const nowIso = osloNow();
-  const upcoming = published.filter(e=>(e.slutt||e.start).slice(0,16) >= nowIso);
+  /* Oversikten viser éi side per produksjon, ikkje éi per framsyning: same
+     kilde_url = same side, og kortet står under kvar dag produksjonen spelar.
+     (Henrik 2026-12-10) */
+  const { all: grouped } = prepareEvents(events);
+  const upcoming = grouped.filter(e => (e.slutt || e.start).slice(0, 16) >= nowIso);
+  const list = html('no/hva-skjer/');
   for (const e of upcoming) {
-    assert.ok(html('no/hva-skjer/').includes(`href="/no/hendelse/${e.id}/"`), `manglar i oversikten: ${e.id}`);
+    assert.ok(list.includes(`href="/no/hendelse/${e.id}/"`), `manglar i oversikten: ${e.id}`);
   }
   assert.ok(upcoming.length > 0, 'ingen kommande arrangement å vise');
+  // Kvar framsyning som spelte fleire dagar skal stå under kvar av dei.
+  for (const e of upcoming) {
+    for (const day of (e.datoer || []).filter(d => d >= nowIso.slice(0, 10))) {
+      assert.ok(list.includes(`data-day="${day}"`), `dag ${day} manglar i lista (${e.id})`);
+    }
+  }
   for (const event of published) {
     assert.ok(fs.existsSync(path.join(output,'no/hendelse',event.id,'index.html')));
     assert.ok(fs.existsSync(path.join(output,'en/event',event.id,'index.html')));
@@ -103,4 +114,43 @@ test('single-day ISO showtimes drop the redundant date', () => {
     visningstider:['2027-05-20T18:00','2027-05-20T21:00'],
     no:{tittel:'Testscene 2',ingress:'',tekst:''}, en:{title:'Test Stage 2',lead:'',text:''} };
   assert.match(render.card(event,'no'),/card-meta">18:00, 21:00/);
+});
+
+/* Eitt arrangement = éi side (Henrik 2026-12-10). Kjeldearkivet har eitt kort
+   per framsyning; sida skal vere produksjonen, med heile speleplanen, og dei
+   andre framsynings-id-ane skal videresende dit i staden for å bli eigne sider. */
+test('one page per production: showings merge into a schedule, aliases redirect', () => {
+  const { groupEvents } = require('../lib/events');
+  const base = { status:'publisert', sted:'Aurora kino', sted_kort:'Aurora kino', kategori:['Film'], gratis:false,
+    kilde_url:'https://example.test/f/merket-film', no:{tittel:'Merket film',ingress:'',tekst:'Ein film.'},
+    en:{title:'Marked film',lead:'',text:'A film.'} };
+  const mk = (id,start) => ({...base, id, start});
+  const groups = groupEvents([
+    mk('2026-12-11-merket-film','2026-12-11T11:00'),
+    mk('2026-12-12-merket-film','2026-12-12T11:00'),
+    mk('2026-12-15-merket-film','2026-12-15T12:00')
+  ]);
+  assert.equal(groups.length, 1, 'same kilde_url skal gje éi side');
+  assert.equal(groups[0].id, '2026-12-11-merket-film', 'fyrste framsyning er side-id');
+  assert.deepEqual(groups[0].datoer, ['2026-12-11','2026-12-12','2026-12-15']);
+  assert.equal(groups[0]._ids.length, 3);
+
+  const page = render.eventPage('no', groups[0], groups);
+  assert.match(page, /Alle tider/, 'speleplanen manglar');
+  assert.equal((page.match(/<time datetime="2026-12-1[125]">/g) || []).length, 3, 'alle tre dagane skal stå i speleplanen');
+  // Kortet står under ein vald dag, med berre den dagen sine tider og eit merke.
+  const card = render.card(groups[0], 'no', new Date('2026-12-01T08:00:00Z'), {day:'2026-12-12'});
+  assert.match(card, /data-start="2026-12-12T11:00"/);
+  assert.match(card, /card-days[^>]*>spelar 3 dagar/);
+  assert.match(card, /card-meta">11:00/);
+  // Merket tel berre dagar ein kan nå: midt i speleperioden er dei attverande talet.
+  const late = render.card(groups[0], 'no', new Date('2026-12-12T08:00:00Z'), {day:'2026-12-12'});
+  assert.match(late, /card-days[^>]*>spelar 2 dagar/);
+
+  const Redirect = require('../src/redirect.11ty.js');
+  const r = new Redirect();
+  assert.match(r.data().permalink({item:{lang:'no',id:'2026-12-12-merket-film'}}), /^\/no\/hendelse\/2026-12-12-merket-film\/index\.html$/);
+  const out = r.render({item:{lang:'no', id:'2026-12-12-merket-film', to:'2026-12-11-merket-film'}});
+  assert.match(out, /rel="canonical" href="\/no\/hendelse\/2026-12-11-merket-film\/"/);
+  assert.match(out, /http-equiv="refresh" content="0; url=\/no\/hendelse\/2026-12-11-merket-film\/"/);
 });

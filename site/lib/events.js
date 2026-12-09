@@ -4,12 +4,83 @@ const zone = 'Europe/Oslo';
 const fmt = new Intl.DateTimeFormat('sv-SE', {timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function osloNow(date = new Date()) { return fmt.format(date).replace(' ','T'); }
 function eventStatus(event, now = new Date()) { return (event.slutt || event.start) > osloNow(now) ? 'upcoming' : 'past'; }
+
+/* Ei framsyning er ein dato pluss eit klokkeslett. «visningstider» kan halde
+   reine klokkeslett («17:30», kinopresedensen) eller fulle ISO-verdiar
+   («2027-05-22T18:00», fleirdagars sceneproduksjonar). Begge blir normaliserte
+   til ISO her, slik at resten av koden berre treng å sjå på éin form. */
+function showingsOf(event) {
+  const raw = (Array.isArray(event.visningstider) && event.visningstider.length
+    ? event.visningstider : [event.start]).filter(Boolean).map(String);
+  const day0 = String(event.start).slice(0, 10);
+  const out = [];
+  for (const v of raw) {
+    if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(v)) out.push({day:v.slice(0,10), start:v.slice(0,16), end:null});
+    else if (/^\d{2}:\d{2}/.test(v)) out.push({day:day0, start:`${day0}T${v.slice(0,5)}`, end:null});
+  }
+  if (!out.length) out.push({day:day0, start:String(event.start).slice(0,16), end:event.slutt||null});
+  // Same framsyning kan dukke opp både som start og i visningstider — ta henne éin gong.
+  const seen = new Set();
+  return out
+    .filter(s => { if (seen.has(s.start)) return false; seen.add(s.start); return true; })
+    .sort((a,b)=>a.start.localeCompare(b.start));
+}
+
+/* Eitt arrangement = éi side, uansett kor mange gonger det spelar.
+   Kjeldearkivet er korta: Scout/Publisher lagar eitt kort per framsyning, alle
+   med same «kilde_url». Sida er produksjonen. Grupperer vi på kilde_url får
+   Moby Dick 25 kort og éi side, ikkje 25 sider med same tekst.
+   Eit arrangement kan overstyre nøkkelen med feltet «serie» (t.d. to
+   produksjonar som deler éi arrangørsida). */
+function groupEvents(list) {
+  const by = new Map();
+  for (const e of list) {
+    const key = e.serie || e.kilde_url || e.id;
+    if (!by.has(key)) by.set(key, []);
+    by.get(key).push(e);
+  }
+  const out = [];
+  for (const [, group] of by) {
+    group.sort((a,b)=>String(a.start).localeCompare(String(b.start)) || a.id.localeCompare(b.id));
+    const first = group[0];
+    const last = group[group.length - 1];
+    const showings = group.flatMap(showingsOf).sort((a,b)=>a.start.localeCompare(b.start));
+    /* Tittelen kjem frå kortet med den kortaste tittelen: «Moby Dick» slår
+       «Moby Dick – premiere» og «Moby Dick – siste forestilling». Elles ville
+       heile speleperioden stått merkt som premiere. (Henrik 2026-12-10) */
+    const head = [...group].sort((a,b)=>{
+      const la=((a.no&&a.no.tittel)||'').length, lb=((b.no&&b.no.tittel)||'').length;
+      return la-lb || String(a.start).localeCompare(String(b.start));
+    })[0] || first;
+    out.push({
+      ...head,
+      id: first.id,
+      start: first.start,
+      slutt: last.slutt || last.start,
+      visningstider: showings.map(s => s.start),
+      datoer: [...new Set(showings.map(s => s.day))],
+      _showings: showings,
+      _ids: group.map(e => e.id)
+    });
+  }
+  return out.sort((a,b)=>String(a.start).localeCompare(String(b.start)) || a.id.localeCompare(b.id));
+}
+
 function prepareEvents(raw, now = new Date()) {
-  const all = raw.filter(e => e.status === 'publisert').sort((a,b)=>a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
+  const all = groupEvents(raw.filter(e => e.status === 'publisert'));
   return {all, upcoming:all.filter(e=>eventStatus(e,now)==='upcoming')};
 }
+/* «Mer som skjer samme dag» må samanlikne med den neste dagen arrangementet
+   faktisk spelar — ikkje med fyrste framsyning i arkivet. (Henrik 2026-12-10) */
 function relatedEvents(event, all, now = new Date()) {
-  return all.filter(e=>e.id!==event.id && e.start.slice(0,10)===event.start.slice(0,10) && e.status==='publisert' && eventStatus(e,now)==='upcoming').slice(0,3);
+  const today = osloNow(now).slice(0,10);
+  const days = (event.datoer && event.datoer.length ? event.datoer : [String(event.start).slice(0,10)]);
+  const focus = days.filter(d => d >= today)[0] || days[days.length-1];
+  return all.filter(e => {
+    if (e.id === event.id || e.status !== 'publisert' || eventStatus(e, now) !== 'upcoming') return false;
+    const d = e.datoer && e.datoer.length ? e.datoer : [String(e.start).slice(0,10)];
+    return d.includes(focus);
+  }).slice(0,3);
 }
 function timeBucket(start, now = new Date()) {
   const today = osloNow(now).slice(0,10);
@@ -33,4 +104,4 @@ function loadEvents(directory = path.join(__dirname,'../events')) {
     return e;
   });
 }
-module.exports = { osloNow,eventStatus,prepareEvents,relatedEvents,timeBucket,loadEvents };
+module.exports = { osloNow,eventStatus,prepareEvents,relatedEvents,timeBucket,loadEvents,showingsOf,groupEvents };

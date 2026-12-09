@@ -85,7 +85,10 @@ function skjerIDag(lang, upcoming, now = new Date()) {
   const today = oslo.slice(0, 10);
   const tomorrow = new Date(Date.parse(today + 'T12:00:00Z') + 86400000).toISOString().slice(0, 10);
   const front = upcoming.filter(e => !(e.kategori || []).some(k => NOT_ON_FRONT.has(k)));
-  const live = front.filter(e => e.start.slice(0, 10) === today && (e.slutt || e.start).slice(0, 16) >= `${today}T00:00`);
+  /* Eit arrangement spelar kanskje berre éin av dagane i lista si — då høyrer
+     kortet til den dagen. (Henrik 2026-12-10) */
+  const daysOf = e => Array.isArray(e.datoer) && e.datoer.length ? e.datoer : [e.start.slice(0, 10)];
+  const live = front.filter(e => daysOf(e).includes(today) && (e.slutt || e.start).slice(0, 16) >= `${today}T00:00`);
   const { card } = require('./render');
   const pick = (list) => {
     // Raudskap over kategoriar: gå gjennom lista og hopp over meir enn éi
@@ -99,16 +102,16 @@ function skjerIDag(lang, upcoming, now = new Date()) {
     for (const e of list) { if (!out.includes(e)) out.push(e); }
     return out.slice(0, 4);
   };
-  let heading, list;
-  if (live.length) { heading = tr(lang, 'Skjer i dag', 'On today'); list = pick(live); }
+  let heading, list, listDay;
+  if (live.length) { heading = tr(lang, 'Skjer i dag', 'On today'); list = pick(live); listDay = today; }
   else {
-    const tmr = front.filter(e => e.start.slice(0, 10) === tomorrow);
-    heading = tr(lang, 'Skjer i morgen', 'On tomorrow'); list = pick(tmr);
+    const tmr = front.filter(e => daysOf(e).includes(tomorrow));
+    heading = tr(lang, 'Skjer i morgen', 'On tomorrow'); list = pick(tmr); listDay = tomorrow;
   }
   if (!list.length) return '';
   const eventsUrl = root(lang) + (lang === 'no' ? 'hva-skjer' : 'whats-on') + '/';
   const empty = `<div class="empty-state" data-empty hidden><h3>${tr(lang, 'Ingen treff i dag', 'No matches today')}</h3><p>${tr(lang, 'Prøv ein annan kategori, eller sjå alt som kjem.', 'Try another category, or see everything coming up.')}</p><p class="front-more"><a href="${eventsUrl}">${tr(lang, 'Se alt som skjer', 'See everything on')} <span aria-hidden="true">→</span></a></p></div>`;
-  return `<section class="front-section skjer-idag" aria-labelledby="skjer-idag-h"><h2 id="skjer-idag-h">${esc(heading)}</h2><div class="event-grid front-events" data-filter-list>${list.map(e => card(e, lang, now)).join('')}</div>${empty}<p class="front-more"><a href="${eventsUrl}">${tr(lang, 'Se alt som skjer', 'See everything on')} <span aria-hidden="true">→</span></a></p></section>`;
+  return `<section class="front-section skjer-idag" aria-labelledby="skjer-idag-h"><h2 id="skjer-idag-h">${esc(heading)}</h2><div class="event-grid front-events" data-filter-list>${list.map(e => card(e, lang, now, { day: listDay })).join('')}</div>${empty}<p class="front-more"><a href="${eventsUrl}">${tr(lang, 'Se alt som skjer', 'See everything on')} <span aria-hidden="true">→</span></a></p></section>`;
 }
 
 /* ---------- Fire tall ---------- */
