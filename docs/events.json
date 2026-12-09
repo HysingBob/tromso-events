@@ -1,14 +1,5 @@
 [
  {
-  "title": "DIE HARD",
-  "start": "2026-12-08T21:15:00",
-  "venue": "Verdensteatret, Tromsø",
-  "source": "verdensteatret",
-  "url": "https://www.verdensteatret.no/movie/die-hard-2",
-  "image": "https://www.verdensteatret.no/img/_movieThumb/die-hard.jpg",
-  "free": false
- },
- {
   "title": "Strikkekafé",
   "start": "2026-12-09T17:00:00",
   "venue": "Hovedbiblioteket, møterommet, Tromsø",
@@ -27,39 +18,12 @@
   "free": false
  },
  {
-  "title": "You Can See Everything",
-  "start": "2026-12-09T19:00:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
-  "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "TROMSØ: Torils alternative juleverksted",
   "start": "2026-12-09T19:30:00",
   "venue": "Amtmandens, Tromsø",
   "source": "amtmandens",
   "url": "https://nordavin.antitickets.com/event/torils-alternative-juleverksted-1",
   "image": "https://cdn3.antitickets.com/eyJidWNrZXQiOiJhbnRpdGlja2V0cy1pbWFnZXMiLCJrZXkiOiIxZTg2ZjRjMi0wMGU5LTRlMzctODM1Ny03Y2M3NDM1NGFiNTRcLzNMV0tvN1dudTU4M3hnUEI2SXM5dlVvVnlCMVwvYTk3MDVmYmQtZDRkNC00ZTM5LTg0ZDctMGRmZjFhMDA3ZGE2LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJoZWlnaHQiOjIwMCwid2lkdGgiOjM3MCwiZml0IjoiY29udGFpbiJ9fX0=?signature=b30687a4bedd4888485fb7388ac0ff52364025dc82b4ae6b0992a2e90fde7f33",
-  "free": false
- },
- {
-  "title": "The Hunger Games Sunrise On The Reaping",
-  "start": "2026-12-09T20:00:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
-  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Ray Gunn",
-  "start": "2026-12-09T20:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/ray-gunn/1742",
-  "image": "https://images.filmgrail.com/1796290001691-59e58e00793e703c.png?optimizer=image&width=1200",
   "free": false
  },
  {
