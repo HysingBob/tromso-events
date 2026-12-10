@@ -55,8 +55,9 @@ test('Eleventy builds both languages and all four page types without third-party
   // Merk: tidene i events/ er Oslo-lokal tid, så «no» må reknast i Oslo, ikkje UTC —
   // elles trur testen at eit arrangement som enda for under ein time sidan er komande.
   const nowIso = osloNow();
-  /* Oversikten viser éi side per produksjon, ikkje éi per framsyning: same
-     kilde_url = same side, og kortet står under kvar dag produksjonen spelar.
+  /* Oversikten viser éi side og eitt kort per produksjon, ikkje éi per
+     framsyning: same kilde_url = same side og same kort, og kortet ber alle
+     dagane sine i data-datoer slik at datofilteret kan teste medlemskap.
      (Henrik 2026-12-10) */
   const { all: grouped } = prepareEvents(events);
   const upcoming = grouped.filter(e => (e.slutt || e.start).slice(0, 16) >= nowIso);
@@ -65,11 +66,18 @@ test('Eleventy builds both languages and all four page types without third-party
     assert.ok(list.includes(`href="/no/hendelse/${e.id}/"`), `manglar i oversikten: ${e.id}`);
   }
   assert.ok(upcoming.length > 0, 'ingen kommande arrangement å vise');
-  // Kvar framsyning som spelte fleire dagar skal stå under kvar av dei.
+  // Nøyaktig éitt kort per produksjon — ikkje eit kort per speledag.
   for (const e of upcoming) {
-    for (const day of (e.datoer || []).filter(d => d >= nowIso.slice(0, 10))) {
-      assert.ok(list.includes(`data-day="${day}"`), `dag ${day} manglar i lista (${e.id})`);
-    }
+    const hits = list.split(`href="/no/hendelse/${e.id}/"`).length - 1;
+    assert.equal(hits, 1, `${e.id} skal stå éin gong i lista (fann ${hits})`);
+  }
+  // Eit fleirdagars arrangement må bere alle attverande dagar i data-datoer,
+  // elles kan ikkje datofilteret finne det på rett dag.
+  const multi = upcoming.find(e => (e.datoer || []).length > 1);
+  if (multi) {
+    const days = (multi.datoer || []).filter(d => d >= nowIso.slice(0, 10));
+    assert.ok(list.includes(`data-datoer="${days.join(' ')}"`),
+      `data-datoer manglar dagane til ${multi.id}`);
   }
   for (const event of published) {
     assert.ok(fs.existsSync(path.join(output,'no/hendelse',event.id,'index.html')));
@@ -87,33 +95,36 @@ test('Eleventy builds both languages and all four page types without third-party
 
 });
 
-test('cinema cards and detail pages show all verified same-day showtimes', () => {
+test('kino: kortet tel visningane, sida viser alle tidene same dag', () => {
   const event = { id:'2026-11-10-test-film', start:'2026-11-10T20:15', sted:'Aurora kino Fokus', kategori:['Film'], malgruppe:['18+'], gratis:false, visningstider:['17:30','20:15'], no:{tittel:'Testfilm',ingress:'',tekst:''}, en:{title:'Test Film',lead:'',text:''} };
   const cardHtml = render.card(event,'no');
-  assert.match(cardHtml,/17:30, 20:15/);
+  assert.match(cardHtml,/2 visninger/);
+  assert.doesNotMatch(cardHtml,/card-meta">[^<]*17:30/, 'kortet skal ikkje vise eit einskilt klokkeslett når det er fleire visningar');
   const pageHtml = render.eventPage('no',event,[event]);
   assert.match(pageHtml,/17:30, 20:15/);
 });
 
 // Fleirdagars sceneproduksjonar lagrar fulle ISO-verdiar i visningstider. Dei skal
-// aldri hamne rå i Tid-feltet, og datoen skal med når visningane ligg på ulike dagar.
-test('ISO showtimes render as date + time, never raw timestamps', () => {
+// aldri hamne rå på kortet; kortet tel visningane og sida viser speleplanen.
+test('ISO showtimes never land raw on the card', () => {
   const event = { id:'2027-05-20-test-scene', start:'2027-05-20T18:00', sted:'Kulturhuset', kategori:['Scene'], gratis:false,
     visningstider:['2027-05-20T18:00','2027-05-21T18:00','2027-05-22T13:00','2027-05-22T18:00'],
     no:{tittel:'Testscene',ingress:'',tekst:''}, en:{title:'Test Stage',lead:'',text:''} };
   const cardHtml = render.card(event,'no');
-  assert.match(cardHtml,/20\/05 18:00, 21\/05 18:00, 22\/05 13:00, 22\/05 18:00/);
+  assert.match(cardHtml,/4 visninger/);
   assert.doesNotMatch(cardHtml,/card-meta">[^<]*T\d{2}:/);
   const pageHtml = render.eventPage('no',event,[event]);
   assert.match(pageHtml,/20\/05 18:00/);
   assert.doesNotMatch(pageHtml,/<dt>Tid<\/dt><dd>[^<]*T\d{2}:/);
 });
 
-test('single-day ISO showtimes drop the redundant date', () => {
+test('one showing: the time stays on the card', () => {
   const event = { id:'2027-05-20-test-scene2', start:'2027-05-20T18:00', sted:'Kulturhuset', kategori:['Scene'], gratis:false,
-    visningstider:['2027-05-20T18:00','2027-05-20T21:00'],
+    visningstider:['2027-05-20T18:00'],
     no:{tittel:'Testscene 2',ingress:'',tekst:''}, en:{title:'Test Stage 2',lead:'',text:''} };
-  assert.match(render.card(event,'no'),/card-meta">18:00, 21:00/);
+  const cardHtml = render.card(event,'no');
+  assert.match(cardHtml,/card-meta">18:00/);
+  assert.doesNotMatch(cardHtml,/visning/);
 });
 
 /* Eitt arrangement = éi side (Henrik 2026-12-10). Kjeldearkivet har eitt kort
@@ -138,14 +149,24 @@ test('one page per production: showings merge into a schedule, aliases redirect'
   const page = render.eventPage('no', groups[0], groups);
   assert.match(page, /Alle tider/, 'speleplanen manglar');
   assert.equal((page.match(/<time datetime="2026-12-1[125]">/g) || []).length, 3, 'alle tre dagane skal stå i speleplanen');
-  // Kortet står under ein vald dag, med berre den dagen sine tider og eit merke.
-  const card = render.card(groups[0], 'no', new Date('2026-12-01T08:00:00Z'), {day:'2026-12-12'});
-  assert.match(card, /data-start="2026-12-12T11:00"/);
-  assert.match(card, /card-days[^>]*>spelar 3 dagar/);
-  assert.match(card, /card-meta">11:00/);
-  // Merket tel berre dagar ein kan nå: midt i speleperioden er dei attverande talet.
-  const late = render.card(groups[0], 'no', new Date('2026-12-12T08:00:00Z'), {day:'2026-12-12'});
-  assert.match(late, /card-days[^>]*>spelar 2 dagar/);
+  // Kortet høyrer til produksjonen: ingen dato, berre staden og talet på
+  // visningar. Klokkeslettet står berre når det finst éi visning.
+  const card = render.card(groups[0], 'no', new Date('2026-12-01T08:00:00Z'));
+  assert.match(card, /data-start="2026-12-11T11:00"/);
+  assert.match(card, /data-datoer="2026-12-11 2026-12-12 2026-12-15"/);
+  assert.match(card, /3 visninger/, 'talet på visningar manglar');
+  assert.doesNotMatch(card, /card-meta/, 'fleire visningar skal ikkje vise eit einskilt klokkeslett');
+  assert.doesNotMatch(card, /(januar|februar|mars|april|mai|juni|juli|august|september|oktober|november|desember)/i, 'ingen dato på kortet');
+  // Midt i speleperioden tel kortet berre visningar ein kan nå.
+  const late = render.card(groups[0], 'no', new Date('2026-12-12T08:00:00Z'));
+  assert.match(late, /2 visninger/);
+  assert.match(late, /data-datoer="2026-12-12 2026-12-15"/);
+  // Éi visning: klokkeslettet står att, og det er ikkje noko tal å telje.
+  const one = render.card({ id:'2026-12-20-ein', start:'2026-12-20T19:00', status:'publisert', sted:'Huset',
+    no:{ tittel:'Ein kveld' }, datoer:['2026-12-20'],
+    _showings:[{ day:'2026-12-20', start:'2026-12-20T19:00', end:null }] }, 'no', new Date('2026-12-01T08:00:00Z'));
+  assert.match(one, /card-meta">19:00/);
+  assert.doesNotMatch(one, /visning/);
 
   const Redirect = require('../src/redirect.11ty.js');
   const r = new Redirect();

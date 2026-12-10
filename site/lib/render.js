@@ -434,29 +434,42 @@ function dayShowings(e, day) {
 function dayTimes(e, day) {
   return dayShowings(e, day).map(s => s.start.slice(11, 16)).join(', ');
 }
-function card(e,lang,now=new Date(),opts={}) {
+/* Eitt kort per arrangement (Henrik 2026-12-10): kortet høyrer til
+   produksjonen, ikkje til ein dag. Difor ingen dato i kickeren — berre staden
+   og, når det spelar meir enn éin gong, talet på visningar. Klokkeslettet står
+   berre når det finst éi visning; elles er talet den ærlege opplysninga, og
+   heile speleplanen ligg på sida. */
+function card(e,lang,now=new Date()) {
   const title=e[lang]?.[lang==='no'?'tittel':'title'];
-  /* Kicker (Bob 2026-11-23): sted – ukedag, dd/mm. Kategorien står IKKJE på
-     kortet lenger — fargen ber bodet (kategorifargen).
-     Eitt arrangement kan spele mange dagar; kortet står då under kvar av dei,
-     men peikar alltid til den same sida. (Henrik 2026-12-10) */
   const imageAlt=e[`bildetekst_${lang}`] || tr(lang,'Beige plassholderillustrasjon','Beige placeholder illustration');
-  const thumb = `images/cards/${e.id}.webp`;
   const cardImage = localArt(e.id,'cards') || localArt(e.id) || e.bilde;
   const variant = 1 + ([...e.id].reduce((a,c)=>a+c.charCodeAt(0),0) % 3);
-  const allDays = Array.isArray(e.datoer) && e.datoer.length ? e.datoer : [String(e.start).slice(0,10)];
-  /* Merket tel berre dagar ein kan nå: «spelar 25 dagar» på ein produksjon med
-     seks attverande kveldar er feil lesing. (Henrik 2026-12-10) */
+  const showings = Array.isArray(e._showings) && e._showings.length
+    ? e._showings : require('./events').showingsOf(e);
   const todayIso = require('./events').osloNow(now).slice(0,10);
-  const days = opts.day ? (allDays.filter(d => d >= todayIso).length ? allDays.filter(d => d >= todayIso) : allDays) : allDays;
-  const day = opts.day || String(e.start).slice(0,10);
-  const onDay = opts.day ? dayShowings(e,day) : [];
-  const start = onDay.length ? onDay[0].start : String(e.start);
-  const end = onDay.length ? (onDay[onDay.length-1].end || onDay[onDay.length-1].start) : (e.slutt || e.start);
-  const times = opts.day ? dayTimes(e,day) : eventTimes(e,lang);
-  const daysNote = (opts.day && days.length > 1)
-    ? ` <span class="card-days">${tr(lang,`spelar ${days.length} dagar`,`${days.length} days`)}</span>` : '';
-  return `<a class="event-card" data-variant="${variant}" href="${eventUrl(e,lang)}" data-event data-start="${esc(start)}" data-end="${esc(end)}" data-datoer="${esc(days.join(' '))}" data-time="${timeBucket(start,now)}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}" data-arrangor="${esc(arrangorOf(e))}" data-audience="${esc((e.malgruppe||[]).join('|'))}" data-free="${e.gratis?'1':'0'}" data-sted="${esc(e.sted||'')}"><div class="card-art"><img src="${esc(imageUrl(cardImage))}" alt="${esc(imageAlt)}" loading="lazy" width="750" height="500">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="card-body"><div class="card-kicker">${(e.sted||e.sted_kort)?esc(e.sted_kort||cardSted(e.sted))+' <span aria-hidden="true">–</span> ':''}${esc(dayName(day,lang))}, ${esc(shortDate(day))}</div><hr><h3>${esc(title)}</h3><p class="card-meta">${esc(times)}${daysNote}${e.gratis?' <span class="free">'+tr(lang,'Gratis','Free')+'</span>':e.pris?' <span aria-hidden="true">·</span> '+esc(priceText(e.pris,lang)):''}</p>${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL','FICTIONAL EXAMPLE')}</span>`:''}</div></a>`;
+  /* Berre visningar ein kan nå: eit kort midt i ein speleperiode skal seie kor
+     mange sjansar som står att, ikkje kor mange som har vore. */
+  const future = showings.filter(s => s.day >= todayIso);
+  const live = future.length ? future : showings;
+  const days = [...new Set(live.map(s => s.day))];
+  const count = live.length;
+  const first = live[0] || {start:String(e.start), end:e.slutt};
+  const last = live[live.length-1] || first;
+  const start = first.start;
+  const end = last.end || last.start;
+  const times = count === 1 ? start.slice(11,16) : '';
+  const kickerBits = [];
+  if (e.sted || e.sted_kort) kickerBits.push(esc(e.sted_kort || cardSted(e.sted)));
+  if (count > 1) kickerBits.push(esc(tr(lang,`${count} visninger`,`${count} showings`)));
+  const kicker = kickerBits.length
+    ? `<div class="card-kicker">${kickerBits.join(' <span aria-hidden="true">–</span> ')}</div><hr>` : '';
+  const metaBits = [];
+  if (times) metaBits.push(esc(times));
+  if (e.gratis) metaBits.push(`<span class="free">${tr(lang,'Gratis','Free')}</span>`);
+  else if (e.pris) metaBits.push(esc(priceText(e.pris,lang)));
+  const meta = metaBits.length
+    ? `<p class="card-meta">${metaBits.join(' <span aria-hidden="true">·</span> ')}</p>` : '';
+  return `<a class="event-card" data-variant="${variant}" href="${eventUrl(e,lang)}" data-event data-start="${esc(start)}" data-end="${esc(end)}" data-datoer="${esc(days.join(' '))}" data-time="${timeBucket(start,now)}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}" data-arrangor="${esc(arrangorOf(e))}" data-audience="${esc((e.malgruppe||[]).join('|'))}" data-free="${e.gratis?'1':'0'}" data-sted="${esc(e.sted||'')}"><div class="card-art"><img src="${esc(imageUrl(cardImage))}" alt="${esc(imageAlt)}" loading="lazy" width="750" height="500">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="card-body">${kicker}<h3>${esc(title)}</h3>${meta}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL','FICTIONAL EXAMPLE')}</span>`:''}</div></a>`;
 }
 // Éi klynge med knappar rett under logoen — ingen radoverskrifter, ingen tidsfaner.
 // Målgrupper (Familie) er tekne ut av klynga (Bob 2026-11-12: for vag) — berre
@@ -489,31 +502,28 @@ function filters(lang,upcoming=[],opts={}) {
   const search = opts.search===false ? '' : searchField(lang);
   return `<section class="filter-area" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}"><div class="category-controls filter-cluster js-only" role="group" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}">${search}${chipCluster(lang)}${dateFilter(lang,upcoming)}</div><p class="filter-foot js-only"><button type="button" class="filter-reset" data-filter-reset>${tr(lang,'Nullstill','Reset')}</button></p><p class="nojs-note"><noscript>${tr(lang,'Alle kommende arrangementer vises. Aktiver JavaScript for å filtrere.','All upcoming events are shown. Enable JavaScript to filter.')}</noscript></p></section>`;
 }
-/* Eit arrangement med seks framsyningar skal stå under alle seks dagane, men
-   peike på éi side. Difor blir kvar (arrangement, dag) eit kort i gruppa for
-   den dagen — ikkje eitt kort per side. (Henrik 2026-12-10) */
-function dayGroups(list,lang,now=new Date()) {
-  const today=require('./events').osloNow(now).slice(0,10);
-  const byDay=new Map();
-  for (const e of list) {
-    const days=Array.isArray(e.datoer)&&e.datoer.length?e.datoer:[String(e.start).slice(0,10)];
-    for (const day of days) {
-      if (day < today) continue;  // arkivdagar skal ikkje lage grupper i fortida
-      if(!byDay.has(day)) byDay.set(day,[]);
-      byDay.get(day).push({e,day});
-    }
-  }
-  return [...byDay].sort((a,b)=>a[0].localeCompare(b[0]))
-    .map(([key,items])=>({key,items:items.sort((x,y)=>x.e.start.localeCompare(y.e.start))}));
+/* Rekkjefølgja er «neste visning» — den neste dagen ein faktisk kan gå.
+   Ein produksjon som spelar 25 dagar held éin plass i lista, ikkje toppen i
+   25 dagar, og forsvinn når speleperioden er over. (Henrik 2026-12-10 valde
+   neste visning framfor mediandato: medianen plasserte Moby Dick, som spelar
+   i kveld, på plass 58 av 147.) */
+function nextShowing(e, today) {
+  const showings = Array.isArray(e._showings) && e._showings.length
+    ? e._showings : require('./events').showingsOf(e);
+  const next = showings.find(s => s.day >= today);
+  return next ? next.start : String(e.start);
 }
 function listing(lang,upcoming,now=new Date(),category=null,opts={}) {
-  const list=category?upcoming.filter(e=>e.kategori?.includes(category.key)):upcoming;
+  const today=require('./events').osloNow(now).slice(0,10);
+  const list=(category?upcoming.filter(e=>e.kategori?.includes(category.key)):upcoming)
+    .slice()
+    .sort((a,b)=>nextShowing(a,today).localeCompare(nextShowing(b,today)) || a.id.localeCompare(b.id));
   const heading=category?category[lang]:tr(lang,'Alt som skjer i Tromsø','Everything happening in Tromsø');
   const intro=category?tr(lang,'Et lite utsnitt av kalenderen, samlet på ett sted.','A closer look at one corner of the calendar.'):tr(lang,'En håndplukket oversikt over byens små og store øyeblikk.','A considered guide to the city’s little and large moments.');
   const front=!category;
-  const groups=dayGroups(list,lang,now).map(g=>`<section class="day-group" data-day="${g.key}"><div class="event-grid">${g.items.map(x=>card(x.e,lang,now,{day:x.day})).join('')}</div></section>`).join('');
+  const grid=`<div class="event-grid">${list.map(e=>card(e,lang,now)).join('')}</div>`;
   const head=front?'':`<div class="page-heading"><h1>${esc(heading)}</h1><p>${intro}</p></div>`;
-  const body=`${head}<section class="results" aria-label="${tr(lang,'Kommende arrangementer','Upcoming events')}"><div data-filter-list>${groups}</div><div class="empty-state" data-empty ${list.length?'hidden':''}><img class="empty-art" src="/assets/quiet-waters.webp" alt="" width="600" height="400"><h3>${tr(lang,'Stille i farvannet akkurat nå','Quiet waters for now')}</h3><p>${tr(lang,'Prøv en annen dag eller kategori.','Try another date or category.')}</p></div></section>`;
+  const body=`${head}<section class="results" aria-label="${tr(lang,'Kommende arrangementer','Upcoming events')}"><div data-filter-list>${grid}</div><div class="empty-state" data-empty ${list.length?'hidden':''}><img class="empty-art" src="/assets/quiet-waters.webp" alt="" width="600" height="400"><h3>${tr(lang,'Stille i farvannet akkurat nå','Quiet waters for now')}</h3><p>${tr(lang,'Prøv en annen dag eller kategori.','Try another date or category.')}</p></div></section>`;
   return shell(lang,heading,body,category?catUrl(category,lang==='no'?'en':'no'):root(lang==='no'?'en':'no'),filters(lang,upcoming,{search:!!opts.search}),'page-front');
 }
 function fact(label,value){return value?`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`:'';}
@@ -546,7 +556,7 @@ function eventPage(lang,e,all,now=new Date()) {
      av 329 sider (målt 10.12.2026). Berre reelt ulik slutt skal gje strek. */
   const tidsspenn=(e.slutt&&time(e.slutt)!==time(e.start))?'–'+time(e.slutt):'';
   const timeFact=shownDays.length>1?dayTimes(e,shownDays[0]):eventTimes(e,lang)+tidsspenn;
-  const detail=`<nav class="breadcrumb"><a href="${root(lang)}">${tr(lang,'Alle arrangementer','All events')}</a><span aria-hidden="true"> / </span>${esc(title)}</nav><article class="detail" data-sted="${esc(e.sted||'')}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}"><div class="detail-art"><img class="hero-image" src="${esc(heroArt(e))}" alt="${esc(imageAlt)}" width="1500" height="1000">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="detail-heading"><p class="eyebrow">${esc((e.kategori||[]).map(x=>cats.find(c=>c.key===x)?.[lang]||x).join(' · '))}</p><h1>${esc(title)}</h1>${lead?`<p class="lead">${esc(lead)}</p>`:''}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL – IKKE ET REELT ARRANGEMENT','FICTIONAL EXAMPLE – NOT A REAL EVENT')}</span>`:''}${archived?`<p class="archive-label">${tr(lang,'Arkivert arrangement','Archived event')}</p>`:''}</div><dl class="facts">${fact(tr(lang,'Dato','Date'),dateFact)}${fact(tr(lang,'Tid','Time'),timeFact)}${fact(tr(lang,'Sted','Venue'),e.sted)}${fact(tr(lang,'Adresse','Address'),e.adresse)}${fact(tr(lang,'Pris','Price'),e.gratis?tr(lang,'Gratis','Free'):priceText(e.pris,lang))}${fact(tr(lang,'Aldersgrense','Age limit'),ageLimit(e.aldersgrense,lang))}</dl>${scheduleBlock(e,lang,shownDays)}<div class="story">${(body||'').split(/\n\n/).filter(Boolean).map(p=>`<p>${inline(p)}</p>`).join('')}</div>${e.kilde_url&&!e.eksempel?`<a class="ticket-link" href="${esc(e.kilde_url)}" target="_blank" rel="noopener noreferrer">${tr(lang,'Billetter og mer info','Tickets and more information')} <span aria-hidden="true">↗</span></a><p class="ticket-note">${tr(lang,'Billettstatus er ikke kontrollert for alle arrangementer. Se arrangørens side for oppdatert informasjon.','Ticket availability is not checked for every event — check with the organiser.')}</p>`:''}${e.eksempel?`<p class="source-note">${tr(lang,'Eksempeltekst og plassholderbilde laget for tromsø.net. Ingen virkelig arrangør eller billettsalg.','Sample text and placeholder image created for tromsø.net. No real organiser or tickets.')}</p>`:sourceNote(e,lang)}</article><section class="related"><div class="results-head"><h2>${tr(lang,'Mer som skjer samme dag','More on the same day')}</h2></div>${related.length?`<div class="event-grid">${related.map(x=>card(x,lang,now,{day:(x.datoer||[]).includes(shownDays[0])?shownDays[0]:undefined})).join('')}</div>`:`<p>${tr(lang,'Ingen andre arrangementer denne dagen ennå.','No other events that day yet.')}</p>`}</section>`;
+  const detail=`<nav class="breadcrumb"><a href="${root(lang)}">${tr(lang,'Alle arrangementer','All events')}</a><span aria-hidden="true"> / </span>${esc(title)}</nav><article class="detail" data-sted="${esc(e.sted||'')}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}"><div class="detail-art"><img class="hero-image" src="${esc(heroArt(e))}" alt="${esc(imageAlt)}" width="1500" height="1000">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="detail-heading"><p class="eyebrow">${esc((e.kategori||[]).map(x=>cats.find(c=>c.key===x)?.[lang]||x).join(' · '))}</p><h1>${esc(title)}</h1>${lead?`<p class="lead">${esc(lead)}</p>`:''}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL – IKKE ET REELT ARRANGEMENT','FICTIONAL EXAMPLE – NOT A REAL EVENT')}</span>`:''}${archived?`<p class="archive-label">${tr(lang,'Arkivert arrangement','Archived event')}</p>`:''}</div><dl class="facts">${fact(tr(lang,'Dato','Date'),dateFact)}${fact(tr(lang,'Tid','Time'),timeFact)}${fact(tr(lang,'Sted','Venue'),e.sted)}${fact(tr(lang,'Adresse','Address'),e.adresse)}${fact(tr(lang,'Pris','Price'),e.gratis?tr(lang,'Gratis','Free'):priceText(e.pris,lang))}${fact(tr(lang,'Aldersgrense','Age limit'),ageLimit(e.aldersgrense,lang))}</dl>${scheduleBlock(e,lang,shownDays)}<div class="story">${(body||'').split(/\n\n/).filter(Boolean).map(p=>`<p>${inline(p)}</p>`).join('')}</div>${e.kilde_url&&!e.eksempel?`<a class="ticket-link" href="${esc(e.kilde_url)}" target="_blank" rel="noopener noreferrer">${tr(lang,'Billetter og mer info','Tickets and more information')} <span aria-hidden="true">↗</span></a><p class="ticket-note">${tr(lang,'Billettstatus er ikke kontrollert for alle arrangementer. Se arrangørens side for oppdatert informasjon.','Ticket availability is not checked for every event — check with the organiser.')}</p>`:''}${e.eksempel?`<p class="source-note">${tr(lang,'Eksempeltekst og plassholderbilde laget for tromsø.net. Ingen virkelig arrangør eller billettsalg.','Sample text and placeholder image created for tromsø.net. No real organiser or tickets.')}</p>`:sourceNote(e,lang)}</article><section class="related"><div class="results-head"><h2>${tr(lang,'Mer som skjer samme dag','More on the same day')}</h2></div>${related.length?`<div class="event-grid">${related.map(x=>card(x,lang,now)).join('')}</div>`:`<p>${tr(lang,'Ingen andre arrangementer denne dagen ennå.','No other events that day yet.')}</p>`}</section>`;
   return shell(lang,title,detail,eventUrl(e,lang==='no'?'en':'no'),'','page-event',catSlug(e.kategori));
 }
 function about(lang) {

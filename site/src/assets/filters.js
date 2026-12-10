@@ -45,7 +45,10 @@
       const okCategory = chosen.category.size === 0 || has(card.dataset.categories, chosen.category);
       const okAudience = chosen.audience.size === 0 || has(card.dataset.audience, chosen.audience);
       const okFree = !chosen.free || card.dataset.free === '1';
-      const okDate = !chosen.date || (card.dataset.start.slice(0,10) <= chosen.date && card.dataset.end.slice(0,10) >= chosen.date);
+      /* Eitt kort per arrangement: datoen må finnast i kortet sine eigne dagar,
+         ikkje berre liggje mellom fyrste og siste. Eit spenn ville late
+         Markens grøde spele 14. desember, då ho ikkje spelar. (Henrik 2026-12-10) */
+      const okDate = !chosen.date || String(card.dataset.datoer || '').split(' ').includes(chosen.date);
       const visible = card.dataset.end > now && okCategory && okAudience && okFree && okDate && okSearch(card);
       card.hidden = !visible;
       if(visible) shown++;
