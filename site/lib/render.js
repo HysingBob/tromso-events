@@ -377,8 +377,16 @@ const sourceNote = (e,lang)=>{
      bilete — han er ikkje vår, sjølv om fila ligg lokalt. Målt 10.12: 16 av 30
      sider med lokal .webp har kjeldefil; ulvetoner (cdn.sanity.io) har berre
      .webp og skal difor ikkje krediterast som vårt bilete. */
-  const eigBilete = ['png','jpg','jpeg'].some(x=>fs.existsSync(path.join(__dirname,'..','images',`${e.id}.${x}`)))
-    || !/^https?:\/\//i.test(String(e.bilde||''));   // bilde peikar på vår eigen fil
+  /* Opphav er eigentleg DATA, ikkje filsystem (Editor 10.12: 26 av 38 lokale
+     .webp er Pixie-art i 1500×1000, 12 er arrangørens foto konvertert av
+     deploy — berre dimensjonen skil dei). Difor: `bilde_opphav: "egen" |
+     "arrangor"` på eventet vinn når feltet finst. Manglar feltet, fell vi
+     tilbake på det vi kan måle her (kjeldefil i images/ eller bilde som peikar
+     på vår eigen fil), aldri på «vårt» som standard. */
+  const eigBilete = e.bilde_opphav==='egen' ? true
+    : e.bilde_opphav==='arrangor' ? false
+    : (['png','jpg','jpeg'].some(x=>fs.existsSync(path.join(__dirname,'..','images',`${e.id}.${x}`)))
+       || !/^https?:\/\//i.test(String(e.bilde||'')));
   const lead = eigBilete
     ? tr(lang,'Tekst og bilde: tromsø.net. Kilde:','Text and image: tromsø.net. Source:')
     : tr(lang,'Tekst: tromsø.net. Bilde: arrangøren. Kilde:','Text: tromsø.net. Image: the organiser. Source:');
@@ -544,4 +552,4 @@ function eventPage(lang,e,all,now=new Date()) {
 function about(lang) {
   return shell(lang,tr(lang,'Om tromsø.net','About tromsø.net'),`<div class="page-heading"><p class="eyebrow">69°39′ N · EN ÅPEN KALENDER</p><h1>${tr(lang,'En liten havn for det som skjer','A little harbour for what’s on')}</h1><p>${tr(lang,'Alt som skjer i Tromsø – uten reklame.','Everything happening in Tromsø – no ads.')}</p></div><article class="about-copy"><h2>${tr(lang,'Hvorfor finnes dette?','Why does this exist?')}</h2><p>${tr(lang,'Tromsø fortjener en rolig og oversiktlig kalender for både fastboende og besøkende. Ingen annonser, ingen sporing og ingen informasjonsstøy.','Tromsø deserves a calm, useful calendar for residents and visitors alike. No ads, no tracking, no noise.')}</p><p>${tr(lang,'Når kalenderen tas i bruk, skal AI-agenter skrive tekster og lage illustrasjoner ut fra offentlig tilgjengelig informasjon. Arrangørens egne opplysninger må kontrolleres før publisering. Nettstedet er uferdig og under arbeid. Alle arrangementene som er lagt inn så langt er ekte og gyldige.','When the calendar goes live, AI agents will write copy and create illustrations from publicly available information. Organiser information must be checked before publication. The site is incomplete and still under construction. Every event listed so far is real and valid.')}</p><h2>${tr(lang,'Send inn eller rett et arrangement','Submit or correct an event')}</h2><p>${tr(lang,'Arrangør? Ta kontakt på','Organiser? Write to')} <a href="mailto:post@tromsoevents.net">post@tromsoevents.net</a>. ${tr(lang,'Adressen er foreslått for prosjektet og må aktiveres før den kan brukes.','This is a proposed project address; it must be activated before it can receive mail.')}</p></article>`,lang==='no'?'/en/about/':'/no/om/');
 }
-module.exports={listing,eventPage,about,cats,card,shell,tr,filters,ageLimit,priceText,priceFalls,priceSegments};
+module.exports={listing,eventPage,about,cats,card,shell,tr,filters,ageLimit,priceText,priceFalls,priceSegments,sourceNote};
