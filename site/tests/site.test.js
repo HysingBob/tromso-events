@@ -9,6 +9,10 @@ const root = path.join(__dirname,'..');
 const output = path.join(root,'_site');
 const html = p=>fs.readFileSync(path.join(output,p,'index.html'),'utf8');
 test('Eleventy builds both languages and all four page types without third-party assets', () => {
+  /* Klokka må takast FØR bygget: elles kan eit arrangement som startar i det
+     testen reknar «kommande» alt ha falle ut av den ferdige sida, og testen
+     fell på eit minutt som ikkje har noko med koden å gjere (målt 10.12). */
+  const builtAt = osloNow();
   execFileSync('npm',['run','build'],{cwd:root,stdio:'pipe'});
   for (const p of ['no/','en/','no/om/','en/about/','no/landing/','en/landing/','no/hva-skjer/','no/tall/','no/kategori/konsert/','en/category/concert/']) assert.match(html(p),/<html lang="(no|en)"/);
   assert.match(html('no/'),/<meta name="robots" content="noindex,nofollow">/);
@@ -54,7 +58,7 @@ test('Eleventy builds both languages and all four page types without third-party
   // seg over docs/ og sletta Alvins arrangement).
   // Merk: tidene i events/ er Oslo-lokal tid, så «no» må reknast i Oslo, ikkje UTC —
   // elles trur testen at eit arrangement som enda for under ein time sidan er komande.
-  const nowIso = osloNow();
+  const nowIso = builtAt;
   /* Oversikten viser éi side og eitt kort per produksjon, ikkje éi per
      framsyning: same kilde_url = same side og same kort, og kortet ber alle
      dagane sine i data-datoer slik at datofilteret kan teste medlemskap.

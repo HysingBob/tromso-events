@@ -277,7 +277,8 @@ body.page-front .empty-state p{color:rgba(255,255,255,.92)}
    (--rust på «FIKTIVT EKSEMPEL», --faded på meta) gir 1.5–2.3:1 og forsvinn
    mot --rest. (Henrik 2026-12-10) */
 .event-card .sample-mark{color:var(--txt);border-color:currentColor}
-.event-card .card-kicker span,.event-card .card-meta span{color:inherit;opacity:.7}
+/* :not(.free) — «Gratis» er eit span inni .card-meta og skal ikkje dempast. */
+.event-card .card-kicker span:not(.free),.event-card .card-meta span:not(.free){color:inherit;opacity:.88}
 /* Skiljestrek under kickeren flyttar seg til blomstrarfarge saman med kortet. */
 .event-card hr{border:0;border-top:1px solid var(--sep);margin:8px 0;transition:border-color .5s ease}
 .event-card:hover,.event-card:focus-visible{background-color:transparent}
@@ -385,6 +386,13 @@ body.page-event .detail .lead,
 body.page-event .detail .facts dt,
 body.page-event .detail .source-note,
 body.page-event .detail .ticket-note{opacity:.92}
+/* Speleplanen («Alle tider») sette dagane i --faded = 1.56:1 mot --rest, og
+   lenkjene i brødtekst/kjeldenote i --sea = 1.79:1 — begge forsvann på
+   kategoriflate. (Henrik 2026-12-10, Moby Dick-sida.) */
+body.page-event .detail .schedule li time{color:var(--txt);opacity:.92}
+body.page-event .detail .schedule ul{border-top-color:var(--sep-bloom)}
+body.page-event .detail .schedule li{border-bottom-color:color-mix(in srgb,var(--sep-bloom) 50%,transparent)}
+body.page-event .detail a:not(.ticket-link){color:var(--txt);text-decoration:underline;text-underline-offset:2px}
 body.page-event .detail .ticket-link:hover,body.page-event .detail .ticket-link:focus-visible{background:var(--sep-bloom);color:var(--txt)}
 body.page-event .detail .story a{color:var(--txt);text-decoration:underline;text-underline-offset:3px}
 /* Skiljestrekar inni .detail (facts-ruta, kjeldenote) følgjer kategorien:

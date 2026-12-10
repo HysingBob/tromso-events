@@ -14,7 +14,22 @@ const audiences = [
   {no:'Familie',en:'Family',key:'Familie'}
 ];
 const themeSheets = (process.env.THEME || 'v2') === 'v2' ? ['leather.css'] : ['leather.css', `style-${process.env.THEME}.css`];
-const themeLinks = themeSheets.map(f=>`<link rel="stylesheet" href="/assets/${f}">`).join('');
+/* Cache-busting (Henrik 2026-12-10): kvart stilark får ein kort hash av
+   innhaldet i URL-en. Utan han kan ein fiksa CSS sjå ut som han aldri kom —
+   «Moby Dick-tidene er framleis brune» kom av at nettlesaren hadde den gamle
+   fila, medan serveren var rett. Kjelda er design/ når ho finst (han blir
+   kopiert til assets/ av bygget), elles assets/. */
+const crypto = require('node:crypto');
+const assetUrl = f => {
+  for (const dir of ['../design', '../src/assets', '../assets']) {
+    try {
+      const buf = fs.readFileSync(path.join(__dirname, dir, f));
+      return `/assets/${f}?v=${crypto.createHash('sha1').update(buf).digest('hex').slice(0,8)}`;
+    } catch (e) { /* prøv neste katalog */ }
+  }
+  return `/assets/${f}`;
+};
+const themeLinks = themeSheets.map(f=>`<link rel="stylesheet" href="${assetUrl(f)}">`).join('');
 const tr = (lang,no,en)=>lang==='no'?no:en;
 const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Lenker i brødteksten: «[tekst](https://…)» vert klikkbar. Alt anna vert
@@ -408,7 +423,7 @@ function shell(lang,title,body,alternate,mastExtra='',bodyClass='',bodyData='') 
      Andre sider: flagget til venstre på undertekstrada under ordmerket. */
   const brandRow=`<div class="brand-row">${mastExtra?'':flag}<p>${tagline}</p></div>`;
   const mast=mastExtra?mastExtra.replace('</div><p class="filter-foot',flag+'</div><p class="filter-foot'):'';
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="robots" content="noindex,nofollow"><title>${esc(title)} · tromsø.net</title><meta name="description" content="${esc(metaDesc)}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">${themeLinks}<script defer src="/assets/filters.js"></script></head><body${bodyClass?` class="${bodyClass}"`:''}${bodyData?` data-category="${esc(bodyData)}"`:''}><div class="page-shell"><header class="masthead"><div class="mast-inner"><div class="brand"><a class="brand-link" href="${root(lang)}" aria-label="tromsø.net"><img src="/assets/logo.svg" width="152" height="24" alt="tromsø.net"></a>${brandRow}</div>${mast?`<div class="mast-extra">${mast}</div>`:''}</div></header><main id="main">${body}</main><footer class="site-footer"><div class="route-line" aria-hidden="true"><span>✦</span></div><div class="footer-inner"><img src="/assets/textures/compass.webp" width="34" height="34" alt=""><div><a href="${root(lang)}${lang==='no'?'om':'about'}/">${tr(lang,'Om prosjektet','About the project')}</a><span> · </span><a href="/${other}/" hreflang="${other}">${other.toUpperCase()}</a><p>${tr(lang,'Uten reklame. Uten sporing.','No ads. No tracking.')}</p></div><small>69°39′ N · 18°57′ Ø</small></div></footer></div></body></html>`;
+  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="robots" content="noindex,nofollow"><title>${esc(title)} · tromsø.net</title><meta name="description" content="${esc(metaDesc)}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${assetUrl('style.css')}">${themeLinks}<script defer src="/assets/filters.js"></script></head><body${bodyClass?` class="${bodyClass}"`:''}${bodyData?` data-category="${esc(bodyData)}"`:''}><div class="page-shell"><header class="masthead"><div class="mast-inner"><div class="brand"><a class="brand-link" href="${root(lang)}" aria-label="tromsø.net"><img src="/assets/logo.svg" width="152" height="24" alt="tromsø.net"></a>${brandRow}</div>${mast?`<div class="mast-extra">${mast}</div>`:''}</div></header><main id="main">${body}</main><footer class="site-footer"><div class="route-line" aria-hidden="true"><span>✦</span></div><div class="footer-inner"><img src="/assets/textures/compass.webp" width="34" height="34" alt=""><div><a href="${root(lang)}${lang==='no'?'om':'about'}/">${tr(lang,'Om prosjektet','About the project')}</a><span> · </span><a href="/${other}/" hreflang="${other}">${other.toUpperCase()}</a><p>${tr(lang,'Uten reklame. Uten sporing.','No ads. No tracking.')}</p></div><small>69°39′ N · 18°57′ Ø</small></div></footer></div></body></html>`;
 }
 const shortDate = s=>`${s.slice(8,10)}/${s.slice(5,7)}`;
 function catSlug(kats) {
@@ -567,4 +582,4 @@ function eventPage(lang,e,all,now=new Date()) {
 function about(lang) {
   return shell(lang,tr(lang,'Om tromsø.net','About tromsø.net'),`<div class="page-heading"><p class="eyebrow">69°39′ N · EN ÅPEN KALENDER</p><h1>${tr(lang,'En liten havn for det som skjer','A little harbour for what’s on')}</h1><p>${tr(lang,'Alt som skjer i Tromsø – uten reklame.','Everything happening in Tromsø – no ads.')}</p></div><article class="about-copy"><h2>${tr(lang,'Hvorfor finnes dette?','Why does this exist?')}</h2><p>${tr(lang,'Tromsø fortjener en rolig og oversiktlig kalender for både fastboende og besøkende. Ingen annonser, ingen sporing og ingen informasjonsstøy.','Tromsø deserves a calm, useful calendar for residents and visitors alike. No ads, no tracking, no noise.')}</p><p>${tr(lang,'Når kalenderen tas i bruk, skal AI-agenter skrive tekster og lage illustrasjoner ut fra offentlig tilgjengelig informasjon. Arrangørens egne opplysninger må kontrolleres før publisering. Nettstedet er uferdig og under arbeid. Alle arrangementene som er lagt inn så langt er ekte og gyldige.','When the calendar goes live, AI agents will write copy and create illustrations from publicly available information. Organiser information must be checked before publication. The site is incomplete and still under construction. Every event listed so far is real and valid.')}</p><h2>${tr(lang,'Send inn eller rett et arrangement','Submit or correct an event')}</h2><p>${tr(lang,'Arrangør? Ta kontakt på','Organiser? Write to')} <a href="mailto:post@tromsoevents.net">post@tromsoevents.net</a>. ${tr(lang,'Adressen er foreslått for prosjektet og må aktiveres før den kan brukes.','This is a proposed project address; it must be activated before it can receive mail.')}</p></article>`,lang==='no'?'/en/about/':'/no/om/');
 }
-module.exports={listing,eventPage,about,cats,card,shell,tr,filters,ageLimit,priceText,priceFalls,priceSegments,sourceNote};
+module.exports={listing,eventPage,about,cats,card,shell,tr,filters,ageLimit,priceText,priceFalls,priceSegments,sourceNote,assetUrl};
