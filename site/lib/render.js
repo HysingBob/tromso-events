@@ -377,7 +377,8 @@ const sourceNote = (e,lang)=>{
      bilete — han er ikkje vår, sjølv om fila ligg lokalt. Målt 10.12: 16 av 30
      sider med lokal .webp har kjeldefil; ulvetoner (cdn.sanity.io) har berre
      .webp og skal difor ikkje krediterast som vårt bilete. */
-  const eigBilete = ['png','jpg','jpeg'].some(x=>fs.existsSync(path.join(__dirname,'..','images',`${e.id}.${x}`)));
+  const eigBilete = ['png','jpg','jpeg'].some(x=>fs.existsSync(path.join(__dirname,'..','images',`${e.id}.${x}`)))
+    || !/^https?:\/\//i.test(String(e.bilde||''));   // bilde peikar på vår eigen fil
   const lead = eigBilete
     ? tr(lang,'Tekst og bilde: tromsø.net. Kilde:','Text and image: tromsø.net. Source:')
     : tr(lang,'Tekst: tromsø.net. Bilde: arrangøren. Kilde:','Text: tromsø.net. Image: the organiser. Source:');
