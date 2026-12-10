@@ -141,17 +141,37 @@ test('Annet-knappen viser den seinaste publiserte kampen i kategorien, ikkje eld
 // Kategorifargar (spek 2026-11-23 «event colour spec»): kvile/blomstre-par
 // per kategori — korta kviler i dempa kategorifarge og blomstrar på hover/fokus,
 // éi tekstfarge i begge tilstandar, hr-skilje som skifter, bein-kant 1,5 px.
+// WCAG-kontrast, so kategorifargar ikkje kan bli leselege på papiret men ikkje
+// på skjermen. (Målt 2026-12-10: éin felles tekstfarge kan ikkje klare alle fem
+// flatene — mørkaste og ljosaste ligg so langt frå kvarandre at taket er 1.83:1.)
+function kontrast(a, b) {
+  const lum = h => {
+    const [r, g, bl] = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255)
+      .map(c => c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+    return 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+  };
+  const [la, lb] = [lum(a), lum(b)];
+  return Math.round(((Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05)) * 100) / 100;
+}
 test('kvart kort og arrangementsside får kvile/blomstre-para sine (spek 2026-11-23)', () => {
   const css = fs.readFileSync(path.join(root, 'design', 'style-v7.css'), 'utf8');
+  // Tekstfargen vart heva 10.12 (Henrik: «brunt på raudt og rosa er vanskeleg
+  // å lese»): bein #E7E2D9 gav 4.57–4.82:1 mot blomstrarfarga — på grensa.
+  // #FDF7EA gir 5.52–5.64:1. Annet held umbra, som er 6.06/7.64:1 på okra.
   const FARGAR = {
-    Konsert:   ['#755B52', '#94533D', '#E7E2D9', '#9B7D73', '#B96E55'],
-    Scene:     ['#755C6E', '#884975', '#E7E2D9', '#96798D', '#AB6396'],
-    Aktivitet: ['#525841', '#5B6A2F', '#E7E2D9', '#737B5B', '#7F9442'],
-    Film:      ['#586574', '#42648A', '#E7E2D9', '#738396', '#5A82AF'],
+    Konsert:   ['#755B52', '#94533D', '#FDF7EA', '#9B7D73', '#B96E55'],
+    Scene:     ['#755C6E', '#884975', '#FDF7EA', '#96798D', '#AB6396'],
+    Aktivitet: ['#525841', '#5B6A2F', '#FDF7EA', '#737B5B', '#7F9442'],
+    Film:      ['#586574', '#42648A', '#FDF7EA', '#738396', '#5A82AF'],
     Annet:     ['#AB9974', '#D4A84B', '#221C14', '#847554', '#A9832F'],
   };
   for (const [kat, [rest, bloom, tekst, sep, sepBloom]] of Object.entries(FARGAR)) {
     assert.ok(css.includes(`[data-categories="${kat}"]{--rest:${rest};--bloom:${bloom};--txt:${tekst};--sep:${sep};--sep-bloom:${sepBloom}}`), `${kat} manglar kvile/blomstre-para`);
+    // Teksten må tole båe tilstandane — kvile OG blomstring (hover/touch).
+    for (const flate of [rest, bloom]) {
+      const k = kontrast(tekst, flate);
+      assert.ok(k >= 4.5, `${kat}: tekst ${tekst} på ${flate} er ${k}:1 — under 4.5:1`);
+    }
   }
   // Bein-kant 1,5 px på kvart kort, i begge tilstandar; hr-skilje følgjer blomstringa.
   assert.ok(css.includes('.event-card{border:1.5px solid var(--edge);color:var(--txt)}'), 'korta manglar bein-kanten');
