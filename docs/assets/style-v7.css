@@ -246,15 +246,25 @@ body.page-front .empty-state p{color:rgba(255,255,255,.92)}
    per kategori, éi tekstfarge i begge tilstandar, hr-skilje som skifter,
    og bein-kant (--edge) 1,5 px på kvart kort. Variane står på
    [data-categories] så dei gjeld både korta og .detail på arrangementsida.
-     Konsert   rest #755B52  blom #94533D (brick)   tekst #E7E2D9
-     Scene     rest #755C6E  blom #884975 (heather) tekst #E7E2D9
-     Aktivitet rest #525841  blom #5B6A2F (moss)   tekst #E7E2D9
-     Film      rest #586574  blom #42648A (fjord)  tekst #E7E2D9
-     Annet     rest #AB9974  blom #D4A84B (ochre)  tekst #221C14 (umbrå) */
-[data-categories="Konsert"]{--rest:#755B52;--bloom:#94533D;--txt:#E7E2D9;--sep:#9B7D73;--sep-bloom:#B96E55}
-[data-categories="Scene"]{--rest:#755C6E;--bloom:#884975;--txt:#E7E2D9;--sep:#96798D;--sep-bloom:#AB6396}
-[data-categories="Aktivitet"]{--rest:#525841;--bloom:#5B6A2F;--txt:#E7E2D9;--sep:#737B5B;--sep-bloom:#7F9442}
-[data-categories="Film"]{--rest:#586574;--bloom:#42648A;--txt:#E7E2D9;--sep:#738396;--sep-bloom:#5A82AF}
+     Konsert   rest #755B52  blom #94533D (brick)   tekst #FDF7EA
+     Scene     rest #755C6E  blom #884975 (heather) tekst #FDF7EA
+     Aktivitet rest #525841  blom #5B6A2F (moss)   tekst #FDF7EA
+     Film      rest #586574  blom #42648A (fjord)  tekst #FDF7EA
+     Annet     rest #AB9974  blom #D4A84B (ochre)  tekst #221C14 (umbrå)
+
+   Tekstfarge (Henrik 2026-12-10: «brunt på raudt og rosa er vanskeleg å lese,
+   eigentleg på alt utan gult»). Målt mot kvar flate, verste tilfelle = blom:
+     éin felles farge kan ikkje klare alle fem — mørkaste (Aktivitet blom
+     #5B6A2F) og ljosaste (Annet blom #D4A84B) ligg so langt frå kvarandre at
+     den beste moglege eine fargen gir 1.83:1. Difor éi tekstfarge per
+     kategori, slik detaljsida alt brukte (--txt).
+     bein #E7E2D9 (før):  4.57–4.82:1 på dei fire mørke — på grensa
+     #FDF7EA (no):        5.52–5.64:1 på dei fire mørke
+     #221C14 på Annet:    6.06/7.64:1 (uendra — gult toler ikkje ljos tekst) */
+[data-categories="Konsert"]{--rest:#755B52;--bloom:#94533D;--txt:#FDF7EA;--sep:#9B7D73;--sep-bloom:#B96E55}
+[data-categories="Scene"]{--rest:#755C6E;--bloom:#884975;--txt:#FDF7EA;--sep:#96798D;--sep-bloom:#AB6396}
+[data-categories="Aktivitet"]{--rest:#525841;--bloom:#5B6A2F;--txt:#FDF7EA;--sep:#737B5B;--sep-bloom:#7F9442}
+[data-categories="Film"]{--rest:#586574;--bloom:#42648A;--txt:#FDF7EA;--sep:#738396;--sep-bloom:#5A82AF}
 [data-categories="Annet"]{--rest:#AB9974;--bloom:#D4A84B;--txt:#221C14;--sep:#847554;--sep-bloom:#A9832F}
 /* Kort i kvile: kategorifargen dempa; bein-kant kantar kortet (kravd, ikkje dekor). */
 .event-card{border:1.5px solid var(--edge);color:var(--txt)}
@@ -263,6 +273,11 @@ body.page-front .empty-state p{color:rgba(255,255,255,.92)}
 /* Bindestreken («–») og punkta («·») på korta: same tekstfarge som resten —
    grunn-CSS-en set brunt var(--rule)/var(--rust) på spanane (Bob 2026-11-23). */
 .event-card .card-kicker span,.event-card .card-meta span,.event-card .free{color:inherit}
+/* Kvar tekst som ligg PÅ kategoriflate må kome frå --txt: dei brune globala
+   (--rust på «FIKTIVT EKSEMPEL», --faded på meta) gir 1.5–2.3:1 og forsvinn
+   mot --rest. (Henrik 2026-12-10) */
+.event-card .sample-mark{color:var(--txt);border-color:currentColor}
+.event-card .card-kicker span,.event-card .card-meta span{color:inherit;opacity:.7}
 /* Skiljestrek under kickeren flyttar seg til blomstrarfarge saman med kortet. */
 .event-card hr{border:0;border-top:1px solid var(--sep);margin:8px 0;transition:border-color .5s ease}
 .event-card:hover,.event-card:focus-visible{background-color:transparent}
@@ -357,6 +372,19 @@ body.page-event .detail h1,body.page-event .detail .eyebrow,body.page-event .det
    (blomstra var «for lys»), men knappen får den metta blomstrarfargen — og hover/
    tastaturfokus gjer den om til skiljefargen (--sep-bloom). */
 body.page-event .detail .ticket-link{background:var(--bloom);color:var(--txt)}
+/* Same regel på arrangementssida: ingress, faksetikettar, kjeldenote og
+   arkivmerke låg alle i brunt oppå --rest. Sekundært lag får 92 % av --txt —
+   nok til å skilje seg, utan å falle under 4.5:1. */
+body.page-event .detail .lead,
+body.page-event .detail .eyebrow,
+body.page-event .detail .archive-label,
+body.page-event .detail .facts dt,
+body.page-event .detail .source-note,
+body.page-event .detail .ticket-note{color:var(--txt)}
+body.page-event .detail .lead,
+body.page-event .detail .facts dt,
+body.page-event .detail .source-note,
+body.page-event .detail .ticket-note{opacity:.92}
 body.page-event .detail .ticket-link:hover,body.page-event .detail .ticket-link:focus-visible{background:var(--sep-bloom);color:var(--txt)}
 body.page-event .detail .story a{color:var(--txt);text-decoration:underline;text-underline-offset:3px}
 /* Skiljestrekar inni .detail (facts-ruta, kjeldenote) følgjer kategorien:
