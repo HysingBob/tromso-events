@@ -95,11 +95,14 @@ test('Eleventy builds both languages and all four page types without third-party
 
 });
 
-test('kino: kortet tel visningane, sida viser alle tidene same dag', () => {
+// Henrik 2026-12-10: spelar produksjonen på éin dag, skal datoen stå i
+// kickeren («fredag, 11.12») — då er klokkesletta eintydige og kan stå i meta.
+test('same-day showings: the date stays in the kicker, all times in meta', () => {
   const event = { id:'2026-11-10-test-film', start:'2026-11-10T20:15', sted:'Aurora kino Fokus', kategori:['Film'], malgruppe:['18+'], gratis:false, visningstider:['17:30','20:15'], no:{tittel:'Testfilm',ingress:'',tekst:''}, en:{title:'Test Film',lead:'',text:''} };
   const cardHtml = render.card(event,'no');
-  assert.match(cardHtml,/2 visninger/);
-  assert.doesNotMatch(cardHtml,/card-meta">[^<]*17:30/, 'kortet skal ikkje vise eit einskilt klokkeslett når det er fleire visningar');
+  assert.match(cardHtml,/, 10\/11/, 'datoen manglar i kickeren');
+  assert.match(cardHtml,/card-meta">17:30, 20:15/, 'alle tidene same dag skal stå i meta');
+  assert.doesNotMatch(cardHtml,/visning/);
   const pageHtml = render.eventPage('no',event,[event]);
   assert.match(pageHtml,/17:30, 20:15/);
 });
@@ -113,6 +116,7 @@ test('ISO showtimes never land raw on the card', () => {
   const cardHtml = render.card(event,'no');
   assert.match(cardHtml,/4 visninger/);
   assert.doesNotMatch(cardHtml,/card-meta">[^<]*T\d{2}:/);
+  assert.doesNotMatch(cardHtml,/\d\d\/\d\d/, 'fleire dagar: ingen dato på kortet');
   const pageHtml = render.eventPage('no',event,[event]);
   assert.match(pageHtml,/20\/05 18:00/);
   assert.doesNotMatch(pageHtml,/<dt>Tid<\/dt><dd>[^<]*T\d{2}:/);
@@ -123,6 +127,7 @@ test('one showing: the time stays on the card', () => {
     visningstider:['2027-05-20T18:00'],
     no:{tittel:'Testscene 2',ingress:'',tekst:''}, en:{title:'Test Stage 2',lead:'',text:''} };
   const cardHtml = render.card(event,'no');
+  assert.match(cardHtml,/, 20\/05/, 'datoen manglar i kickeren');
   assert.match(cardHtml,/card-meta">18:00/);
   assert.doesNotMatch(cardHtml,/visning/);
 });
@@ -139,12 +144,16 @@ test('one page per production: showings merge into a schedule, aliases redirect'
   const groups = groupEvents([
     mk('2026-12-11-merket-film','2026-12-11T11:00'),
     mk('2026-12-12-merket-film','2026-12-12T11:00'),
-    mk('2026-12-15-merket-film','2026-12-15T12:00')
+    mk('2026-12-15-merket-film','2026-12-15T12:00'),
+    // Duplikatkort med same start (Bigbang, målt 10.12): same framsyning skal
+    // ikkje teljast to gonger når korta blir slått saman.
+    mk('2026-12-15-merket-film-duplikat','2026-12-15T12:00')
   ]);
   assert.equal(groups.length, 1, 'same kilde_url skal gje éi side');
   assert.equal(groups[0].id, '2026-12-11-merket-film', 'fyrste framsyning er side-id');
   assert.deepEqual(groups[0].datoer, ['2026-12-11','2026-12-12','2026-12-15']);
-  assert.equal(groups[0]._ids.length, 3);
+  assert.equal(groups[0]._ids.length, 4, 'alle fire korta høyrer til gruppa');
+  assert.equal(groups[0]._showings.length, 3, 'duplikat-start skal ikkje teljast to gonger');
 
   const page = render.eventPage('no', groups[0], groups);
   assert.match(page, /Alle tider/, 'speleplanen manglar');

@@ -44,7 +44,12 @@ function groupEvents(list) {
     group.sort((a,b)=>String(a.start).localeCompare(String(b.start)) || a.id.localeCompare(b.id));
     const first = group[0];
     const last = group[group.length - 1];
-    const showings = group.flatMap(showingsOf).sort((a,b)=>a.start.localeCompare(b.start));
+    /* To kort kan bere same framsyninga (t.d. to duplikatfiler med same
+       kilde_url og same start). showingsOf dedupliserer berre innanfor eitt
+       kort, så samanslåinga må deduplisere på nytt — elles tel kortet
+       «21:00, 21:00» og «23 visninger» for 22 kveldar. (målt 2026-12-10) */
+    const showings = [...new Map(group.flatMap(showingsOf).map(s=>[s.start,s])).values()]
+      .sort((a,b)=>a.start.localeCompare(b.start));
     /* Tittelen kjem frå kortet med den kortaste tittelen: «Moby Dick» slår
        «Moby Dick – premiere» og «Moby Dick – siste forestilling». Elles ville
        heile speleperioden stått merkt som premiere. (Henrik 2026-12-10) */

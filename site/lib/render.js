@@ -435,10 +435,10 @@ function dayTimes(e, day) {
   return dayShowings(e, day).map(s => s.start.slice(11, 16)).join(', ');
 }
 /* Eitt kort per arrangement (Henrik 2026-12-10): kortet høyrer til
-   produksjonen, ikkje til ein dag. Difor ingen dato i kickeren — berre staden
-   og, når det spelar meir enn éin gong, talet på visningar. Klokkeslettet står
-   berre når det finst éi visning; elles er talet den ærlege opplysninga, og
-   heile speleplanen ligg på sida. */
+   produksjonen, ikkje til ein dag. Spelar ho på éin dag, står den dagen i
+   kickeren («fredag, 11.12») og alle klokkesletta den dagen i meta — då er
+   datoen eintydig. Spelar ho fleire dagar, er datoen borte og talet på
+   attverande visningar tek plassen; speleplanen ligg på sida. */
 function card(e,lang,now=new Date()) {
   const title=e[lang]?.[lang==='no'?'tittel':'title'];
   const imageAlt=e[`bildetekst_${lang}`] || tr(lang,'Beige plassholderillustrasjon','Beige placeholder illustration');
@@ -453,14 +453,19 @@ function card(e,lang,now=new Date()) {
   const live = future.length ? future : showings;
   const days = [...new Set(live.map(s => s.day))];
   const count = live.length;
+  const singleDay = days.length === 1;
+  const day = days[0] || String(e.start).slice(0,10);
   const first = live[0] || {start:String(e.start), end:e.slutt};
   const last = live[live.length-1] || first;
   const start = first.start;
   const end = last.end || last.start;
-  const times = count === 1 ? start.slice(11,16) : '';
+  /* Ein dag: datoen er eintydig, og alle klokkesletta den dagen høyrer til
+     han. Fleire dagar: klokkeslett utan dato ville vore gjetting. */
+  const times = singleDay ? live.map(s => s.start.slice(11,16)).join(', ') : '';
   const kickerBits = [];
   if (e.sted || e.sted_kort) kickerBits.push(esc(e.sted_kort || cardSted(e.sted)));
-  if (count > 1) kickerBits.push(esc(tr(lang,`${count} visninger`,`${count} showings`)));
+  if (singleDay) kickerBits.push(esc(`${dayName(day,lang)}, ${shortDate(day)}`));
+  else if (count > 1) kickerBits.push(esc(tr(lang,`${count} visninger`,`${count} showings`)));
   const kicker = kickerBits.length
     ? `<div class="card-kicker">${kickerBits.join(' <span aria-hidden="true">–</span> ')}</div><hr>` : '';
   const metaBits = [];
