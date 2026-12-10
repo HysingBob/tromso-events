@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-13-omvisning-i-ulvetoner-eng-no",
+  "start": "2026-12-13T13:00",
+  "slutt": "2026-12-13T14:00",
+  "sted": "Tromsø Kunstforening",
+  "sted_kort": "Tromsø Kunstforening",
+  "adresse": "Mellomvegen 82, 9007 Tromsø",
+  "pris": "Gratis",
+  "gratis": true,
+  "kategori": [
+    "Annet"
+  ],
+  "aldersgrense": "18",
+  "no": {
+    "tittel": "Omvisning i Ulvetoner (Eng/No)",
+    "ingress": "Veiledet omvisning i utstillingen «Ulvetoner» i Tromsø Kunstforening, med gratis vafler, kaffe og te etterpå.",
+    "tekst": "Velkommen til en veiledet omvisning i utstillingen «Ulvetoner» i Tromsø Kunstforening. Omvisningen varer om lag en halvtime, og etterpå serveres det gratis vafler, kaffe og te. Språket er norsk eller engelsk, alt etter hva de frammøtte ønsker.\n\nUtstillingen viser verk av Marsil Andjelov Al Mahamid, Hanan Benammar, Kamil Dossar, Laila Hida, Fatima Moallim og Hamid Zénati, kuratert av Myriam Amroun og Natasha Marie Llorens. Tittelen er hentet fra Sara Nadal-Melsiós bok «Europe and the Wolf»: en ulvetone er en uregelmessig vibrasjon i et instrument, der strengene og instrumentets kropp kommer hverandre så nær at de verken stemmer eller smelter sammen. Verkene i utstillingen bærer lignende spenninger og plasserer seg med vilje i utkanten av etablerte nasjonale og sosiopolitiske fortellinger.\n\nOmvisningen er søndag 13. desember kl. 13.00–14.00 i Tromsø Kunstforening, Mellomvegen 82. [Se arrangementet på kunstforeningens nettside](https://www.tromsokunstforening.no/events/guided-tour-in-wolf-tones-des)."
+  },
+  "en": {
+    "title": "Guided tour in Wolf Tones (Eng/No)",
+    "lead": "A guided tour of the exhibition Wolf Tones at Tromsø Kunstforening, with free waffles, coffee and tea afterwards.",
+    "text": "Welcome to a guided tour of the exhibition Wolf Tones at Tromsø Kunstforening. The tour lasts about half an hour, and afterwards we serve waffles, coffee and tea for free. Language: Norwegian or English depending on the audience.\n\nThe exhibition features works by Marsil Andjelov Al Mahamid, Hanan Benammar, Kamil Dossar, Laila Hida, Fatima Moallim and Hamid Zénati, curated by Myriam Amroun and Natasha Marie Llorens. The title is drawn from Sara Nadal-Melsió's book Europe and the Wolf: a wolf tone is an irregular vibration that can occur in a musical instrument, arising when the vibrations of the strings and the instrument's wooden body come so close that they neither harmonise nor merge. The works in Wolf Tones hold similar tensions, moving along the edges of established national and socio-political narratives.\n\nThe tour takes place on Sunday 13 December from 13:00 to 14:00 at Tromsø Kunstforening, Mellomvegen 82. [See the event on the gallery's website](https://www.tromsokunstforening.no/events/guided-tour-in-wolf-tones-des)."
+  },
+  "bilde": "https://cdn.sanity.io/images/ob088ud4/production/d29fd6c8ef2c9f24c3ad175dc9ec44fb5ac6d2ab-1080x1440.jpg",
+  "bildetekst_no": "Arrangørens bilde for omvisningen i «Ulvetoner».",
+  "bildetekst_en": "The organiser's image for the guided tour in Wolf Tones.",
+  "kilde_navn": "Tromsø Kunstforening",
+  "kilde_url": "https://www.tromsokunstforening.no/events/guided-tour-in-wolf-tones-des",
+  "status": "publisert"
+}
