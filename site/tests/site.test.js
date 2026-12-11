@@ -139,6 +139,29 @@ test('one showing: the time stays on the card', () => {
 /* Eitt arrangement = éi side (Henrik 2026-12-10). Kjeldearkivet har eitt kort
    per framsyning; sida skal vere produksjonen, med heile speleplanen, og dei
    andre framsynings-id-ane skal videresende dit i staden for å bli eigne sider. */
+/* Hovudkortet kan mangle pris: fyrste framsyning kan vere utgått og dermed
+   uverifiserbar, medan dei seinare framsyningane har kjeldebelagt pris. Då skal
+   gruppesida ta prisen frå fyrste kort som har han — elles forsvinn prisrada
+   sjølv om nesten alle korta har pris. (målt 2026-12-11, markens-grøde 08.–17.12.) */
+test('group price falls back to the first card that has one', () => {
+  const { groupEvents } = require('../lib/events');
+  const base = { status:'publisert', sted:'Aurora kino', kategori:['Film'], gratis:false,
+    kilde_url:'https://example.test/f/utan-pris-film', no:{tittel:'Utan pris',ingress:'',tekst:'Ein film.'},
+    en:{title:'Without price',lead:'',text:'A film.'} };
+  const groups = groupEvents([
+    {...base, id:'2026-12-08-utan-pris', start:'2026-12-08T12:00', pris:''},
+    {...base, id:'2026-12-11-utan-pris', start:'2026-12-11T12:00', pris:'165 kr (ordinær); 145 kr (honnør)'}
+  ]);
+  assert.equal(groups.length, 1, 'same kilde_url skal gje éi side');
+  assert.equal(groups[0].id, '2026-12-08-utan-pris', 'fyrste framsyning er framleis side-id');
+  assert.match(groups[0].pris, /^165 kr/, 'prisen skal kome frå fyrste kort som har han');
+  const page = render.eventPage('no', groups[0], groups);
+  assert.match(page, /Pris<\/dt><dd>165 kr/, 'prisrada manglar på gruppesida');
+  // Ingen kort i gruppa har pris → framleis inga prisrad.
+  const uten = groupEvents([{...base, id:'2026-12-09-utan-pris', start:'2026-12-09T12:00', pris:''}]);
+  assert.equal(String(uten[0].pris || '').trim(), '', 'tom pris skal bli ståande tom');
+});
+
 test('one page per production: showings merge into a schedule, aliases redirect', () => {
   const { groupEvents } = require('../lib/events');
   const base = { status:'publisert', sted:'Aurora kino', sted_kort:'Aurora kino', kategori:['Film'], gratis:false,

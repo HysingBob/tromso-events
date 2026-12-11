@@ -57,10 +57,20 @@ function groupEvents(list) {
       const la=((a.no&&a.no.tittel)||'').length, lb=((b.no&&b.no.tittel)||'').length;
       return la-lb || String(a.start).localeCompare(String(b.start));
     })[0] || first;
+    /* Prisen er eit felt som kan mangle på hovudkortet sjølv om produksjonen
+       har han: hovudkortet er fyrste framsyning, og ei utgått framsyning kan
+       ikkje kjeldeverifiserast (tom pris etter standarden). Då ville gruppesida
+       rendra inga prisrad sjølv om 8 av 9 kort har kjeldebelagt pris (målt
+       2026-12-11: markens-grøde 08.–17.12.). Ta prisen frå fyrste kort som
+       faktisk har han; teksten og resten av felta kjem framleis frå `head`. */
+    const prisKort = String(head.pris || '').trim()
+      ? head
+      : (group.find(e => String(e.pris || '').trim()) || head);
     out.push({
       ...head,
       id: first.id,
       start: first.start,
+      pris: prisKort.pris || '',
       slutt: last.slutt || last.start,
       visningstider: showings.map(s => s.start),
       datoer: [...new Set(showings.map(s => s.day))],
