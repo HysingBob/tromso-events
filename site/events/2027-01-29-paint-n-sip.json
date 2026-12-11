@@ -1,0 +1,30 @@
+{
+  "id": "2027-01-29-paint-n-sip",
+  "start": "2027-01-29T18:00",
+  "slutt": "2027-01-29T20:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "pris": "445 kr per person",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Paint´n Sip",
+    "ingress": "Paint´n Sip er tilbake i Tromsø: en kveld med maling, latter og god stemning, der ingen forkunnskaper kreves.",
+    "tekst": "Bli med på en hyggelig kveld fylt med maling, latter og god stemning. Her trenger du ingen forkunnskaper eller kunstneriske ferdigheter, bare lysten til å prøve noe nytt.\n\nPrisen inkluderer to timer med instruksjon, maling, moro og alt av nødvendig utstyr. Kunstverket ditt får du med deg hjem. Drikkevarer kjøper dere på stedet.\n\nPrisen er 445 kr per person. Kvelden er fredag 29. januar 2027 kl. 18.00–20.00 på Bryggeriet Scene. [Les mer og kjøp billetter hos arrangøren](https://www.bryggerietscene.no/program2/paintn-sip)."
+  },
+  "en": {
+    "title": "Paint´n Sip",
+    "lead": "Paint´n Sip is back in Tromsø: an evening of painting, laughter and good company, with no experience required.",
+    "text": "Join a pleasant evening filled with painting, laughter and a good atmosphere. You need no prior experience or artistic skills here, only the urge to try something new.\n\nThe price includes two hours of instruction, paint, fun and all the necessary equipment. You take your artwork home with you. Drinks are bought on site.\n\nThe price is NOK 445 per person. The evening is on Friday 29 January 2027, 18:00–20:00, at Bryggeriet Scene. [Read more and buy tickets from the organiser](https://www.bryggerietscene.no/program2/paintn-sip)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/695e1c1ed7d5e07497286289/1796897103036-8Z99WFC6D4EU0Y3B3SI6/Facebook+forsidebilder.png",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørbilde for Paint´n Sip.",
+  "bildetekst_en": "Organiser image for Paint´n Sip.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/paintn-sip",
+  "status": "publisert"
+}
