@@ -566,18 +566,35 @@ function eventPage(lang,e,all,now=new Date()) {
   const imageAlt=e[`bildetekst_${lang}`]||'';
   /* Sida er produksjonen, ikkje framsyninga: dato-feltet spenner over heile
      speleperioden, og speleplanen under facts listar kvar dag. (Henrik 2026-12-10) */
-  const days=Array.isArray(e.datoer)&&e.datoer.length?e.datoer:[String(e.start).slice(0,10)];
+  /* Dagane kjem frå framsyningane når kortet ikkje har `datoer` (rå event-
+     objekt i testar og enkeltoppslag): elles ville ei fleirdagars produksjon
+     bli handsama som éindagars, og Tid-feltet måtte liste alle dagane sjølv. */
+  const alleFramsyningar=Array.isArray(e._showings)&&e._showings.length?e._showings:require('./events').showingsOf(e);
+  const days=Array.isArray(e.datoer)&&e.datoer.length?e.datoer:[...new Set(alleFramsyningar.map(s=>s.day))].sort();
   const today=require('./events').osloNow(now).slice(0,10);
   const runDays=days.filter(d=>d>=today);
   const shownDays=runDays.length?runDays:days;
-  const dateFact=shownDays.length>1?`${date(shownDays[0],lang)} – ${date(shownDays[shownDays.length-1],lang)}`:date(e.start,lang);
+  /* Ein attverande dag: Dato skal vere den dagen, ikkje produksjonens fyrste
+     framsyning. `e.start` er fyrste framsyning i gruppa og kan liggje månader
+     attende (pensjonskuppet viste «9. november 2026» medan han spela 11.–16.12;
+     velkommen-til-familien «24. november 2026»; målt 11.12.2026). */
+  const dateFact=shownDays.length>1?`${date(shownDays[0],lang)} – ${date(shownDays[shownDays.length-1],lang)}`:date(shownDays[0],lang);
+  /* Tid-feltet skal berre vise framsyningar ein kan gå på: bygg det av dei
+     faktiske framsyningane filtrert på dei dagane sida viser (`shownDays`).
+     Ufiltrert `visningstider` rada opp passerte datoar — velkommen-til-familien
+     viste «24/11 14:30, 11/12 14:30» og pensjonskuppet tolv innslag med november
+     med, sjølv når berre éin dag stod att (målt 11.12.2026). */
+  const shownSet=new Set(shownDays);
+  const shownFramsyningar=alleFramsyningar.filter(s=>shownSet.has(s.day));
+  const shownTimes=[...new Set(shownFramsyningar.map(s=>s.start.slice(11,16)))].join(', ');
   /* Strek berre når Tid-feltet gjeld éin dag og kjelda faktisk oppgir ein slutt
-     som er ulik starten. Eit Tid-felt som listar fleire dagar skal aldri ha
-     strek: der er slutt-klokka gjetting om kva framsyning ho høyrer til
-     (pensjonskuppet og bitter-jul rendra «12:00–12:00», målt 11.12.2026). */
-  const tidDagar=new Set((Array.isArray(e.visningstider)&&e.visningstider.length?e.visningstider:[e.start]).map(v=>String(v).slice(0,10)));
-  const tidsspenn=(tidDagar.size===1&&e.slutt&&time(e.slutt)!==time(e.start))?'–'+time(e.slutt):'';
-  const timeFact=shownDays.length>1?dayTimes(e,shownDays[0]):eventTimes(e,lang)+tidsspenn;
+     som er ulik framsyninga streken heng etter. Eit Tid-felt som listar fleire
+     dagar skal aldri ha strek: der er slutt-klokka gjetting om kva framsyning
+     ho høyrer til (pensjonskuppet og bitter-jul rendra «12:00–12:00»). */
+  const tidDagar=new Set(shownFramsyningar.map(s=>s.day));
+  const tidStart=shownFramsyningar.length?shownFramsyningar[0].start:e.start;
+  const tidsspenn=(tidDagar.size===1&&e.slutt&&time(e.slutt)!==time(tidStart))?'–'+time(e.slutt):'';
+  const timeFact=shownDays.length>1?dayTimes(e,shownDays[0]):(shownTimes||eventTimes(e,lang))+tidsspenn;
   const detail=`<nav class="breadcrumb"><a href="${root(lang)}">${tr(lang,'Alle arrangementer','All events')}</a><span aria-hidden="true"> / </span>${esc(title)}</nav><article class="detail" data-sted="${esc(e.sted||'')}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}"><div class="detail-art"><img class="hero-image" src="${esc(heroArt(e))}" alt="${esc(imageAlt)}" width="1500" height="1000">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="detail-heading"><p class="eyebrow">${esc((e.kategori||[]).map(x=>cats.find(c=>c.key===x)?.[lang]||x).join(' · '))}</p><h1>${esc(title)}</h1>${lead?`<p class="lead">${esc(lead)}</p>`:''}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL – IKKE ET REELT ARRANGEMENT','FICTIONAL EXAMPLE – NOT A REAL EVENT')}</span>`:''}${archived?`<p class="archive-label">${tr(lang,'Arkivert arrangement','Archived event')}</p>`:''}</div><dl class="facts">${fact(tr(lang,'Dato','Date'),dateFact)}${fact(tr(lang,'Tid','Time'),timeFact)}${fact(tr(lang,'Sted','Venue'),e.sted)}${fact(tr(lang,'Adresse','Address'),e.adresse)}${fact(tr(lang,'Pris','Price'),e.gratis?tr(lang,'Gratis','Free'):priceText(e.pris,lang))}${fact(tr(lang,'Aldersgrense','Age limit'),ageLimit(e.aldersgrense,lang))}</dl>${scheduleBlock(e,lang,shownDays)}<div class="story">${(body||'').split(/\n\n/).filter(Boolean).map(p=>`<p>${inline(p)}</p>`).join('')}</div>${e.kilde_url&&!e.eksempel?`<a class="ticket-link" href="${esc(e.kilde_url)}" target="_blank" rel="noopener noreferrer">${tr(lang,'Billetter og mer info','Tickets and more information')} <span aria-hidden="true">↗</span></a><p class="ticket-note">${tr(lang,'Billettstatus er ikke kontrollert for alle arrangementer. Se arrangørens side for oppdatert informasjon.','Ticket availability is not checked for every event — check with the organiser.')}</p>`:''}${e.eksempel?`<p class="source-note">${tr(lang,'Eksempeltekst og plassholderbilde laget for tromsø.net. Ingen virkelig arrangør eller billettsalg.','Sample text and placeholder image created for tromsø.net. No real organiser or tickets.')}</p>`:sourceNote(e,lang)}</article><section class="related"><div class="results-head"><h2>${tr(lang,'Mer som skjer samme dag','More on the same day')}</h2></div>${related.length?`<div class="event-grid">${related.map(x=>card(x,lang,now)).join('')}</div>`:`<p>${tr(lang,'Ingen andre arrangementer denne dagen ennå.','No other events that day yet.')}</p>`}</section>`;
   return shell(lang,title,detail,eventUrl(e,lang==='no'?'en':'no'),'','page-event',catSlug(e.kategori));
 }

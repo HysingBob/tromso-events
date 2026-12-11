@@ -122,8 +122,13 @@ test('ISO showtimes never land raw on the card', () => {
   assert.doesNotMatch(cardHtml,/card-meta">[^<]*T\d{2}:/);
   assert.doesNotMatch(cardHtml,/\d\d\/\d\d/, 'fleire dagar: ingen dato på kortet');
   const pageHtml = render.eventPage('no',event,[event]);
-  assert.match(pageHtml,/20\/05 18:00/);
+  // Fleirdagars produksjon: Dato er eit spenn, Tid er fyrste attverande dag
+  // (datoveljaren ligg i speleplanen), og ingen rå ISO-verdi kjem ut.
+  assert.match(pageHtml,/Dato<\/dt><dd>20\. mai 2027 – 22\. mai 2027/, 'fleirdagars Dato skal vere eit spenn');
+  assert.match(pageHtml,/Tid<\/dt><dd>18:00/, 'Tid skal vise fyrste attverande dag sine tider');
   assert.doesNotMatch(pageHtml,/<dt>Tid<\/dt><dd>[^<]*T\d{2}:/);
+  assert.doesNotMatch(pageHtml,/<dt>Tid<\/dt><dd>[^<]*\d\d\/\d\d/, 'fleirdagars Tid skal ikkje liste datoar');
+  assert.equal((pageHtml.match(/<time datetime="2027-05-2[012]">/g)||[]).length,3,'speleplanen skal liste alle tre dagane');
 });
 
 test('one showing: the time stays on the card', () => {
@@ -187,6 +192,30 @@ test('no synthetic end time: slutt only from source, Tid without dash across day
     datoer:['2026-12-20'], visningstider:['2026-12-20T18:00']};
   const single = render.eventPage('no', ein, [ein]);
   assert.match(single, /Tid<\/dt><dd>18:00–19:00/, 'kjeldebelagt slutt skal framleis gje strek');
+});
+
+/* Når berre éin framsyningdag står att, skal Dato og Tid handle om den dagen —
+   ikkje om produksjonens fyrste (passerte) framsyning. Målt 11.12.2026:
+   velkommen-til-familien viste Dato «24. november 2026» og Tid
+   «24/11 14:30, 11/12 14:30»; pensjonskuppet viste Dato «9. november 2026» og
+   tolv Tid-innslag med november med. */
+test('Dato and Tid follow the remaining day, not the first showing', () => {
+  const { groupEvents } = require('../lib/events');
+  const base = { status:'publisert', sted:'Aurora kino', kategori:['Film'], gratis:false,
+    kilde_url:'https://example.test/f/ein-dag-att', no:{tittel:'Ein dag att',ingress:'',tekst:'Ein film.'},
+    en:{title:'One day left',lead:'',text:'A film.'} };
+  const groups = groupEvents([
+    {...base, id:'2026-11-24-ein-dag-att', start:'2026-11-24T14:30', visningstider:['2026-11-24T14:30','2026-11-24T20:00']},
+    {...base, id:'2026-12-11-ein-dag-att', start:'2026-12-11T14:30', visningstider:['2026-12-11T14:30']}
+  ]);
+  const now = new Date('2026-12-11T07:00:00Z');
+  const page = render.eventPage('no', groups[0], groups, now);
+  assert.match(page, /Dato<\/dt><dd>11\. desember 2026/, 'Dato skal vere attverande dag');
+  assert.match(page, /Tid<\/dt><dd>14:30/, 'Tid skal berre vise attverande dag sine tider');
+  assert.doesNotMatch(page, /24\/11/, 'passerte framsyningar skal ikkje stå i Tid');
+  const en = render.eventPage('en', groups[0], groups, now);
+  assert.match(en, /Date<\/dt><dd>11 December 2026/, 'EN-dato skal òg følgje attverande dag');
+  assert.doesNotMatch(en, /24\/11/, 'EN-Tid skal heller ikkje liste passerte framsyningar');
 });
 
 test('one page per production: showings merge into a schedule, aliases redirect', () => {
