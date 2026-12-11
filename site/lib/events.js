@@ -3,7 +3,11 @@ const path = require('node:path');
 const zone = 'Europe/Oslo';
 const fmt = new Intl.DateTimeFormat('sv-SE', {timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function osloNow(date = new Date()) { return fmt.format(date).replace(' ','T'); }
-function eventStatus(event, now = new Date()) { return (event.slutt || event.start) > osloNow(now) ? 'upcoming' : 'past'; }
+/* «slutt» finst berre når kjelda oppgir han (2026-12-11). Slutten av ein
+   speleperiode er noko anna: han er siste framsyning i gruppa og ligg i det
+   interne feltet «siste». Status og datofilter må bruke «siste», elles ville
+   ein fleirdagars produksjon bli «past» så snart fyrste framsyning er over. */
+function eventStatus(event, now = new Date()) { return (event.siste || event.slutt || event.start) > osloNow(now) ? 'upcoming' : 'past'; }
 
 /* Ei framsyning er ein dato pluss eit klokkeslett. «visningstider» kan halde
    reine klokkeslett («17:30», kinopresedensen) eller fulle ISO-verdiar
@@ -71,7 +75,12 @@ function groupEvents(list) {
       id: first.id,
       start: first.start,
       pris: prisKort.pris || '',
-      slutt: last.slutt || last.start,
+      /* Berre kjeldebelagt slutt. Syntetisk slutt (= starten på siste framsyning)
+         gav «12:00–12:00» i Tid-feltet på sider som listar fleire dagar
+         (pensjonskuppet, bitter-jul; målt 11.12.2026). Slutten av speleperioden
+         ligg i «siste» og blir ikkje rendra som eit klokkespenn. */
+      slutt: last.slutt || '',
+      siste: last.slutt || last.start,
       visningstider: showings.map(s => s.start),
       datoer: [...new Set(showings.map(s => s.day))],
       _showings: showings,

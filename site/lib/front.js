@@ -88,7 +88,7 @@ function skjerIDag(lang, upcoming, now = new Date()) {
   /* Eit arrangement spelar kanskje berre éin av dagane i lista si — då høyrer
      kortet til den dagen. (Henrik 2026-12-10) */
   const daysOf = e => Array.isArray(e.datoer) && e.datoer.length ? e.datoer : [e.start.slice(0, 10)];
-  const live = front.filter(e => daysOf(e).includes(today) && (e.slutt || e.start).slice(0, 16) >= `${today}T00:00`);
+  const live = front.filter(e => daysOf(e).includes(today) && (e.siste || e.slutt || e.start).slice(0, 16) >= `${today}T00:00`);
   const { card } = require('./render');
   const pick = (list) => {
     // Raudskap over kategoriar: gå gjennom lista og hopp over meir enn éi

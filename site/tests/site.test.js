@@ -162,6 +162,33 @@ test('group price falls back to the first card that has one', () => {
   assert.equal(String(uten[0].pris || '').trim(), '', 'tom pris skal bli ståande tom');
 });
 
+/* Syntetisk slutt er fjerna (2026-12-11): eit gruppe-samandrag sette slutt =
+   starten på siste framsyning, og Tid-feltet rendra «12:00–12:00» på sider som
+   listar fleire dagar (pensjonskuppet, bitter-jul). Slutt skal berre finnast når
+   kjelda oppgir han; slutten av speleperioden ligg i det interne feltet «siste». */
+test('no synthetic end time: slutt only from source, Tid without dash across days', () => {
+  const { groupEvents, eventStatus } = require('../lib/events');
+  const base = { status:'publisert', sted:'Aurora kino', kategori:['Film'], gratis:false,
+    kilde_url:'https://example.test/f/utan-slutt', no:{tittel:'Utan slutt',ingress:'',tekst:'Ein film.'},
+    en:{title:'Without end',lead:'',text:'A film.'} };
+  const groups = groupEvents([
+    {...base, id:'2026-12-08-utan-slutt', start:'2026-12-08T12:00', visningstider:['2026-12-08T12:00']},
+    {...base, id:'2026-12-11-utan-slutt', start:'2026-12-11T12:00', visningstider:['2026-12-11T12:00']}
+  ]);
+  assert.equal(String(groups[0].slutt || ''), '', 'kjelda oppgir ingen slutt → feltet skal vere tomt');
+  assert.equal(groups[0].siste, '2026-12-11T12:00', 'siste framsyning er slutten av speleperioden');
+  assert.equal(eventStatus(groups[0], new Date('2026-12-10T08:00:00Z')), 'upcoming',
+    'gruppa er framleis kommande sjølv om fyrste framsyning er over');
+  const page = render.eventPage('no', groups[0], groups);
+  assert.doesNotMatch(page, /Tid<\/dt><dd>[^<]*–/, 'fleirdagars Tid skal ikkje ha strek');
+
+  // Kjeldebelagt slutt på éin dag skal framleis gje strek.
+  const ein = {...base, id:'2026-12-20-ein-kveld', start:'2026-12-20T18:00', slutt:'2026-12-20T19:00',
+    datoer:['2026-12-20'], visningstider:['2026-12-20T18:00']};
+  const single = render.eventPage('no', ein, [ein]);
+  assert.match(single, /Tid<\/dt><dd>18:00–19:00/, 'kjeldebelagt slutt skal framleis gje strek');
+});
+
 test('one page per production: showings merge into a schedule, aliases redirect', () => {
   const { groupEvents } = require('../lib/events');
   const base = { status:'publisert', sted:'Aurora kino', sted_kort:'Aurora kino', kategori:['Film'], gratis:false,
