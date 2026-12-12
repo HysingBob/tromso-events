@@ -411,6 +411,17 @@ const stripPriceLabel = (s) => {
   // Segmenta kjem med delaren sin («165 kr;») — han skal ikkje på kortet.
   return out.replace(/[\s;,.:–-]+$/, '').trim();
 };
+// Rolle-etikett som tyder «ikkje ordinærpris»: medlemskap, sesongkort, rabatt.
+// Kjem han FØRE beløpet, er segmentet ikkje ein ordinærpris og skal ikkje på
+// kortet (Publisher 12.12: eit prøvemedlemskap skal ikkje stå som ordinærpris;
+// «440 kr (380 kr for studenter …)» har tomt felt og er framleis ordinær).
+const RESTRICTED_LED = /medlem|sesong|semester|student|honn[øo]r|barn|familie|ungdom|\bung\b|under|pensjon|uf[øo]r|senior/i;
+const restrictedSegment = (seg) => {
+  const label = String(seg || '').split(/\d/)[0];   // berre det som står før beløpet
+  // «Ikke-medlem: 1 699 kr» er den opne prisen, ikkje ein medlemspris.
+  if (/(?:ikke|ikkje)[-\s]?medlem|non[-\s]?member/i.test(label)) return false;
+  return RESTRICTED_LED.test(label);
+};
 // Del segmentet ETTER priceText (omsetjinga skjer per segment) so eit omsett
 // ledd aldri blir klipt midt i.
 const cardPrice = (value, lang) => {
@@ -423,12 +434,14 @@ const cardPrice = (value, lang) => {
   if (!withAmount.length) return stripPriceLabel(priceText(v, lang));
   const led = withAmount.filter((s) => ORDINARY_LED.test(s));
   // Lengste treff vinn: «Ordinærpris voksen» slår eit laust «voksen». Utan treff:
-  // fyrste segment med eit prisbeløp (spec, ikkje lengste — kvalifikatorar som
-  // «inkl. 20 kr gebyr» er lengre utan å vere prisen).
+  // fyrste segment med eit prisbeløp som ikkje er merkt som medlemskap/rabatt
+  // (spec, ikkje lengste — kvalifikatorar som «inkl. 20 kr gebyr» er lengre utan
+  // å vere prisen). Er ALLE segmenta merkte, viser kortet inga prisrad.
+  const opne = withAmount.filter((s) => !restrictedSegment(s));
   const seg = led.length
     ? led.slice().sort((a, b) => b.length - a.length)[0]
-    : withAmount[0];
-  return stripPriceLabel(priceText(seg, lang));
+    : (opne[0] || '');
+  return seg ? stripPriceLabel(priceText(seg, lang)) : '';
 };
 const dayName = (value,lang)=>new Intl.DateTimeFormat(lang==='no'?'nb-NO':'en-GB',{weekday:'long'}).format(new Date(value.slice(0,10)+'T12:00:00Z'));
 const imageUrl = (value)=>/^https?:\/\//i.test(String(value||'')) ? String(value) : `/${String(value||'').replace(/^\/+/, '')}`;

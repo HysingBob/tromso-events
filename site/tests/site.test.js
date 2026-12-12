@@ -307,7 +307,14 @@ test('card: berre ordinærprisen, aldri heile lista', () => {
   assert.equal(meta('390 kr + avgift; 320 kr + avgift for studenter og honnør'), '390 kr + avgift',
     'utan rolleledd: fyrste beløp, kvalifikatoren står att');
   assert.equal(meta('650 kr; under 16 år: 450 kr'), '650 kr');
-  assert.equal(meta('Prøvemedlemskap: 160 kr; høstsemester: 400 kr; student/honnør: 200 kr'), '160 kr');
+  // Medlemskap/sesong/rabatt er ikkje ein ordinærpris: er ALLE ledda merkte,
+  // viser kortet inga prisrad (Publisher 12.12; twin-peaks-prisen 08.12).
+  assert.equal(meta('Prøvemedlemskap: 160 kr; høstsemester: 400 kr; student/honnør: 200 kr'), '',
+    'medlemskap/sesong/student er ikkje ordinærpris — tom rad, ikkje «160 kr»');
+  assert.equal(meta('Medlemskap 200 kr; sesongkort 1200 kr'), '', 'berre medlemsledd gjev inga pris');
+  assert.equal(meta('Voksen 130 kr; under 16 år: 450 kr'), '130 kr', 'voksen er ordinærpris');
+  assert.equal(meta('Voksen 130 kr; medlem 100 kr'), '130 kr', 'ordinærleddet vinn over medlemsleddet');
+  assert.equal(meta('Ikke-medlem: 1 699 kr'), '1 699 kr', 'ikkje-medlem ER den opne prisen');
   // Formene som faktisk står i repo-events (målt 12.12): «(ordinærbillett)» 52
   // gonger, «(ordinær)» 57 — begge er rolle, ikkje prisopplysning.
   assert.equal(meta('165 kr (ordinærbillett)'), '165 kr');
