@@ -3,14 +3,18 @@ const assert = require('node:assert/strict');
 const { tagText, statCard, frontPage, tabs, weatherNow, skjerIDag } = require('../lib/front');
 const now = require('../src/_data/now.json');
 
-test('tag text: day length, mørketid and midnight sun are calculated', () => {
+test('weather tag carries temperature only — the sun/moon line is gone', () => {
+  // Henrik 2026-12-12: sol/måne-linja er droppa (ho las òg feil i mørketida).
   const dag = tagText('no', { weather:{temperature:1}, light:{ day_length:302, day_change:-10 } });
-  assert.match(dag.note, /Dagen er 5 t 2 min/);
-  assert.match(dag.note, /10 min kortere enn i går/);
+  assert.equal(dag.temp, '1°');
+  assert.equal(dag.note, undefined);
   const morketid = tagText('no', { weather:{}, light:{ polar:{ kind:'polar_night', days:63 } } });
-  assert.match(morketid.note, /Sola tilbake om 63 dager/);
-  const midnatt = tagText('en', { weather:{}, light:{ polar:{ kind:'midnight_sun', days:21 } } });
-  assert.match(midnatt.note, /The sun sets again in 21 days/);
+  assert.equal(morketid.note, undefined);
+});
+
+test('now.json holds no sun/moon keys any more', () => {
+  assert.equal('light' in now, false);
+  assert.equal('moon' in now, false);
 });
 
 test('a missing source hides the card instead of inventing a number', () => {

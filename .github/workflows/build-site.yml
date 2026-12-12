@@ -29,6 +29,16 @@ jobs:
           cache-dependency-path: site/package-lock.json
       - name: Install dependencies
         run: npm ci --prefix site
+      - name: Refresh front-page data (weather + population)
+        # Var eigen cron (refresh.yml, 13,43 * * *) — GitHub throttla han til ~2
+        # køyringar i døgnet, så frontdata var opptil eit døgn gamle. No hentar
+        # den daglege rebuilden ferske tal; eit MET-avbrot skal ikkje stoppe
+        # publisering. Berre på schedule/dispatch — elles ville kvar push henta,
+        # committa og trigga ein ny build: endelaus løkke.
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: node scripts/fetch-now.js
+        working-directory: site
       - name: Check templates and event data
         run: npm test --prefix site
       - name: Build static pages
@@ -40,10 +50,20 @@ jobs:
           rm -rf docs/no docs/en docs/assets docs/images
           cp -a site/_site/. docs/
           git add -A docs/index.html docs/no docs/en docs/assets docs/images
+          # now.json er byggjeinn — når han er ferska (schedule), følgjer han med i
+          # same commit. Aldri eiga køyring: då ville push trigga ny build i det uendelege.
+          git add site/src/_data/now.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email 'github-actions[bot]@users.noreply.github.com'
             git commit -m 'chore: rebuild map calendar'
-            git pull --rebase origin main
-            git push origin main
+            for attempt in 1 2 3 4 5; do
+              git rebase --abort 2>/dev/null || true
+              git pull --rebase --autostash --quiet origin main || true
+              if git push --quiet origin HEAD:main; then echo "Push OK (forsøk $attempt)."; exit 0; fi
+              echo "Push avvist (forsøk $attempt) — prøver igjen om $((attempt * 5))s."
+              sleep $((attempt * 5))
+            done
+            echo "Push feila fem gonger — main flytta seg heile tida." >&2
+            exit 1
           fi

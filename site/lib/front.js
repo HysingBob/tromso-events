@@ -30,27 +30,16 @@ const YR_TROMSO = 'https://www.yr.no/en/forecast/daily-table/1-305409/Norway/Tro
 const osloHm = iso => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Oslo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(iso ? new Date(iso) : new Date());
 const symbolSvg = code => `/assets/yr/${encodeURIComponent(String(code || 'clearsky_day'))}.svg`;
 
-/* ---------- teksten under talet: daglengd, mørketid, midnattssol ---------- */
-function fmtDayLen(min) {
-  const h = Math.floor(min / 60), m = Math.round(min % 60);
-  return `${h} t ${m} min`;
-}
+/* ---------- teksten under talet ---------- */
+/* Sol- og månelinja (daglengd, mørketid, midnattssol) er fjerna 2026-12-12:
+ * Henrik slutta å bruke han, og han las feil i mørketida («Sola går ned igjen
+ * om 34 dagar»). Panelet viser temperatur, vind og Yr-kjelda — ikkje meir. */
 function tagText(lang, now) {
-  if (!now) return { temp: '', note: '' };
-  const w = now.weather || {}, l = now.light || {}, moon = now.moon || {};
+  if (!now) return { temp: '' };
+  const w = now.weather || {};
   const temp = w.temperature != null ? `${Math.round(w.temperature)}°` : '';
-  let note = '';
-  if (l.polar && l.polar.kind === 'polar_night' && l.polar.days != null) {
-    note = tr(lang, `Sola tilbake om ${l.polar.days} dager`, `Sun returns in ${l.polar.days} days`);
-  } else if (l.polar && l.polar.kind === 'midnight_sun' && l.polar.days != null) {
-    note = tr(lang, `Sola går ned igjen om ${l.polar.days} dager`, `The sun sets again in ${l.polar.days} days`);
-  } else if (l.day_length != null) {
-    const c = l.day_change != null ? ` · ${Math.abs(Math.round(l.day_change))} min ${l.day_change < 0 ? tr(lang, 'kortere', 'shorter') : tr(lang, 'lengre', 'longer')} ${tr(lang, 'enn i går', 'than yesterday')}` : '';
-    note = `${tr(lang, 'Dagen er', 'Day length')} ${fmtDayLen(l.day_length)}${c}`;
-  }
-  return { temp, note };
+  return { temp };
 }
-
 /* ---------- panelet ---------- */
 function weatherNow(lang, now) {
   const w = now?.weather || {};
@@ -67,7 +56,7 @@ function weatherNow(lang, now) {
     ? `<span class="weather-wind">${esc(tr(lang, 'vind', 'wind'))} ${num(lang, w.wind)} m/s</span>`
     : '';
   return `<div class="front-hero"><section class="weather-now" data-lat="69.649" data-lon="18.956" data-lang="${lang}" aria-label="${esc(tr(lang, 'Været i Tromsø nå', 'Weather in Tromsø now'))}">
-  <div class="weather-main">${icon}<div class="weather-facts">${temp}<div class="weather-sub">${wind}${t.note ? `<span class="weather-note">${esc(t.note)}</span>` : ''}</div></div></div>
+  <div class="weather-main">${icon}<div class="weather-facts">${temp}<div class="weather-sub">${wind}</div></div></div>
   <p class="weather-credit"><a href="${YR_TROMSO}" rel="noopener noreferrer">${esc(tr(lang, 'Været nå i Tromsø', 'Weather now in Tromsø'))} — Yr</a>${upd ? ` · <span class="weather-updated">${esc(tr(lang, 'oppdatert', 'updated'))} ${esc(upd)}</span>` : ''}</p>
 </section><script src="/assets/weather-live.js" defer></script></div>`;
 }
