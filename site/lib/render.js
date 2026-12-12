@@ -374,6 +374,62 @@ const priceFalls = (value) => {
     return rest.length ? { segment: seg.trim(), rest } : null;
   }).filter(Boolean);
 };
+// Kortet viser berre ordinærprisen (Henrik 12.12: «too much price information on
+// the movie cards … just the ordinary price»). Heile den kjeldebelagte strengen
+// held fram på arrangementssida — dette er berre kva rutenettkortet trekkjer ut.
+//   «165 kr (ordinær); 145 kr (honnør og barn)» → «165 kr»
+//   «Voksen 130 kr; under 16 år: 450 kr»       → «130 kr»
+//   «390 kr + avgift; 320 kr …»                → «390 kr + avgift»
+const ORDINARY_LED = /\b(ordin(?:æ|ae)r|standard|voksen|vaksne|adult|ordinary)\b/i;
+// Ordførekomstar som er prisopplysning, ikkje rolle-etikett — dei skal stå att.
+const PRICE_KEEP = new Set(['nok', 'kr', 'kroner', 'inkl', 'ekskl', 'maks', 'min', 'ca', 'fra', 'frå', 'from', 'og', 'and', '+']);
+// Rolla kan stå i parentes etter beløpet: «165 kr (ordinærbillett)» → «165 kr».
+// Ei parentes som er prisopplysning om sjølve beløpet («(inkl. mva)»,
+// «(inkl. 20 kr gebyr)») skal stå; ei som er ein annan pris eller rolle skal bort.
+const PRICE_QUALIFIER_PAREN = /^(?:inkl|ekskl|mva|gebyr|tjenestegebyr|billettavgift|avgift)\b/i;
+const ROLE_WORD = /\b(ordin\w*|standard\w*|voksen|vaksne|honnør|student\w*|barn\w*|ung(?:dom)?\w*|medlem\w*|familie\w*|adult|ordinary)\b/i;
+const ROLE_PAREN = /\(([^)]*)\)/g;
+const stripPriceLabel = (s) => {
+  let out = String(s || '').trim().replace(ROLE_PAREN, (m, inner) => {
+    const t = String(inner).trim();
+    if (PRICE_QUALIFIER_PAREN.test(t)) return m;   // høyrer til beløpet
+    if (ROLE_WORD.test(t) || /\d/.test(t)) return '';  // rolle eller ein annan pris
+    return m;                                      // ukjent: rør han ikkje
+  });
+  // Segmentet kan vere klipt midt i ei parentes (priceSegments delar på «;» og
+  // «,»): «690 kr (arrangørens oppgitte ordinærpris» → kast hale-frå-parentesen.
+  out = out.replace(/\([^)]*$/, '').trim();
+  // «Rolle: 130 kr» / «Trial membership: NOK 160» → «130 kr» / «NOK 160»
+  out = out.replace(/^[^:]{1,40}:\s*(?=(?:NOK\s+)?\d)/, '');
+  // «Voksen 130 kr» → «130 kr» (men «NOK 130» og «inkl. 20 kr» skal stå).
+  // Omsett tekst kan ha valutaordet mellom rolla og talet («Adult NOK 130»).
+  for (;;) {
+    const m = /^([\p{L}][\p{L}.]{0,20})\s+(?=(?:NOK\s+)?\d)/u.exec(out);
+    if (!m || PRICE_KEEP.has(m[1].toLowerCase().replace(/\.$/, ''))) break;
+    out = out.slice(m[1].length).trimStart();
+  }
+  // Segmenta kjem med delaren sin («165 kr;») — han skal ikkje på kortet.
+  return out.replace(/[\s;,.:–-]+$/, '').trim();
+};
+// Del segmentet ETTER priceText (omsetjinga skjer per segment) so eit omsett
+// ledd aldri blir klipt midt i.
+const cardPrice = (value, lang) => {
+  const v = String(value ?? '').trim();
+  if (!v) return '';
+  // «Gratis», «Gratis inngang», «Gratis for medlemmer»: kortet seier berre Gratis.
+  if (/^(?:gratis|free)\b/i.test(v) && !/\d/.test(v)) return tr(lang, 'Gratis', 'Free');
+  const segs = priceSegments(v).map((s) => s.trim()).filter(Boolean);
+  const withAmount = segs.filter((s) => /\d/.test(s));
+  if (!withAmount.length) return stripPriceLabel(priceText(v, lang));
+  const led = withAmount.filter((s) => ORDINARY_LED.test(s));
+  // Lengste treff vinn: «Ordinærpris voksen» slår eit laust «voksen». Utan treff:
+  // fyrste segment med eit prisbeløp (spec, ikkje lengste — kvalifikatorar som
+  // «inkl. 20 kr gebyr» er lengre utan å vere prisen).
+  const seg = led.length
+    ? led.slice().sort((a, b) => b.length - a.length)[0]
+    : withAmount[0];
+  return stripPriceLabel(priceText(seg, lang));
+};
 const dayName = (value,lang)=>new Intl.DateTimeFormat(lang==='no'?'nb-NO':'en-GB',{weekday:'long'}).format(new Date(value.slice(0,10)+'T12:00:00Z'));
 const imageUrl = (value)=>/^https?:\/\//i.test(String(value||'')) ? String(value) : `/${String(value||'').replace(/^\/+/, '')}`;
 // Lokal kopi vinn over arrangørens URL: cdn.*-vertar er blokkerte i forsida
@@ -486,10 +542,17 @@ function card(e,lang,now=new Date()) {
   const metaBits = [];
   if (times) metaBits.push(esc(times));
   if (e.gratis) metaBits.push(`<span class="free">${tr(lang,'Gratis','Free')}</span>`);
-  else if (e.pris) metaBits.push(esc(priceText(e.pris,lang)));
+  else if (e.pris) metaBits.push(esc(cardPrice(e.pris,lang)));
   const meta = metaBits.length
     ? `<p class="card-meta">${metaBits.join(' <span aria-hidden="true">·</span> ')}</p>` : '';
-  return `<a class="event-card" data-variant="${variant}" href="${eventUrl(e,lang)}" data-event data-start="${esc(start)}" data-end="${esc(end)}" data-datoer="${esc(days.join(' '))}" data-time="${timeBucket(start,now)}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}" data-arrangor="${esc(arrangorOf(e))}" data-audience="${esc((e.malgruppe||[]).join('|'))}" data-free="${e.gratis?'1':'0'}" data-sted="${esc(e.sted||'')}"><div class="card-art"><img src="${esc(imageUrl(cardImage))}" alt="${esc(imageAlt)}" loading="lazy" width="750" height="500">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="card-body">${kicker}<h3>${esc(title)}</h3>${meta}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL','FICTIONAL EXAMPLE')}</span>`:''}</div></a>`;
+  /* Éi setning om kva det er, berre på filmkort (Henrik 12.12). Teksten er
+     alt i dataa (ingress/lead, 49–186 teikn) — han var berre ikkje rendra her.
+     Ikkje på andre kategoriar: 383 kort ville blitt prosa. Same linje utan
+     kategori-vakt om Henrik vil ha han overalt. */
+  const cardLead = (e.kategori||[]).includes('Film')
+    ? String((e[lang] && (lang==='no' ? e[lang].ingress : e[lang].lead)) || '').trim() : '';
+  const leadHtml = cardLead ? `<p class="card-lead">${esc(cardLead)}</p>` : '';
+  return `<a class="event-card" data-variant="${variant}" href="${eventUrl(e,lang)}" data-event data-start="${esc(start)}" data-end="${esc(end)}" data-datoer="${esc(days.join(' '))}" data-time="${timeBucket(start,now)}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}" data-arrangor="${esc(arrangorOf(e))}" data-audience="${esc((e.malgruppe||[]).join('|'))}" data-free="${e.gratis?'1':'0'}" data-sted="${esc(e.sted||'')}"><div class="card-art"><img src="${esc(imageUrl(cardImage))}" alt="${esc(imageAlt)}" loading="lazy" width="750" height="500">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="card-body">${kicker}<h3>${esc(title)}</h3>${leadHtml}${meta}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL','FICTIONAL EXAMPLE')}</span>`:''}</div></a>`;
 }
 // Éi klynge med knappar rett under logoen — ingen radoverskrifter, ingen tidsfaner.
 // Målgrupper (Familie) er tekne ut av klynga (Bob 2026-11-12: for vag) — berre

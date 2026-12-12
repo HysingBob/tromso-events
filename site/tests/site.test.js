@@ -282,3 +282,81 @@ test('one page per production: showings merge into a schedule, aliases redirect'
   assert.match(out, /rel="canonical" href="\/no\/hendelse\/2026-12-11-merket-film\/"/);
   assert.match(out, /http-equiv="refresh" content="0; url=\/no\/hendelse\/2026-12-11-merket-film\/"/);
 });
+
+/* Henrik 2026-12-12: «too much price information on the movie cards. I would
+   like just the ordinary price, and then a sentence on what the movie is
+   about. The more detailed price information can come on the event page.»
+   Kortet trekkjer ut ordinærprisen; arrangementssida held heile strengen
+   (priceText uendra — det er den same funksjonen, berre ikkje kalla her). */
+test('card: berre ordinærprisen, aldri heile lista', () => {
+  const base = { id:'2026-12-20-pris-kort', start:'2026-12-20T18:00', sted:'Huset', kategori:['Film'],
+    gratis:false, no:{tittel:'Priskort',ingress:'Ein film om noko.',tekst:''},
+    en:{title:'Price card',lead:'A film about something.',text:''} };
+  const meta = (pris, lang='no') => {
+    const html = render.card({ ...base, pris }, lang, new Date('2026-12-01T08:00:00Z'));
+    const m = html.match(/card-meta">(.*?)<\/p>/);
+    if (!m) return '';
+    const parts = m[1].replace(/<[^>]*>/g, '').split('·').map((s) => s.trim()).filter(Boolean);
+    const last = parts[parts.length - 1] || '';
+    return /^\d\d:\d\d$/.test(last) ? '' : last;  // berre klokkeslett = inga prisrad
+  };
+  assert.equal(meta('165 kr (ordinær); 145 kr (honnør og barn); 140 kr (Ung kulturrabatt 13–19 år)'), '165 kr');
+  assert.equal(meta('Ordinær: 190 kr; student: 130 kr'), '190 kr');
+  assert.equal(meta('Student 130 kr; ordinær 190 kr'), '190 kr', 'ordinærleddet vinn over rekkjefølgja');
+  assert.equal(meta('Voksen 130 kr; under 16 år: 450 kr'), '130 kr', 'rolla fell, beløpet står');
+  assert.equal(meta('390 kr + avgift; 320 kr + avgift for studenter og honnør'), '390 kr + avgift',
+    'utan rolleledd: fyrste beløp, kvalifikatoren står att');
+  assert.equal(meta('650 kr; under 16 år: 450 kr'), '650 kr');
+  assert.equal(meta('Prøvemedlemskap: 160 kr; høstsemester: 400 kr; student/honnør: 200 kr'), '160 kr');
+  // Formene som faktisk står i repo-events (målt 12.12): «(ordinærbillett)» 52
+  // gonger, «(ordinær)» 57 — begge er rolle, ikkje prisopplysning.
+  assert.equal(meta('165 kr (ordinærbillett)'), '165 kr');
+  assert.equal(meta('165 kr (ordinær)'), '165 kr');
+  assert.equal(meta('165 kr (ordinær); 100 kr (under 30 år)'), '165 kr');
+  // Kvalifikator som høyrer til beløpet skal stå.
+  assert.equal(meta('479 kr (inkl. 30 kr gebyr)'), '479 kr (inkl. 30 kr gebyr)');
+  assert.equal(meta('249 kr (inkl. tjenestegebyr)'), '249 kr (inkl. tjenestegebyr)');
+  // Klipt parentes (priceSegments delar på «;» inne i han) skal ikkje leke ut.
+  assert.equal(meta('690 kr (arrangørens oppgitte ordinærpris; billettleverandøren kunne ikke verifiseres)'), '690 kr');
+  assert.equal(meta('440 kr (380 kr for studenter, honnør og uføre)'), '440 kr');
+  // Pris som berre seier «gratis» skal bli ordet, ikkje ein tekst.
+  assert.equal(meta('Gratis inngang'), 'Gratis');
+  assert.equal(meta('Gratis for medlemmer'), 'Gratis');
+  // Ingen card-meta-rad med «;» — det var sjølve klaga.
+  for (const pris of ['165 kr (ordinær); 145 kr (honnør)', '390 kr + avgift; 320 kr + avgift for studenter']) {
+    const html = render.card({ ...base, pris }, 'no', new Date('2026-12-01T08:00:00Z'));
+    const m = html.match(/card-meta">([^<]*)</);
+    assert.doesNotMatch(m[1], /;/, `liste att i meta: ${m[1]}`);
+  }
+  // Engelsk: same segment, omsett og med valutaordet framfor talet.
+  assert.equal(meta('165 kr (ordinær); 145 kr (honnør)', 'en'), 'NOK 165');
+  assert.equal(meta('Voksen 130 kr; under 16 år: 450 kr', 'en'), 'NOK 130');
+  // Gratis går framom pris, og tom pris gjev inga prisrad.
+  assert.equal(meta(''), '', 'tom pris skal ikkje gje prisrad');
+  const gratis = render.card({ ...base, gratis:true, pris:'165 kr (ordinær); 145 kr (honnør)' },
+    'no', new Date('2026-12-01T08:00:00Z'));
+  assert.match(gratis, /<span class="free">Gratis<\/span>/, 'Gratis skal framleis stå');
+  assert.doesNotMatch(gratis, /165/);
+  // Arrangementssida er «the event page»: heile den kjeldebelagte strengen skal stå der.
+  const detalj = { ...base, pris:'165 kr (ordinær); 145 kr (honnør og barn)' };
+  const side = render.eventPage('no', detalj, [detalj], new Date('2026-12-01T08:00:00Z'));
+  assert.match(side, /<dt>Pris<\/dt><dd>165 kr \(ordinær\); 145 kr \(honnør og barn\)<\/dd>/,
+    'detaljvisninga skal framleis vise alle prisleidda');
+});
+
+test('card: éi ingress-setning på filmkort, ikkje på andre', () => {
+  const film = { id:'2026-12-20-lead-film', start:'2026-12-20T18:00', sted:'Huset', kategori:['Film'],
+    no:{tittel:'Leadfilm',ingress:'Ein mann går langs elva og hugsar ein sommar.',tekst:''},
+    en:{title:'Lead film',lead:'A man walks by the river, remembering a summer.',text:''} };
+  const no = render.card(film, 'no', new Date('2026-12-01T08:00:00Z'));
+  assert.match(no, /<\/h3><p class="card-lead">Ein mann går langs elva og hugsar ein sommar\.<\/p>/,
+    'ingressen skal stå mellom tittel og meta');
+  const en = render.card(film, 'en', new Date('2026-12-01T08:00:00Z'));
+  assert.match(en, /<p class="card-lead">A man walks by the river, remembering a summer\.<\/p>/);
+  const scene = render.card({ ...film, id:'2026-12-20-lead-scene', kategori:['Scene'] },
+    'no', new Date('2026-12-01T08:00:00Z'));
+  assert.doesNotMatch(scene, /card-lead/, 'berre filmkort får ingress på kortet');
+  const tom = render.card({ ...film, id:'2026-12-20-lead-tom', no:{tittel:'Utan ingress',ingress:'',tekst:''} },
+    'no', new Date('2026-12-01T08:00:00Z'));
+  assert.doesNotMatch(tom, /card-lead/, 'tom ingress gjev inga tom linje');
+});
