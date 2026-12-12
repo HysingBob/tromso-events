@@ -329,6 +329,15 @@ test('card: berre ordinærprisen, aldri heile lista', () => {
   // Pris som berre seier «gratis» skal bli ordet, ikkje ein tekst.
   assert.equal(meta('Gratis inngang'), 'Gratis');
   assert.equal(meta('Gratis for medlemmer'), 'Gratis');
+  /* Døme målt i artefakten 12.12 (docs/no/index.html) der rolle-ordet sto på
+     feil side av beløpet: «earlybird: ordinær 667 kr», «rullestol: ordinær
+     480 kr», «280 kr ordinær». Kortet skal vise berre beløpet. */
+  assert.equal(meta('Ordinær: 779 kr; rad 6–17: 899 kr; balkong: 659 kr; earlybird: ordinær 667 kr, rad 6–17 769 kr'), '779 kr',
+    'ordinærleddet som står fyrst i etiketten slår earlybird-varianten');
+  assert.equal(meta('Ordinær: 480 kr; honnør: 450 kr; ledsager: 0 kr; rullestol: ordinær 480 kr, honnør 450 kr'), '480 kr');
+  assert.equal(meta('280 kr ordinær, 260 kr honnør, 150 kr under 30 år, 100 kr under 16 år'), '280 kr',
+    'rolle-ordet etter beløpet skal fell');
+  assert.equal(meta('165 kr ordinær; 145 kr honnør og barn'), '165 kr');
   // Ingen card-meta-rad med «;» — det var sjølve klaga.
   for (const pris of ['165 kr (ordinær); 145 kr (honnør)', '390 kr + avgift; 320 kr + avgift for studenter']) {
     const html = render.card({ ...base, pris }, 'no', new Date('2026-12-01T08:00:00Z'));

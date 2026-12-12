@@ -399,8 +399,9 @@ const stripPriceLabel = (s) => {
   // Segmentet kan vere klipt midt i ei parentes (priceSegments delar på «;» og
   // «,»): «690 kr (arrangørens oppgitte ordinærpris» → kast hale-frå-parentesen.
   out = out.replace(/\([^)]*$/, '').trim();
-  // «Rolle: 130 kr» / «Trial membership: NOK 160» → «130 kr» / «NOK 160»
-  out = out.replace(/^[^:]{1,40}:\s*(?=(?:NOK\s+)?\d)/, '');
+  // «Rolle: 130 kr» / «Trial membership: NOK 160» / «earlybird: ordinær 667 kr»
+  // → «130 kr» / «NOK 160» / «ordinær 667 kr» (rolla fell i løkka under).
+  out = out.replace(/^[^:\d]{1,40}:\s*/, '');
   // «Voksen 130 kr» → «130 kr» (men «NOK 130» og «inkl. 20 kr» skal stå).
   // Omsett tekst kan ha valutaordet mellom rolla og talet («Adult NOK 130»).
   for (;;) {
@@ -408,7 +409,12 @@ const stripPriceLabel = (s) => {
     if (!m || PRICE_KEEP.has(m[1].toLowerCase().replace(/\.$/, ''))) break;
     out = out.slice(m[1].length).trimStart();
   }
-  // Segmenta kjem med delaren sin («165 kr;») — han skal ikkje på kortet.
+  // Segmenta kjem med delaren sin («200 kr ordinær;»). Ta delaren fyrst, so
+  // rolle-ordet faktisk står sist når vi fjernar det.
+  out = out.replace(/[\s;,.:–-]+$/, '').trim();
+  // Rolla kan òg stå ETTER beløpet: «280 kr ordinær» → «280 kr». `\p{L}` fordi
+  // «ordinær» sluttar på æ, som ikkje er `\w` i JS.
+  out = out.replace(/\s+(?:ordin[\p{L}]*|standard[\p{L}]*|voksen|adult|ordinary)$/iu, '');
   return out.replace(/[\s;,.:–-]+$/, '').trim();
 };
 // Rolle-etikett som tyder «ikkje ordinærpris»: medlemskap, sesongkort, rabatt.
@@ -424,6 +430,19 @@ const restrictedSegment = (seg) => {
 };
 // Del segmentet ETTER priceText (omsetjinga skjer per segment) so eit omsett
 // ledd aldri blir klipt midt i.
+// Rangeringsnøkkel for «ordinærleddet»: eit segment der rolle-ordet STÅR FØRST
+// i etiketten («Ordinær: 779 kr», «Voksen 130 kr») slår eit der det står inne i
+// ein annan etikett («earlybird: ordinær 667 kr», «rullestol: ordinær 480 kr»).
+// Færrast ord i etiketten vinn («Ordinær: 425 kr» framfor «Ordinær sone A: 425 kr»).
+const ORDINARY_START = /^\s*(?:ordin\w*|standard\w*|voksen|vaksne|adult|ordinary|regular)\b/i;
+const ordinaryRank = (seg) => {
+  const label = String(seg).split(/\d/)[0].trim().toLowerCase();
+  return [ORDINARY_START.test(label) ? 0 : 1, label.split(/\s+/).filter(Boolean).length, seg.length];
+};
+const byRank = (a, b) => {
+  const ra = ordinaryRank(a), rb = ordinaryRank(b);
+  return ra[0] - rb[0] || ra[1] - rb[1] || ra[2] - rb[2];
+};
 const cardPrice = (value, lang) => {
   const v = String(value ?? '').trim();
   if (!v) return '';
@@ -433,14 +452,13 @@ const cardPrice = (value, lang) => {
   const withAmount = segs.filter((s) => /\d/.test(s));
   if (!withAmount.length) return stripPriceLabel(priceText(v, lang));
   const led = withAmount.filter((s) => ORDINARY_LED.test(s));
-  // Lengste treff vinn: «Ordinærpris voksen» slår eit laust «voksen». Utan treff:
-  // fyrste segment med eit prisbeløp som ikkje er merkt som medlemskap/rabatt
-  // (spec, ikkje lengste — kvalifikatorar som «inkl. 20 kr gebyr» er lengre utan
-  // å vere prisen). Er ALLE segmenta merkte, viser kortet inga prisrad.
+  // Rangert, ikkje «lengste først»: lengst ville valt «earlybird: ordinær 667 kr»
+  // framfor «Ordinær: 779 kr» på same arrangement (målt 12.12, the-wall).
+  // Utan treff: fyrste segment med eit prisbeløp som ikkje er merkt som
+  // medlemskap/rabatt (spec — kvalifikatorar som «inkl. 20 kr gebyr» er lengre
+  // utan å vere prisen). Er ALLE segmenta merkte, viser kortet inga prisrad.
   const opne = withAmount.filter((s) => !restrictedSegment(s));
-  const seg = led.length
-    ? led.slice().sort((a, b) => b.length - a.length)[0]
-    : (opne[0] || '');
+  const seg = led.length ? led.slice().sort(byRank)[0] : (opne[0] || '');
   return seg ? stripPriceLabel(priceText(seg, lang)) : '';
 };
 const dayName = (value,lang)=>new Intl.DateTimeFormat(lang==='no'?'nb-NO':'en-GB',{weekday:'long'}).format(new Date(value.slice(0,10)+'T12:00:00Z'));
