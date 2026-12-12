@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-14-buddy",
+  "start": "2026-12-14T21:15",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinær); 145 kr (honnør); 140 kr (ung kulturrabatt 13–19 år)",
+  "gratis": false,
+  "aldersgrense": "15",
+  "kategori": [
+    "Film"
+  ],
+  "visningstider": [],
+  "no": {
+    "tittel": "Buddy",
+    "ingress": "Husker du Buddy? Den magiske, oransje enhjørningen fra barne-tv på 90-tallet?",
+    "tekst": "Husker du Buddy? Den magiske, oransje enhjørningen fra barne-tv på 90-tallet?\n\nHusker du Buddy? Den magiske, oransje enhjørningen fra barne-tv på 90-tallet? Han kommer på kino 27. november.\n\nI den fargerike verdenen til barne-tv-programmet \"It's Buddy\" hjelper den magiske, oransje enhjørningen Buddy en gruppe barn å spre glede gjennom sang og dans.\n\nMen når et barn nekter å være med på leken lenger, snur humøret til Buddy og hans tilsynelatende perfekte verden begynner å slå sprekker.\n\nFilmen er 1 time og 36 minutter, på engelsk, og har aldersgrense 15 år.\n\nMandag 14. desember kl. 21.15 i Sal 3. [Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/buddy/1737)."
+  },
+  "en": {
+    "title": "Buddy",
+    "lead": "Do you remember Buddy?",
+    "text": "Do you remember Buddy? The magical orange unicorn from children's TV in the 90s?\n\nDo you remember Buddy? The magical orange unicorn from children's TV in the 90s? He is coming to cinemas on 27 November.\n\nIn the colourful world of the children's TV programme \"It's Buddy\", the magical orange unicorn Buddy helps a group of children spread joy through song and dance.\n\nBut when one child refuses to join in the game any longer, Buddy's mood turns and his seemingly perfect world begins to crack.\n\nThe film is 1 hour and 36 minutes, in English, and has an age limit of 15 years.\n\nMonday 14 December at 21:15 in Screen 3. [See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/buddy/1737)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/buddy-10099/backdrop/1795090417080?optimizer=image&width=1200",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for Buddy.",
+  "bildetekst_en": "Organizer-provided image for Buddy.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/buddy/1737",
+  "status": "publisert"
+}
