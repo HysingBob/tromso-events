@@ -238,7 +238,9 @@ test('one page per production: showings merge into a schedule, aliases redirect'
   assert.equal(groups[0]._ids.length, 4, 'alle fire korta høyrer til gruppa');
   assert.equal(groups[0]._showings.length, 3, 'duplikat-start skal ikkje teljast to gonger');
 
-  const page = render.eventPage('no', groups[0], groups);
+  // Fast «no» før fyrste framsyning: utan han fell dagar ut når testen blir
+  // køyrd etter 2026-12-11, fordi speleplanen (rettel) berre viser attverande dagar.
+  const page = render.eventPage('no', groups[0], groups, new Date('2026-12-01T08:00:00Z'));
   assert.match(page, /Alle tider/, 'speleplanen manglar');
   assert.equal((page.match(/<time datetime="2026-12-1[125]">/g) || []).length, 3, 'alle tre dagane skal stå i speleplanen');
   // Kortet høyrer til produksjonen: ingen dato, berre staden og talet på
