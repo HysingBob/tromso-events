@@ -107,7 +107,8 @@ test('same-day showings: the date stays in the kicker, all times in meta', () =>
   assert.match(cardHtml,/, 10\/11/, 'datoen manglar i kickeren');
   assert.match(cardHtml,/card-meta">17:30, 20:15/, 'alle tidene same dag skal stå i meta');
   assert.doesNotMatch(cardHtml,/visning/);
-  const pageHtml = render.eventPage('no',event,[event]);
+  // Fast «no» 10.11 slik at framsyninga er attverande uansett køyrédato.
+  const pageHtml = render.eventPage('no',event,[event],new Date('2026-11-01T08:00:00Z'));
   assert.match(pageHtml,/17:30, 20:15/);
 });
 
@@ -121,7 +122,8 @@ test('ISO showtimes never land raw on the card', () => {
   assert.match(cardHtml,/4 visninger/);
   assert.doesNotMatch(cardHtml,/card-meta">[^<]*T\d{2}:/);
   assert.doesNotMatch(cardHtml,/\d\d\/\d\d/, 'fleire dagar: ingen dato på kortet');
-  const pageHtml = render.eventPage('no',event,[event]);
+  // Fast «no» 1.5.2027 (før fyrste framsyning) so alle tre dagane er attverande.
+  const pageHtml = render.eventPage('no',event,[event],new Date('2027-05-01T08:00:00Z'));
   // Fleirdagars produksjon: Dato er eit spenn, Tid er fyrste attverande dag
   // (datoveljaren ligg i speleplanen), og ingen rå ISO-verdi kjem ut.
   assert.match(pageHtml,/Dato<\/dt><dd>20\. mai 2027 – 22\. mai 2027/, 'fleirdagars Dato skal vere eit spenn');
@@ -160,7 +162,8 @@ test('group price falls back to the first card that has one', () => {
   assert.equal(groups.length, 1, 'same kilde_url skal gje éi side');
   assert.equal(groups[0].id, '2026-12-08-utan-pris', 'fyrste framsyning er framleis side-id');
   assert.match(groups[0].pris, /^165 kr/, 'prisen skal kome frå fyrste kort som har han');
-  const page = render.eventPage('no', groups[0], groups);
+  // Fast «no» 1.12 (før fyrste framsyning 8.12).
+  const page = render.eventPage('no', groups[0], groups, new Date('2026-12-01T08:00:00Z'));
   assert.match(page, /Pris<\/dt><dd>165 kr/, 'prisrada manglar på gruppesida');
   // Ingen kort i gruppa har pris → framleis inga prisrad.
   const uten = groupEvents([{...base, id:'2026-12-09-utan-pris', start:'2026-12-09T12:00', pris:''}]);
@@ -184,13 +187,15 @@ test('no synthetic end time: slutt only from source, Tid without dash across day
   assert.equal(groups[0].siste, '2026-12-11T12:00', 'siste framsyning er slutten av speleperioden');
   assert.equal(eventStatus(groups[0], new Date('2026-12-10T08:00:00Z')), 'upcoming',
     'gruppa er framleis kommande sjølv om fyrste framsyning er over');
-  const page = render.eventPage('no', groups[0], groups);
+  // Fast «no» 1.12 (før fyrste framsyning 8.12).
+  const page = render.eventPage('no', groups[0], groups, new Date('2026-12-01T08:00:00Z'));
   assert.doesNotMatch(page, /Tid<\/dt><dd>[^<]*–/, 'fleirdagars Tid skal ikkje ha strek');
 
   // Kjeldebelagt slutt på éin dag skal framleis gje strek.
   const ein = {...base, id:'2026-12-20-ein-kveld', start:'2026-12-20T18:00', slutt:'2026-12-20T19:00',
     datoer:['2026-12-20'], visningstider:['2026-12-20T18:00']};
-  const single = render.eventPage('no', ein, [ein]);
+  // Fast «no» 1.12 (før framsyninga 20.12).
+  const single = render.eventPage('no', ein, [ein], new Date('2026-12-01T08:00:00Z'));
   assert.match(single, /Tid<\/dt><dd>18:00–19:00/, 'kjeldebelagt slutt skal framleis gje strek');
 });
 
