@@ -269,7 +269,7 @@ body.page-front .empty-state p{color:rgba(255,255,255,.92)}
 /* Kort i kvile: kategorifargen dempa; bein-kant kantar kortet (kravd, ikkje dekor). */
 .event-card{border:1.5px solid var(--edge);color:var(--txt)}
 .event-card::before{background-image:none;background-color:var(--rest);transition:background-color .5s ease}
-.event-card h3,.event-card .card-kicker,.event-card .card-meta,.event-card .free{color:var(--txt)}
+.event-card h3,.event-card .card-kicker,.event-card .card-meta,.event-card .card-lead,.event-card .free{color:var(--txt)}
 /* Bindestreken («–») og punkta («·») på korta: same tekstfarge som resten —
    grunn-CSS-en set brunt var(--rule)/var(--rust) på spanane (Bob 2026-11-23). */
 .event-card .card-kicker span,.event-card .card-meta span,.event-card .free{color:inherit}

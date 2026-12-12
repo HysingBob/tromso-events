@@ -181,6 +181,9 @@ test('kvart kort og arrangementsside får kvile/blomstre-para sine (spek 2026-11
   assert.ok(css.includes('.event-card:hover hr,.event-card:focus-visible hr{border-top-color:var(--sep-bloom)}'), 'manglar hr-skilje i blomstrande tilstand');
   // Bindestrek/punkt-spanane på korta følger tekstfargen, ikkje brunt var(--rule).
   assert.ok(css.includes('.event-card .card-kicker span,.event-card .card-meta span,.event-card .free{color:inherit}'), 'spanane på korta manglar tekstfarge');
+  // Einslinjeskildringa på filmkort (Henrik 12.12: ho stod i brunt --faded på
+  // kategoriflate) må kome frå --txt som resten av kortteksten.
+  assert.ok(css.includes('.event-card .card-meta,.event-card .card-lead,.event-card .free{color:var(--txt)}'), 'card-lead på filmkort manglar --txt-farge');
   // Touch (ingen hover) og redusert rørsle.
   assert.match(css, /@media \(hover:none\)\{[^}]*\.event-card::before\{background-color:var\(--bloom\)\}/);
   assert.match(css, /@media \(prefers-reduced-motion:reduce\)\{[^@]*\.event-card,\.event-card::before,\.event-card hr\{transition:none\}/);
