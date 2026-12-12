@@ -14,11 +14,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: scrape-events
+  cancel-in-progress: false
+
 jobs:
   scrape:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -34,10 +40,29 @@ jobs:
         run: python generate.py
 
       - name: Commit and push if changed
+        # main moves under this job (editor publishes + "rebuild map calendar" commits),
+        # so a bare `git push` loses the race and fails the whole run — 21:54Z on
+        # 12 Dec 2026 was exactly that. Rebase onto current main and retry instead.
         run: |
+          set -euo pipefail
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/events.ics docs/events.json
           ls docs/facebook-events-*.ics 1>/dev/null 2>&1 && git add docs/facebook-events-*.ics || true
-          git diff --cached --quiet || git commit -m "chore: update events [skip ci]"
-          git push
+          if git diff --cached --quiet; then
+            echo "Ingen dataendringar."
+            exit 0
+          fi
+          git commit -m "chore: update events [skip ci]"
+          for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git pull --rebase --autostash --quiet origin main || true
+            if git push --quiet origin HEAD:main; then
+              echo "Push OK (forsøk $attempt)."
+              exit 0
+            fi
+            echo "Push avvist (forsøk $attempt) — prøver igjen om $((attempt * 5))s."
+            sleep $((attempt * 5))
+          done
+          echo "Push feila fem gonger — main flytta seg heile tida." >&2
+          exit 1

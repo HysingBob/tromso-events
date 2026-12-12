@@ -41,6 +41,7 @@ jobs:
           git add site/src/_data/now.json
           git commit -m "data: refresh front page now.json"
           for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
             git pull --rebase --autostash --quiet origin main || true
             if git push --quiet origin HEAD:main; then
               echo "Push OK (forsøk $attempt)."
