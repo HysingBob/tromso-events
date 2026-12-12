@@ -103,7 +103,10 @@ test('Eleventy builds both languages and all four page types without third-party
 // kickeren («fredag, 11.12») — då er klokkesletta eintydige og kan stå i meta.
 test('same-day showings: the date stays in the kicker, all times in meta', () => {
   const event = { id:'2026-11-10-test-film', start:'2026-11-10T20:15', sted:'Aurora kino Fokus', kategori:['Film'], malgruppe:['18+'], gratis:false, visningstider:['17:30','20:15'], no:{tittel:'Testfilm',ingress:'',tekst:''}, en:{title:'Test Film',lead:'',text:''} };
-  const cardHtml = render.card(event,'no');
+  // Fast «no» 1.11 på kortet òg: `card()` fell tilbake til alle visningar når
+  // ingen er framtidige, so dette kallet er stabilt — `now` er symmetri, ikkje
+  // eit symptom (sjå meldinga i commiten).
+  const cardHtml = render.card(event,'no',new Date('2026-11-01T08:00:00Z'));
   assert.match(cardHtml,/, 10\/11/, 'datoen manglar i kickeren');
   assert.match(cardHtml,/card-meta">17:30, 20:15/, 'alle tidene same dag skal stå i meta');
   assert.doesNotMatch(cardHtml,/visning/);
@@ -118,7 +121,10 @@ test('ISO showtimes never land raw on the card', () => {
   const event = { id:'2027-05-20-test-scene', start:'2027-05-20T18:00', sted:'Kulturhuset', kategori:['Scene'], gratis:false,
     visningstider:['2027-05-20T18:00','2027-05-21T18:00','2027-05-22T13:00','2027-05-22T18:00'],
     no:{tittel:'Testscene',ingress:'',tekst:''}, en:{title:'Test Stage',lead:'',text:''} };
-  const cardHtml = render.card(event,'no');
+  // Dette er det einaste kortkallet som faktisk er datofesta: i vindauget
+  // 21.–22.05.2027 tel `card()` berre attverande visningar (3, so 2) og «4
+  // visninger» blir raudt; etter 22.05 slår fallbacken inn og testen er grøn att.
+  const cardHtml = render.card(event,'no',new Date('2027-05-01T08:00:00Z'));
   assert.match(cardHtml,/4 visninger/);
   assert.doesNotMatch(cardHtml,/card-meta">[^<]*T\d{2}:/);
   assert.doesNotMatch(cardHtml,/\d\d\/\d\d/, 'fleire dagar: ingen dato på kortet');
@@ -137,7 +143,9 @@ test('one showing: the time stays on the card', () => {
   const event = { id:'2027-05-20-test-scene2', start:'2027-05-20T18:00', sted:'Kulturhuset', kategori:['Scene'], gratis:false,
     visningstider:['2027-05-20T18:00'],
     no:{tittel:'Testscene 2',ingress:'',tekst:''}, en:{title:'Test Stage 2',lead:'',text:''} };
-  const cardHtml = render.card(event,'no');
+  // Same klasse som over, men utan symptom: éi framsyning fell tilbake til seg
+  // sjølv, so kortet er identisk før og etter 20.05.2027. `now` er symmetri.
+  const cardHtml = render.card(event,'no',new Date('2027-05-01T08:00:00Z'));
   assert.match(cardHtml,/, 20\/05/, 'datoen manglar i kickeren');
   assert.match(cardHtml,/card-meta">18:00/);
   assert.doesNotMatch(cardHtml,/visning/);
