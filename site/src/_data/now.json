@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-13T13:33:45.945Z",
-  "fetched_at_oslo": "2026-12-13T14:33",
+  "fetched_at": "2026-12-14T14:22:52.436Z",
+  "fetched_at_oslo": "2026-12-14T15:22",
   "weather": {
-    "symbol_code": "clearsky_polartwilight",
-    "temperature": -5.2,
-    "wind": 5,
-    "series_time": "2026-12-13T13:00:00Z",
+    "symbol_code": "clearsky_night",
+    "temperature": -6.3,
+    "wind": 2.5,
+    "series_time": "2026-12-14T14:00:00Z",
     "source": "MET Norway",
-    "updated": "2026-12-13T13:33:46.804Z"
+    "updated": "2026-12-14T14:22:53.057Z"
   },
   "stats": {
     "people": {
@@ -15,7 +15,7 @@
       "note": "Q3 2026",
       "source": "SSB · Kommunefakta",
       "url": "https://www.ssb.no/kommunefakta/tromso",
-      "updated": "2026-12-13T13:33:47.796Z"
+      "updated": "2026-12-14T14:22:54.512Z"
     }
   }
 }
