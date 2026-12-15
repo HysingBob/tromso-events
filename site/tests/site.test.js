@@ -178,6 +178,37 @@ test('group price falls back to the first card that has one', () => {
   assert.equal(String(uten[0].pris || '').trim(), '', 'tom pris skal bli ståande tom');
 });
 
+/* Editor-ruling 15.12: på detaljsida skal `priceText` rå, og `gratis` berre vere
+   fallback når `pris` er tom. Kortet i listinga held fram med brevheit («Free»).
+   Målt 15.12: heading-to-backbeat 19.12 rendra «Pris Gratis» / «Price Free» og
+   mista arrangørens donasjonsforklaring heilt. */
+test('prisrada på detaljsida: gratis med forklaring viser priceText, kortet held breve forma', () => {
+  const { groupEvents } = require('../lib/events');
+  const base = { status:'publisert', sted:'Backbeat', kategori:['Konsert'], gratis:true,
+    kilde_url:'https://example.test/f/donasjon',
+    no:{tittel:'Mini-konsert',ingress:'',tekst:'Ein konsert.'},
+    en:{title:'Mini-concert',lead:'',text:'A concert.'} };
+  const groups = groupEvents([
+    {...base, id:'2026-12-19-mini-konsert', start:'2026-12-19T19:00',
+     pris:'Gratis — frivillig donasjon til musikeren'}
+  ]);
+  const no = render.eventPage('no', groups[0], groups, new Date('2026-12-01T08:00:00Z'));
+  const en = render.eventPage('en', groups[0], groups, new Date('2026-12-01T08:00:00Z'));
+  assert.match(no, /Pris<\/dt><dd>Gratis — frivillig donasjon til musikeren/);
+  assert.match(en, /Price<\/dt><dd>Free — voluntary donation to the musician/);
+  // Kortet held fram med breve forma — forklaringa skal ikkje inn i rutenettet.
+  const kort = render.card(groups[0], 'en', new Date('2026-12-01T08:00:00Z'));
+  assert.match(kort, />Free</);
+  assert.doesNotMatch(kort, /voluntary/);
+  // Tom pris + gratis → flagget er fallback, ikkje hovudkjelda.
+  const tom = groupEvents([
+    {...base, id:'2026-12-20-mini-konsert', start:'2026-12-20T19:00', pris:'',
+     kilde_url:'https://example.test/f/donasjon-tom'}
+  ]);
+  const tomNo = render.eventPage('no', tom[0], tom, new Date('2026-12-01T08:00:00Z'));
+  assert.match(tomNo, /Pris<\/dt><dd>Gratis/);
+});
+
 /* Syntetisk slutt er fjerna (2026-12-11): eit gruppe-samandrag sette slutt =
    starten på siste framsyning, og Tid-feltet rendra «12:00–12:00» på sider som
    listar fleire dagar (pensjonskuppet, bitter-jul). Slutt skal berre finnast når
