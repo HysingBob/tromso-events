@@ -115,6 +115,20 @@ test('dei 11 gjennomfalla 08.12 er no omsette (Editor sine rader, 09.12)', () =>
   assert.equal(priceText('Pinnekjøtt: 30 kr', 'en'), 'Pinnekjøtt: NOK 30');
 });
 
+// Editor 15.12: to gjennomfallsklassar funne i korpusmåling over alle 331 prislagde
+// event-JSON (ikkje stikkprøve). Strengane er ordrette frå site/events/.
+test('familie og donasjonsfrase er no omsette (Editor sine rader, 15.12)', () => {
+  const family = '165 kr (ordinær); 145 kr (honnør og barn); 140 kr (ung kulturrabatt 13–19 år); 135 kr (familie, min. 4 personer)';
+  assert.deepEqual(priceFalls(family), []);
+  assert.equal(priceText(family, 'en'),
+    'NOK 165 (standard); NOK 145 (concession and children); NOK 140 (youth culture discount 13–19 years); NOK 135 (family, min. 4 people)');
+  // lengste-treff: «familiebillett» skal framleis bli «family ticket», ikkje «familybillett»
+  assert.equal(priceText('200 kr (familiebillett)', 'en'), 'NOK 200 (family ticket)');
+  const don = 'Gratis — frivillig donasjon til musikeren';
+  assert.deepEqual(priceFalls(don), []);
+  assert.equal(priceText(don, 'en'), 'Free — voluntary donation to the musician');
+});
+
 test('engelsk kjelde vert ikkje omsett vidare, men kr vert NOK', () => {
   assert.equal(priceText('General: 333 kr; member: 111 kr', 'en'), 'General: NOK 333; Member: NOK 111');
   assert.equal(priceText('Standard: 888 kr. Medlem av Løvetann: 444 kr', 'en'),
