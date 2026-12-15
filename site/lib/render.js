@@ -223,20 +223,17 @@ const PRICE_PHRASES = [
   ['verge', 'guardian'],
   ['bestilling', 'order'],
   ['ung', 'young'],
-  /* Editor 2026-12-15: to gjennomfallsklassar i korpusmålinga over alle 331
-     prislagde event-JSON (priceFalls, ikkje stikkprøve).
+  /* Editor 2026-12-15: to gjennomfallsklassar i korpusmålinga over alle prislagde
+     event-JSON (priceFalls, ikkje stikkprøve).
      a) «familie»: segmenteringa splittar på komma, so «135 kr (familie,» blir eige
-        segment der den nakne forma manglar i kartet (50 event). «familiebillett»
-        dekkjer henne ikkje — lengste-treff + (?![a-zæøå0-9]) gjer radene trygge.
-     b) donasjonsfrase på eitt event (heading-to-backbeat 19.12).
-     Ordlyden er Editor sin (norsk + engelsk), jf. rules/editor-rules.md. */
+        segment der den nakne forma manglar i kartet. «familiebillett» vinn framleis
+        på lengste-treff + (?![a-zæøå0-9]).
+     b) donasjonsfrasa på eitt event (heading-to-backbeat 19.12). Heil frase, ikkje
+        delord: alt-eller-inkje skal felle ei halvomsett frase, ikkje sleppe henne
+        gjennom som «engelsk» (Editor 15.12).
+     Ordlyden er Editor sin, jf. rules/editor-rules.md. */
   ['frivillig donasjon til musikeren', 'voluntary donation to the musician'],
-  ['frivillig donasjon', 'voluntary donation'],
-  ['musikeren', 'the musician'],
-  ['familier', 'families'],
   ['familie', 'family'],
-  ['frivillig', 'voluntary'],
-  ['donasjon', 'donation'],
   // Funksjonsord: utan dei står norsk preposisjonsbruk att mellom etikettane
   // («children under 18 years og …»). Frasar over vinn uansett på lengd.
   ['og', 'and'],
