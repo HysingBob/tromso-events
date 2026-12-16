@@ -1,4 +1,5 @@
 const {timeBucket,relatedEvents,eventStatus} = require('./events');
+const {priceSegments,RESTRICTED_LED,restrictedSegment,ORDINARY_LED,ORDINARY_START,ordinaryRank,byRank,ordinarySegment,amountOf,ordinaryPrice} = require('./price');
 const fs = require('node:fs');
 const path = require('node:path');
 const cats = [
@@ -300,29 +301,6 @@ const PRICE_RULES = PRICE_PHRASES.map(([no, en]) => ({
   re: new RegExp('^' + _flex(no) + '(?![a-zæøå0-9])', 'i'),
 })).sort((a, b) => b.no.split(/\s+/).length - a.no.split(/\s+/).length || b.no.length - a.no.length);
 
-// Del på «;», «.» og «,» — men ikkje når teiknet står mellom to siffer («165,50 kr»)
-// eller når punktumet høyrer til ei forkorting («inkl. mva», «maks. 2 voksne»).
-const PRICE_ABBREV = new Set(['inkl', 'ekskl', 'maks', 'min', 'pr', 'bl', 'ca', 'osv', 'dvs', 'evt', 'jf', 'nr', 'stk', 't.o.m', 'f.o.m', 'f.eks']);
-const priceSegments = (value) => {
-  const s = String(value ?? '');
-  const parts = [];
-  let cur = '';
-  for (let i = 0; i < s.length; i++) {
-    const c = s[i];
-    if (c === ';' || c === '.' || c === ',') {
-      const desimal = /\d/.test(s[i - 1] || '') && /\d/.test(s[i + 1] || '');
-      const ord = /([A-Za-zÆØÅæøå.]+)[\s(]*$/.exec(cur);
-      const forkorting = c === '.' && ord && PRICE_ABBREV.has(ord[1].toLowerCase().replace(/\.$/, ''));
-      cur += c;
-      if (!desimal && !forkorting) { parts.push(cur); cur = ''; }
-      continue;
-    }
-    cur += c;
-  }
-  if (cur) parts.push(cur);
-  return parts.length ? parts : [''];
-};
-
 // Omset éit segment. Returnerer {text, rest[]} — rest er dei orda kartet ikkje
 // kjende att, og er grunnlaget for alt-eller-inkje og for rapporten.
 const priceSegment = (seg) => {
@@ -400,7 +378,6 @@ const priceFalls = (value) => {
 //   «165 kr (ordinær); 145 kr (honnør og barn)» → «165 kr»
 //   «Voksen 130 kr; under 16 år: 450 kr»       → «130 kr»
 //   «390 kr + avgift; 320 kr …»                → «390 kr + avgift»
-const ORDINARY_LED = /\b(ordin(?:æ|ae)r|standard|voksen|vaksne|adult|ordinary)\b/i;
 // Ordførekomstar som er prisopplysning, ikkje rolle-etikett — dei skal stå att.
 const PRICE_KEEP = new Set(['nok', 'kr', 'kroner', 'inkl', 'ekskl', 'maks', 'min', 'ca', 'fra', 'frå', 'from', 'og', 'and', '+']);
 // Rolla kan stå i parentes etter beløpet: «165 kr (ordinærbillett)» → «165 kr».
@@ -436,32 +413,6 @@ const stripPriceLabel = (s) => {
   // «ordinær» sluttar på æ, som ikkje er `\w` i JS.
   out = out.replace(/\s+(?:ordin[\p{L}]*|standard[\p{L}]*|voksen|adult|ordinary)$/iu, '');
   return out.replace(/[\s;,.:–-]+$/, '').trim();
-};
-// Rolle-etikett som tyder «ikkje ordinærpris»: medlemskap, sesongkort, rabatt.
-// Kjem han FØRE beløpet, er segmentet ikkje ein ordinærpris og skal ikkje på
-// kortet (Publisher 12.12: eit prøvemedlemskap skal ikkje stå som ordinærpris;
-// «440 kr (380 kr for studenter …)» har tomt felt og er framleis ordinær).
-const RESTRICTED_LED = /medlem|sesong|semester|student|honn[øo]r|barn|familie|ungdom|\bung\b|under|pensjon|uf[øo]r|senior/i;
-const restrictedSegment = (seg) => {
-  const label = String(seg || '').split(/\d/)[0];   // berre det som står før beløpet
-  // «Ikke-medlem: 1 699 kr» er den opne prisen, ikkje ein medlemspris.
-  if (/(?:ikke|ikkje)[-\s]?medlem|non[-\s]?member/i.test(label)) return false;
-  return RESTRICTED_LED.test(label);
-};
-// Del segmentet ETTER priceText (omsetjinga skjer per segment) so eit omsett
-// ledd aldri blir klipt midt i.
-// Rangeringsnøkkel for «ordinærleddet»: eit segment der rolle-ordet STÅR FØRST
-// i etiketten («Ordinær: 779 kr», «Voksen 130 kr») slår eit der det står inne i
-// ein annan etikett («earlybird: ordinær 667 kr», «rullestol: ordinær 480 kr»).
-// Færrast ord i etiketten vinn («Ordinær: 425 kr» framfor «Ordinær sone A: 425 kr»).
-const ORDINARY_START = /^\s*(?:ordin\w*|standard\w*|voksen|vaksne|adult|ordinary|regular)\b/i;
-const ordinaryRank = (seg) => {
-  const label = String(seg).split(/\d/)[0].trim().toLowerCase();
-  return [ORDINARY_START.test(label) ? 0 : 1, label.split(/\s+/).filter(Boolean).length, seg.length];
-};
-const byRank = (a, b) => {
-  const ra = ordinaryRank(a), rb = ordinaryRank(b);
-  return ra[0] - rb[0] || ra[1] - rb[1] || ra[2] - rb[2];
 };
 const cardPrice = (value, lang) => {
   const v = String(value ?? '').trim();
@@ -709,7 +660,7 @@ function eventPage(lang,e,all,now=new Date()) {
   const tidStart=shownFramsyningar.length?shownFramsyningar[0].start:e.start;
   const tidsspenn=(tidDagar.size===1&&e.slutt&&time(e.slutt)!==time(tidStart))?'–'+time(e.slutt):'';
   const timeFact=shownDays.length>1?dayTimes(e,shownDays[0]):(shownTimes||eventTimes(e,lang))+tidsspenn;
-  const detail=`<nav class="breadcrumb"><a href="${root(lang)}">${tr(lang,'Alle arrangementer','All events')}</a><span aria-hidden="true"> / </span>${esc(title)}</nav><article class="detail" data-sted="${esc(e.sted||'')}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}"><div class="detail-art"><img class="hero-image" src="${esc(heroArt(e))}" alt="${esc(imageAlt)}" width="1500" height="1000">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="detail-heading"><p class="eyebrow">${esc((e.kategori||[]).map(x=>cats.find(c=>c.key===x)?.[lang]||x).join(' · '))}</p><h1>${esc(title)}</h1>${lead?`<p class="lead">${esc(lead)}</p>`:''}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL – IKKE ET REELT ARRANGEMENT','FICTIONAL EXAMPLE – NOT A REAL EVENT')}</span>`:''}${archived?`<p class="archive-label">${tr(lang,'Arkivert arrangement','Archived event')}</p>`:''}</div><dl class="facts">${fact(tr(lang,'Dato','Date'),dateFact)}${fact(tr(lang,'Tid','Time'),timeFact)}${fact(tr(lang,'Sted','Venue'),e.sted)}${fact(tr(lang,'Adresse','Address'),e.adresse)}${fact(tr(lang,'Pris','Price'),e.pris?priceText(e.pris,lang):(e.gratis?tr(lang,'Gratis','Free'):''))}${fact(tr(lang,'Aldersgrense','Age limit'),ageLimit(e.aldersgrense,lang))}</dl>${scheduleBlock(e,lang,shownDays)}<div class="story">${(body||'').split(/\n\n/).filter(Boolean).map(p=>`<p>${inline(p)}</p>`).join('')}</div>${e.kilde_url&&!e.eksempel?`<a class="ticket-link" href="${esc(e.kilde_url)}" target="_blank" rel="noopener noreferrer">${tr(lang,'Billetter og mer info','Tickets and more information')} <span aria-hidden="true">↗</span></a><p class="ticket-note">${tr(lang,'Billettstatus er ikke kontrollert for alle arrangementer. Se arrangørens side for oppdatert informasjon.','Ticket availability is not checked for every event — check with the organiser.')}</p>`:''}${e.eksempel?`<p class="source-note">${tr(lang,'Eksempeltekst og plassholderbilde laget for tromsø.net. Ingen virkelig arrangør eller billettsalg.','Sample text and placeholder image created for tromsø.net. No real organiser or tickets.')}</p>`:sourceNote(e,lang)}</article><section class="related"><div class="results-head"><h2>${tr(lang,'Mer som skjer samme dag','More on the same day')}</h2></div>${related.length?`<div class="event-grid">${related.map(x=>card(x,lang,now)).join('')}</div>`:`<p>${tr(lang,'Ingen andre arrangementer denne dagen ennå.','No other events that day yet.')}</p>`}</section>`;
+  const detail=`<nav class="breadcrumb"><a href="${root(lang)}">${tr(lang,'Alle arrangementer','All events')}</a><span aria-hidden="true"> / </span>${esc(title)}</nav><article class="detail" data-sted="${esc(e.sted||'')}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}"><div class="detail-art"><img class="hero-image" src="${esc(heroArt(e))}" alt="${esc(imageAlt)}" width="1500" height="1000">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="detail-heading"><p class="eyebrow">${esc((e.kategori||[]).map(x=>cats.find(c=>c.key===x)?.[lang]||x).join(' · '))}</p><h1>${esc(title)}</h1>${lead?`<p class="lead">${esc(lead)}</p>`:''}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL – IKKE ET REELT ARRANGEMENT','FICTIONAL EXAMPLE – NOT A REAL EVENT')}</span>`:''}${archived?`<p class="archive-label">${tr(lang,'Arkivert arrangement','Archived event')}</p>`:''}</div><dl class="facts">${fact(tr(lang,'Dato','Date'),dateFact)}${fact(tr(lang,'Tid','Time'),timeFact)}${fact(tr(lang,'Sted','Venue'),e.sted)}${fact(tr(lang,'Adresse','Address'),e.adresse)}${fact(tr(lang,'Pris','Price'),e.pris?((e.prisFra?tr(lang,'fra ','from '):'')+priceText(e.pris,lang)):(e.gratis?tr(lang,'Gratis','Free'):''))}${fact(tr(lang,'Aldersgrense','Age limit'),ageLimit(e.aldersgrense,lang))}</dl>${scheduleBlock(e,lang,shownDays)}<div class="story">${(body||'').split(/\n\n/).filter(Boolean).map(p=>`<p>${inline(p)}</p>`).join('')}</div>${e.kilde_url&&!e.eksempel?`<a class="ticket-link" href="${esc(e.kilde_url)}" target="_blank" rel="noopener noreferrer">${tr(lang,'Billetter og mer info','Tickets and more information')} <span aria-hidden="true">↗</span></a><p class="ticket-note">${tr(lang,'Billettstatus er ikke kontrollert for alle arrangementer. Se arrangørens side for oppdatert informasjon.','Ticket availability is not checked for every event — check with the organiser.')}</p>`:''}${e.eksempel?`<p class="source-note">${tr(lang,'Eksempeltekst og plassholderbilde laget for tromsø.net. Ingen virkelig arrangør eller billettsalg.','Sample text and placeholder image created for tromsø.net. No real organiser or tickets.')}</p>`:sourceNote(e,lang)}</article><section class="related"><div class="results-head"><h2>${tr(lang,'Mer som skjer samme dag','More on the same day')}</h2></div>${related.length?`<div class="event-grid">${related.map(x=>card(x,lang,now)).join('')}</div>`:`<p>${tr(lang,'Ingen andre arrangementer denne dagen ennå.','No other events that day yet.')}</p>`}</section>`;
   return shell(lang,title,detail,eventUrl(e,lang==='no'?'en':'no'),'','page-event',catSlug(e.kategori));
 }
 function about(lang) {

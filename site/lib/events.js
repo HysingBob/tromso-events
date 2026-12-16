@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const {ordinaryPrice} = require('./price');
 const zone = 'Europe/Oslo';
 const fmt = new Intl.DateTimeFormat('sv-SE', {timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function osloNow(date = new Date()) { return fmt.format(date).replace(' ','T'); }
@@ -82,11 +83,30 @@ function groupEvents(list, now = new Date()) {
     const prisKort = group.find(e => harPris(e) && String(e.start).slice(0, 10) >= iDag)
       || group.find(harPris)
       || head;
+    /* Editor-ruling 16.12: har framtidige framsyningar ulik ordinærpris, kan
+       éi rad ikkje seie sanninga om alle. Gruppesida seier då «fra <lågaste
+       ordinær>» og låner tier-strengen frå framsyninga med den lågaste
+       ordinærprisen. Lik pris → dagens streng, inga «fra» (støy).
+       Golvet er alltid ordinærpris: honnør/student/familie kan aldri bli
+       «fra»-talet (krev bestemt kjøpar). Utgått framsyning er aldri kjelde og
+       aldri golv, so kandidatane er berre framtidige (start >= iDag).
+       Rein render-semantikk: staging, kort og per-framsyningsprisar er urørte. */
+    const framtidigePrisar = [...new Map(group
+      .filter(e => harPris(e) && String(e.start).slice(0, 10) >= iDag)
+      .map(e => [String(e.start).slice(0, 10), e])).values()];
+    const verdier = framtidigePrisar.map(e => ordinaryPrice(e.pris)).filter(v => v !== null);
+    const ulikPris = verdier.length > 1 && new Set(verdier).size > 1;
+    const billigaste = ulikPris
+      ? framtidigePrisar.find(e => ordinaryPrice(e.pris) === Math.min(...verdier))
+      : null;
+    const prisVal = billigaste || prisKort;
     out.push({
       ...head,
       id: first.id,
       start: first.start,
-      pris: prisKort.pris || '',
+      pris: prisVal.pris || '',
+      /* True berre når prisen rendrast som «fra X» — elles fråverande. */
+      prisFra: !!ulikPris,
       /* Berre kjeldebelagt slutt. Syntetisk slutt (= starten på siste framsyning)
          gav «12:00–12:00» i Tid-feltet på sider som listar fleire dagar
          (pensjonskuppet, bitter-jul; målt 11.12.2026). Slutten av speleperioden

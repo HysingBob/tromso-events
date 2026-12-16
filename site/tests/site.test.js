@@ -199,9 +199,13 @@ test('group price prefers the first upcoming occurrence over an expired head pri
   const now = new Date('2026-12-16T08:00:00Z');
   const groups = groupEvents(cards, now);
   assert.equal(groups[0].id, '2026-12-15-utgatt-pris', 'side-id er framleis fyrste framsyning');
-  assert.match(groups[0].pris, /^185 kr/, 'prisen skal kome frå fyrste framtidige kort, ikkje det utgåtte hovudet');
+  /* 16.12-ruling (gruppepris): framtidige 185 og 165 er ulike, so sida seier
+     «fra 165» og låner tier-strengen frå 19.12. Det utgåtte hovudet (195) er
+     framleis aldri kjelde. */
+  assert.match(groups[0].pris, /^165 kr/, 'lågaste framtidige ordinærpris (185 mot 165), ikkje det utgåtte hovudet');
+  assert.equal(groups[0].prisFra, true, 'ulik framtidig ordinærpris skal gje «fra»');
   const page = render.eventPage('no', groups[0], groups, now);
-  assert.match(page, /Pris<\/dt><dd>185 kr/, 'detaljsida skal vise den framtidige prisen');
+  assert.match(page, /Pris<\/dt><dd>fra 165 kr/, 'detaljsida skal vise «fra» + lågaste framtidige pris');
   assert.doesNotMatch(page, /195 kr/, 'utgått pris skal ikkje på sida');
 
   // Ingen framtidig framsyning har pris → fall tilbake til fyrste kort som har pris.
@@ -217,6 +221,50 @@ test('group price prefers the first upcoming occurrence over an expired head pri
     {...base, id:'2026-12-18-utgatt-pris', start:'2026-12-18T20:00', pris:'', kilde_url:'https://example.test/f/utgatt-pris-film'}
   ], now);
   assert.equal(String(tom[0].pris || '').trim(), '', 'tom pris skal bli ståande tom');
+});
+
+/* Editor-ruling 16.12: har framtidige framsyningar ulik ORDINÆRpris, kan éi rad
+   ikkje seie sanninga om alle — då skal gruppesida seie «fra <lågaste ordinær>»
+   og låne tier-strengen frå framsyninga med den lågaste ordinærprisen. Lik pris
+   → dagens streng, inga «fra». Golvet er ordinærpris (aldri honnør/familie), og
+   utgått framsyning er aldri kjelde eller golv. Målt 16.12: avengers 195→175,
+   dune 185→165, hexe 165→99, julenissens 165→99. */
+test('gruppepris: ulik ordinærpris mellom framsyningar blir «fra» + lågaste ordinære', () => {
+  const { groupEvents } = require('../lib/events');
+  const base = { status:'publisert', sted:'Aurora kino', kategori:['Film'], gratis:false,
+    kilde_url:'https://example.test/f/fra-pris-film',
+    no:{tittel:'Fra-pris',ingress:'',tekst:'Ein film.'},
+    en:{title:'From price',lead:'',text:'A film.'} };
+  // Fast «no» 16.12: to framtidige framsyningar med 195 og 175 ordinært.
+  const now = new Date('2026-12-16T08:00:00Z');
+  const gruppe = groupEvents([
+    {...base, id:'2026-12-16-fra-pris', start:'2026-12-16T20:00', pris:'195 kr (ordinær); 100 kr (honnør)'},
+    {...base, id:'2026-12-21-fra-pris', start:'2026-12-21T20:00', pris:'175 kr (ordinær); 155 kr (honnør)'}
+  ], now);
+  assert.equal(gruppe[0].prisFra, true, 'ulik ordinærpris skal gje «fra»');
+  assert.match(gruppe[0].pris, /^175 kr/, 'tier-strengen kjem frå framsyninga med lågast ORDINÆRpris');
+  const sida = render.eventPage('no', gruppe[0], gruppe, now);
+  assert.match(sida, /Pris<\/dt><dd>fra 175 kr/, 'gruppesida skal rendra «fra 175 kr»');
+  assert.doesNotMatch(sida, /fra 100 kr/, 'honnørpris kan aldri bli golvet');
+  const engelsk = render.eventPage('en', gruppe[0], gruppe, now);
+  assert.match(engelsk, /Price<\/dt><dd>from NOK 175/, 'EN: «from NOK 175», inga norsk lekkasje');
+
+  // Lik ordinærpris (ulike tier-strengar) → dagens streng, inga «fra».
+  const lik = groupEvents([
+    {...base, id:'2026-12-16-fra-pris', start:'2026-12-16T20:00', pris:'175 kr (ordinær); 155 kr (honnør)'},
+    {...base, id:'2026-12-21-fra-pris', start:'2026-12-21T20:00', pris:'175 kr (ordinær); 145 kr (ung kulturrabatt 13–19 år)'}
+  ], now);
+  assert.equal(lik[0].prisFra, false, 'lik ordinærpris skal ikkje gje «fra»');
+  assert.doesNotMatch(render.eventPage('no', lik[0], lik, now), /Pris<\/dt><dd>fra /);
+
+  // Utgått framsyning med lågast pris er aldri golv.
+  const medUtgatt = groupEvents([
+    {...base, id:'2026-12-10-fra-pris', start:'2026-12-10T20:00', pris:'99 kr (ordinær)'},
+    {...base, id:'2026-12-16-fra-pris', start:'2026-12-16T20:00', pris:'195 kr (ordinær)'},
+    {...base, id:'2026-12-21-fra-pris', start:'2026-12-21T20:00', pris:'175 kr (ordinær)'}
+  ], now);
+  assert.match(medUtgatt[0].pris, /^175 kr/, 'utgått 99 kr skal ikkje bli golv');
+  assert.doesNotMatch(render.eventPage('no', medUtgatt[0], medUtgatt, now), /99 kr/);
 });
 
 /* Editor-ruling 15.12: på detaljsida skal `priceText` rå, og `gratis` berre vere
