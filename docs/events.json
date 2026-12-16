@@ -18,51 +18,6 @@
   "free": false
  },
  {
-  "title": "Open lecture by Dr Sarah Morgan: New neuroinformatics approaches to predicting and understanding mental health conditions.",
-  "start": "2026-12-16T09:30:00",
-  "venue": "Aud Tabletten, Pharmacy building, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/946553/open_lecture_by_dr_sarah_morgan_new_neuroinforma",
-  "image": "https://uit.no/Content/946560/cache=20260312104715/transformation=scale10000x560/Sarah%20Morgan.jpg",
-  "free": true
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-16T12:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "The Hunger Games Sunrise On The Reaping",
-  "start": "2026-12-16T12:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
-  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Pensjonskuppet",
-  "start": "2026-12-16T12:00:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/pensjonskuppet/1550",
-  "image": "https://images.filmgrail.com/1792763345445-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-16T12:15:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "ONSDAGSFILMEN | GRINCHEN",
   "start": "2026-12-16T13:30:00",
   "venue": "Verdensteatret, Tromsø",
@@ -70,15 +25,6 @@
   "url": "https://www.verdensteatret.no/movie/onsdagsfilmen-grinchen",
   "image": "https://www.verdensteatret.no/img/_movieThumb/MV5BMjM5NTE1NjQ4OF5BMl5BanBnXkFtZTgwNDI0NjQzNDM@._V1.jpg",
   "free": false
- },
- {
-  "title": "Help Desk: Research Data, Coding & HPC",
-  "start": "2026-12-16T14:00:00",
-  "venue": "UB 338, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/879633/help_desk_research_data_coding_hpc",
-  "image": "https://uit.no/Content/904720/cache=20252808140324/transformation=scale10000x560/promo_helpdesk_small.jpg",
-  "free": true
  },
  {
   "title": "Julenissens Verksted",
@@ -99,6 +45,24 @@
   "free": false
  },
  {
+  "title": "Pensjonskuppet",
+  "start": "2026-12-16T15:45:00",
+  "venue": "Aurora Kino, Sal 5, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/pensjonskuppet/1550",
+  "image": "https://images.filmgrail.com/1792763345445-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Avengers Doomsday",
+  "start": "2026-12-16T16:45:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "Strikkekafé",
   "start": "2026-12-16T17:00:00",
   "venue": "Hovedbiblioteket, møterommet, Tromsø",
@@ -106,6 +70,24 @@
   "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/strikkekafe",
   "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2024-02/Bilde%20strikkekaf%C3%A9.jpg.webp?itok=P2HjBGDN",
   "free": true
+ },
+ {
+  "title": "The Hunger Games Sunrise On The Reaping",
+  "start": "2026-12-16T17:45:00",
+  "venue": "Aurora Kino, Sal 4, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
+  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-16T18:00:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
+  "free": false
  },
  {
   "title": "familiekonstellasjon m/ Steffen Rostock",
@@ -167,7 +149,7 @@
   "venue": "Aurora Kino, Sal 2, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -284,7 +266,7 @@
   "venue": "Aurora Kino, Sal 2, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -294,15 +276,6 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
   "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Bitter Jul",
-  "start": "2026-12-18T12:00:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bitter-jul/1580",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bitter-jul-9209/backdrop/1794126608665?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -401,7 +374,7 @@
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -554,7 +527,7 @@
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -707,7 +680,7 @@
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -833,7 +806,7 @@
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -977,7 +950,7 @@
   "venue": "Aurora Kino, Sal 4, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1157,7 +1130,7 @@
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1292,7 +1265,7 @@
   "venue": "Aurora Kino, Sal 5, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1436,7 +1409,7 @@
   "venue": "Aurora Kino, Sal 5, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1584,6 +1557,24 @@
   "free": false
  },
  {
+  "title": "Guest Lecture, Professor Gopal Sapkota:  \"Induced-proximity approaches for targeted protein degradation and dephosphorylation\".",
+  "start": "2027-01-06T12:15:00",
+  "venue": "Tabletten (F1.101), Farmasibygget, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947273/guest_lecture_professor_gopal_sapkota_induced",
+  "image": "https://uit.no/Content/947271/cache=20261512125558/transformation=scale10000x560/gjesteforelesning.jpeg",
+  "free": true
+ },
+ {
+  "title": "Help Desk: Research Data, Coding & HPC",
+  "start": "2027-01-06T14:00:00",
+  "venue": "UB 338, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/879633/help_desk_research_data_coding_hpc",
+  "image": "https://uit.no/Content/904720/cache=20252808140324/transformation=scale10000x560/promo_helpdesk_small.jpg",
+  "free": true
+ },
+ {
   "title": "Rest & Reiki w/ Olivia",
   "start": "2027-01-06T17:00:00",
   "venue": "Løvetann, Grønnegata 118A, Tromsø",
@@ -1593,11 +1584,20 @@
   "free": false
  },
  {
-  "title": "Film and sea shanties: Moby-Dick screening in Tromsø",
+  "title": "Kveldsåpent museum // Museum open late",
+  "start": "2027-01-06T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947408/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
+  "title": "Film screening with sea shanties: Moby Dick (dir. John Huston, 1956)",
   "start": "2027-01-08T18:00:00",
   "venue": "Amtmannens, Grønnegata 83, 9008 Tromsø, UiT Tromsø",
   "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/947094/film_and_sea_shanties_moby-dick_screening_in_tro",
+  "url": "https://uit.no/tavla/artikkel/947094/film_screening_with_sea_shanties_moby_dick_dir",
   "image": "https://uit.no/Content/947093/cache=20261212000447/transformation=scale10000x560/image001.png",
   "free": true
  },
@@ -1656,12 +1656,30 @@
   "free": true
  },
  {
+  "title": "Kveldsåpent museum // Museum open late(13. januar)",
+  "start": "2027-01-13T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947414/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
   "title": "NLDL 2027: Industry & AI",
   "start": "2027-01-14T15:30:00",
   "venue": "Auditorium 1, Teorifagbygget hus 1, UiT Tromsø",
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/946611/nldl_2027_industry_ai",
   "image": "https://uit.no/Content/946609/cache=20260412091527/transformation=scale10000x560/banner.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(20. januar)",
+  "start": "2027-01-20T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947416/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
   "free": true
  },
  {
@@ -1701,6 +1719,15 @@
   "free": true
  },
  {
+  "title": "Kveldsåpent museum // Museum open late(27. januar)",
+  "start": "2027-01-27T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947417/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
   "title": "Brettspilltorsdag",
   "start": "2027-01-28T17:00:00",
   "venue": "Hovedbiblioteket, barneavdelingen, Tromsø",
@@ -1719,12 +1746,66 @@
   "free": false
  },
  {
+  "title": "GUIDED TOUR | The sami exhibitions",
+  "start": "2027-02-01T13:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/904400/guided_tour_the_sami_exhibitions",
+  "image": "https://uit.no/Content/947385/cache=20261612111148/transformation=scale10000x560/SAMEKULTUREN-06467%20Foto%20J%C3%B8rn%20Berger-Nyvoll.JPG",
+  "free": true
+ },
+ {
+  "title": "GUIDED TOUR | The sami exhibitions(2. februar)",
+  "start": "2027-02-02T13:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/904400/guided_tour_the_sami_exhibitions",
+  "image": "https://uit.no/Content/947385/cache=20261612111148/transformation=scale10000x560/SAMEKULTUREN-06467%20Foto%20J%C3%B8rn%20Berger-Nyvoll.JPG",
+  "free": true
+ },
+ {
   "title": "Lesesirkel: Elva som renner rundt livet",
   "start": "2027-02-02T17:30:00",
   "venue": "Hovedbiblioteket, møterommet, Tromsø",
   "source": "tromso_bibliotek",
   "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/lesesirkel-elva-som-renner-rundt-livet",
   "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-12/Lesesirkel%20Elva%20som%20renner%20rundt%20livet.png.webp?itok=5mjpOZ5_",
+  "free": true
+ },
+ {
+  "title": "GUIDED TOUR | The sami exhibitions(3. februar)",
+  "start": "2027-02-03T13:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/904400/guided_tour_the_sami_exhibitions",
+  "image": "https://uit.no/Content/947385/cache=20261612111148/transformation=scale10000x560/SAMEKULTUREN-06467%20Foto%20J%C3%B8rn%20Berger-Nyvoll.JPG",
+  "free": true
+ },
+ {
+  "title": "GUIDED TOUR | The sami exhibitions(4. februar)",
+  "start": "2027-02-04T13:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/904400/guided_tour_the_sami_exhibitions",
+  "image": "https://uit.no/Content/947385/cache=20261612111148/transformation=scale10000x560/SAMEKULTUREN-06467%20Foto%20J%C3%B8rn%20Berger-Nyvoll.JPG",
+  "free": true
+ },
+ {
+  "title": "GUIDED TOUR | The sami exhibitions",
+  "start": "2027-02-05T13:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/904400/guided_tour_the_sami_exhibitions",
+  "image": "https://uit.no/Content/947385/cache=20261612111148/transformation=scale10000x560/SAMEKULTUREN-06467%20Foto%20J%C3%B8rn%20Berger-Nyvoll.JPG",
+  "free": true
+ },
+ {
+  "title": "GUIDED TOUR | The sami exhibitions(6. februar)",
+  "start": "2027-02-06T13:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/904400/guided_tour_the_sami_exhibitions",
+  "image": "https://uit.no/Content/947385/cache=20261612111148/transformation=scale10000x560/SAMEKULTUREN-06467%20Foto%20J%C3%B8rn%20Berger-Nyvoll.JPG",
   "free": true
  },
  {
@@ -1941,15 +2022,6 @@
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/936431/31st_eu-us_transport_task_force_workshop",
   "image": "https://uit.no/Content/936436/cache=20261708122908/transformation=scale10000x560/OEG-2014-03-29-13-32-14-1.jpg",
-  "free": true
- },
- {
-  "title": "Ordkalotten:Festivalåpning",
-  "start": "2027-11-05T16:00:00",
-  "venue": "Hovedbiblioteket, plan 2, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/11/ordkalotten-festivalapning",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-10/Ordkalotten.jpg.webp?itok=xnxeAtB8",
   "free": true
  },
  {
