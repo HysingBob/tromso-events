@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-19-viqueens",
+  "start": "2026-12-19T14:00",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinær); 145 kr (honnør og barn); 140 kr (ung kulturrabatt 13–19 år); 135 kr (familie, min. 4 personer)",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Film"
+  ],
+  "malgruppe": [
+    "Familie"
+  ],
+  "no": {
+    "tittel": "ViQueens",
+    "ingress": "Ingrid og Hedvig legger ut på en reise fra Lofotr til Kina i dette norske familieeventyret.",
+    "tekst": "I vikingriket Lofotr følger Ingrid, kongens datter, og bestevennen Hedvig en ung blindpassasjer hjem til Kina. Reisen går via iskalde fjorder og Silkeveien til keiserens palass. Underveis oppdager de at foreldrene deres ikke er heltene de trodde, og bestemmer seg for å stå imot plyndringene.\n\nLørdag 19. desember kl. 14.00 i Sal 4. [Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/viqueens/1490)."
+  },
+  "en": {
+    "title": "ViQueens",
+    "lead": "Ingrid and Hedvig set out on a journey from Lofotr to China in this Norwegian family adventure.",
+    "text": "In the Viking kingdom of Lofotr, Ingrid, the king’s daughter, and her best friend Hedvig accompany a young stowaway home to China. Their journey takes them across icy fjords and along the Silk Road to the emperor’s palace. Along the way, they discover that their parents are not the heroes they believed them to be, and decide to stand against the raids.\n\nSaturday 19 December at 14:00 in Screen 4. [See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/viqueens/1490)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200",
+  "bildetekst_no": "Arrangørens bakgrunnsbilde for ViQueens.",
+  "bildetekst_en": "Organizer-provided backdrop image for ViQueens.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/viqueens/1490",
+  "status": "publisert",
+  "visningstider": []
+}
