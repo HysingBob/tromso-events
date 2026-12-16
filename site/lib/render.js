@@ -234,6 +234,15 @@ const PRICE_PHRASES = [
      Ordlyden er Editor sin, jf. rules/editor-rules.md. */
   ['frivillig donasjon til musikeren', 'voluntary donation to the musician'],
   ['familie', 'family'],
+  /* Editor 2026-12-16 (ratifisert): «barnas superkino» er eit produktnamn, ikkje
+     eit vanleg ord — Aurora Kino sine 99 kr-formidagssyningar. Frasen mangla, so
+     alt-eller-inkje heldt heile segmentet norsk på engelsk side
+     («Price = NOK 99 (barnas superkino)», målt 20.12-framsyningane, 4 event).
+     Husregelen for pris-EN: kartet attgjev det som står, det tolkar ikkje —
+     norsk som synest er ein feil vi ser, oppdikta engelsk ein feil vi ikkje ser.
+     Ordlyden er Alvin sin, ratifisert av Editor. Naturleg engelsk («kids'
+     matinee») ville mist namneattgjevinga; det valet er Bob sitt. */
+  ['barnas superkino', "kids' super cinema"],
   // Funksjonsord: utan dei står norsk preposisjonsbruk att mellom etikettane
   // («children under 18 years og …»). Frasar over vinn uansett på lengd.
   ['og', 'and'],

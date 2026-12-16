@@ -14,6 +14,19 @@ test('frasekart: korte former og eigennamn', () => {
   assert.equal(priceText('Gratis inngang', 'en'), 'Free admission');
 });
 
+/* Editor 2026-12-16 (ratifisert, ordlyd Alvin): «barnas superkino» er eit
+   produktnamn og skal attgjevast, ikkje omsetjast fritt. Før raden fanst heldt
+   alt-eller-inkje heile segmentet norsk: «Price = NOK 99 (barnas superkino)»
+   på 20.12-framsyningane (4 event, målt i køyr). Målt no:
+   priceText('99 kr (barnas superkino)','en') = "NOK 99 (kids' super cinema)",
+   priceFalls på same segment = [] (heile segmentet går gjennom, parentesen står). */
+test('frasekart: «barnas superkino» vert attgjeve på engelsk, ikkje halvomsett', () => {
+  assert.equal(priceText('99 kr (barnas superkino)', 'en'), "NOK 99 (kids' super cinema)");
+  assert.equal(priceText('99 kr (Barnas superkino)', 'en'), "NOK 99 (Kids' super cinema)");
+  assert.equal(priceText('99 kr (barnas superkino)', 'no'), '99 kr (barnas superkino)');
+  assert.deepEqual(priceFalls('99 kr (barnas superkino)').rest || [], []);
+});
+
 test('frasekart: lange frasar slår korte ord', () => {
   assert.equal(
     priceText('Ordinær vokseninngang: 213 kr på hverdager; gratis for medlemmer', 'en'),
