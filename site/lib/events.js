@@ -36,7 +36,8 @@ function showingsOf(event) {
    Moby Dick 25 kort og éi side, ikkje 25 sider med same tekst.
    Eit arrangement kan overstyre nøkkelen med feltet «serie» (t.d. to
    produksjonar som deler éi arrangørsida). */
-function groupEvents(list) {
+function groupEvents(list, now = new Date()) {
+  const iDag = osloNow(now).slice(0, 10);
   const by = new Map();
   for (const e of list) {
     const key = e.serie || e.kilde_url || e.id;
@@ -65,11 +66,22 @@ function groupEvents(list) {
        har han: hovudkortet er fyrste framsyning, og ei utgått framsyning kan
        ikkje kjeldeverifiserast (tom pris etter standarden). Då ville gruppesida
        rendra inga prisrad sjølv om 8 av 9 kort har kjeldebelagt pris (målt
-       2026-12-11: markens-grøde 08.–17.12.). Ta prisen frå fyrste kort som
-       faktisk har han; teksten og resten av felta kjem framleis frå `head`. */
-    const prisKort = String(head.pris || '').trim()
-      ? head
-      : (group.find(e => String(e.pris || '').trim()) || head);
+       2026-12-11: markens-grøde 08.–17.12.).
+       Vaktar berre mot TOM pris, ikkje mot UTGÅTT pris, var feilen: eit hovud
+       som sjølv er passert, men som ber ein pris frå si eiga framsyning, vann
+       over framtidige sysken — gruppesida synte prisen til ei framsyning ein
+       ikkje kan kjøpe billett til (dune 15.12: 195/175/170/160 mot 185/165/160;
+       viqueens 15.12: 185/165/160/155 mot 165/145/140; målt 16.12.2026).
+       Difor: prisen kjem frå fyrste framsyning som er i dag eller seinare OG
+       har pris. Rekkjefølgja er alt sortert på «start», so «fyrste framtidige
+       med pris» er veldefinert. Teksten og resten av felta kjem framleis frå
+       `head` — dette rører berre kva pris som vert rendra. (Editor-ruling 16.12:
+       ein pris som er ulik mellom framtidige framsyningar kan éi rad ikkje seie
+       sanninga om; presedensen er fyrste framtidige med pris + rapport.) */
+    const harPris = e => String(e.pris || '').trim();
+    const prisKort = group.find(e => harPris(e) && String(e.start).slice(0, 10) >= iDag)
+      || group.find(harPris)
+      || head;
     out.push({
       ...head,
       id: first.id,

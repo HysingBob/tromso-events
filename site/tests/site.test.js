@@ -178,6 +178,47 @@ test('group price falls back to the first card that has one', () => {
   assert.equal(String(uten[0].pris || '').trim(), '', 'tom pris skal bli ståande tom');
 });
 
+/* Editor-ruling 16.12: eit hovudkort som sjølv er passert, men som ber prisen
+   frå si eiga utgåtte framsyning, skal IKKJE vinne over framtidige sysken —
+   den regelen vakta berre mot tom pris, ikkje mot utgått pris. Prisen kjem frå
+   fyrste framsyning som er i dag eller seinare og har pris. Målt 16.12:
+   dune 15.12 (hovud) 195/175/170/160 mot 16.–20.12 185/165/160, viqueens
+   15.12 185/165/160/155 mot 19.12 165/145/140. */
+test('group price prefers the first upcoming occurrence over an expired head price', () => {
+  const { groupEvents } = require('../lib/events');
+  const base = { status:'publisert', sted:'Aurora kino', kategori:['Film'], gratis:false,
+    kilde_url:'https://example.test/f/utgatt-pris-film',
+    no:{tittel:'Utgått pris',ingress:'',tekst:'Ein film.'},
+    en:{title:'Expired price',lead:'',text:'A film.'} };
+  const cards = [
+    {...base, id:'2026-12-15-utgatt-pris', start:'2026-12-15T20:00', pris:'195 kr (ordinær); 175 kr (honnør)'},
+    {...base, id:'2026-12-16-utgatt-pris', start:'2026-12-16T20:00', pris:'185 kr (ordinær); 165 kr (honnør)'},
+    {...base, id:'2026-12-19-utgatt-pris', start:'2026-12-19T20:00', pris:'165 kr (ordinær); 145 kr (honnør)'}
+  ];
+  // Fast «no» 16.12 kl. 09: hovudkortet (15.12) er utgått, 16.12 og 19.12 er att.
+  const now = new Date('2026-12-16T08:00:00Z');
+  const groups = groupEvents(cards, now);
+  assert.equal(groups[0].id, '2026-12-15-utgatt-pris', 'side-id er framleis fyrste framsyning');
+  assert.match(groups[0].pris, /^185 kr/, 'prisen skal kome frå fyrste framtidige kort, ikkje det utgåtte hovudet');
+  const page = render.eventPage('no', groups[0], groups, now);
+  assert.match(page, /Pris<\/dt><dd>185 kr/, 'detaljsida skal vise den framtidige prisen');
+  assert.doesNotMatch(page, /195 kr/, 'utgått pris skal ikkje på sida');
+
+  // Ingen framtidig framsyning har pris → fall tilbake til fyrste kort som har pris.
+  const bareUtgatt = groupEvents([
+    {...base, id:'2026-12-10-utgatt-pris', start:'2026-12-10T20:00', pris:'195 kr (ordinær)'},
+    {...base, id:'2026-12-17-utgatt-pris', start:'2026-12-17T20:00', pris:''}
+  ], now);
+  assert.match(bareUtgatt[0].pris, /^195 kr/, 'fallback: fyrste kort som har pris når ingen framtidig har det');
+
+  // Heilt utan pris → framleis tom rad.
+  const tom = groupEvents([
+    {...base, id:'2026-12-15-utgatt-pris', start:'2026-12-15T20:00', pris:''},
+    {...base, id:'2026-12-18-utgatt-pris', start:'2026-12-18T20:00', pris:'', kilde_url:'https://example.test/f/utgatt-pris-film'}
+  ], now);
+  assert.equal(String(tom[0].pris || '').trim(), '', 'tom pris skal bli ståande tom');
+});
+
 /* Editor-ruling 15.12: på detaljsida skal `priceText` rå, og `gratis` berre vere
    fallback når `pris` er tom. Kortet i listinga held fram med brevheit («Free»).
    Målt 15.12: heading-to-backbeat 19.12 rendra «Pris Gratis» / «Price Free» og
