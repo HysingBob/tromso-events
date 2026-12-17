@@ -327,6 +327,27 @@ test('no synthetic end time: slutt only from source, Tid without dash across day
   assert.match(single, /Tid<\/dt><dd>18:00–19:00/, 'kjeldebelagt slutt skal framleis gje strek');
 });
 
+/* Fleire framsyningstider same dag: slutt-klokka kan ikkje henge på éi av dei.
+   2027-02-14-nordlysfestivalen-ad-astra har visningstider [16:00, 18:00] og
+   slutt 17:00; Tid rendra «16:00, 18:00–17:00» — eit spenn som ikkje finst
+   (målt 17.12.2026). Streken skal berre kome når kjelda oppgir éi tid. */
+test('Tid utan strek når kjelda oppgir fleire framsyningstider same dag', () => {
+  const base = { status:'publisert', sted:'Tromsø Kulturhus', kategori:['Scene'], gratis:false,
+    kilde_url:'https://example.test/scene/ad-astra', no:{tittel:'Ad Astra',ingress:'',tekst:'Danseframsyning.'},
+    en:{title:'Ad Astra',lead:'',text:'Dance performance.'} };
+  const fleire = {...base, id:'2027-02-14-ad-astra', start:'2027-02-14T16:00', slutt:'2027-02-14T17:00',
+    datoer:['2027-02-14'], visningstider:['16:00','18:00']};
+  const side = render.eventPage('no', fleire, [fleire], new Date('2026-12-01T08:00:00Z'));
+  assert.match(side, /Tid<\/dt><dd>16:00, 18:00<\/dd>/, 'begge framsyningstidene skal stå, utan strek');
+  assert.doesNotMatch(side, /Tid<\/dt><dd>[^<]*–/, 'fleire framsyningstider same dag skal ikkje ha strek');
+
+  // Éi framsyning med ISO-verdi held fram med strek (kjelda oppgir éi tid).
+  const ei = {...base, id:'2027-02-15-ei-framsyning', start:'2027-02-15T18:00', slutt:'2027-02-15T19:30',
+    datoer:['2027-02-15'], visningstider:['2027-02-15T18:00']};
+  const eiSide = render.eventPage('no', ei, [ei], new Date('2026-12-01T08:00:00Z'));
+  assert.match(eiSide, /Tid<\/dt><dd>18:00–19:30/, 'éi framsyning med kjeldebelagt slutt skal ha strek');
+});
+
 /* Når berre éin framsyningdag står att, skal Dato og Tid handle om den dagen —
    ikkje om produksjonens fyrste (passerte) framsyning. Målt 11.12.2026:
    velkommen-til-familien viste Dato «24. november 2026» og Tid

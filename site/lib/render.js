@@ -652,13 +652,17 @@ function eventPage(lang,e,all,now=new Date()) {
   const shownSet=new Set(shownDays);
   const shownFramsyningar=alleFramsyningar.filter(s=>shownSet.has(s.day));
   const shownTimes=[...new Set(shownFramsyningar.map(s=>s.start.slice(11,16)))].join(', ');
-  /* Strek berre når Tid-feltet gjeld éin dag og kjelda faktisk oppgir ein slutt
-     som er ulik framsyninga streken heng etter. Eit Tid-felt som listar fleire
-     dagar skal aldri ha strek: der er slutt-klokka gjetting om kva framsyning
-     ho høyrer til (pensjonskuppet og bitter-jul rendra «12:00–12:00»). */
+  /* Strek berre når Tid-feltet gjeld éin dag, kjelda oppgir berre éi
+     framsyningstid, og slutt-klokka er ulik den framsyninga. Listar feltet
+     fleire tider, er streken gjetting om kva framsyning slutt høyrer til:
+     2027-02-14-nordlysfestivalen-ad-astra rendra «16:00, 18:00–17:00» av
+     slutt 17:00 og visningstider [16:00, 18:00] (målt 17.12.2026). Klokka
+     lesst med regex, so både «16:00» og «2027-02-14T16:00» tel. */
   const tidDagar=new Set(shownFramsyningar.map(s=>s.day));
+  const klokka=v=>{const m=String(v||'').match(/(\d{2}:\d{2})/);return m?m[1]:'';};
+  const kjeldeTider=new Set(((Array.isArray(e.visningstider)&&e.visningstider.length)?e.visningstider:[e.start]).map(klokka).filter(Boolean));
   const tidStart=shownFramsyningar.length?shownFramsyningar[0].start:e.start;
-  const tidsspenn=(tidDagar.size===1&&e.slutt&&time(e.slutt)!==time(tidStart))?'–'+time(e.slutt):'';
+  const tidsspenn=(tidDagar.size===1&&kjeldeTider.size<=1&&e.slutt&&time(e.slutt)!==time(tidStart))?'–'+time(e.slutt):'';
   const timeFact=shownDays.length>1?dayTimes(e,shownDays[0]):(shownTimes||eventTimes(e,lang))+tidsspenn;
   const detail=`<nav class="breadcrumb"><a href="${root(lang)}">${tr(lang,'Alle arrangementer','All events')}</a><span aria-hidden="true"> / </span>${esc(title)}</nav><article class="detail" data-sted="${esc(e.sted||'')}" data-categories="${esc((e.kategori||[]).join('|'))}" data-category="${esc(catSlug(e.kategori))}"><div class="detail-art"><img class="hero-image" src="${esc(heroArt(e))}" alt="${esc(imageAlt)}" width="1500" height="1000">${merkeText(e,lang)?`<span class="card-stamp">${esc(merkeText(e,lang))}</span>`:''}</div><div class="detail-heading"><p class="eyebrow">${esc((e.kategori||[]).map(x=>cats.find(c=>c.key===x)?.[lang]||x).join(' · '))}</p><h1>${esc(title)}</h1>${lead?`<p class="lead">${esc(lead)}</p>`:''}${e.eksempel?`<span class="sample-mark">${tr(lang,'FIKTIVT EKSEMPEL – IKKE ET REELT ARRANGEMENT','FICTIONAL EXAMPLE – NOT A REAL EVENT')}</span>`:''}${archived?`<p class="archive-label">${tr(lang,'Arkivert arrangement','Archived event')}</p>`:''}</div><dl class="facts">${fact(tr(lang,'Dato','Date'),dateFact)}${fact(tr(lang,'Tid','Time'),timeFact)}${fact(tr(lang,'Sted','Venue'),e.sted)}${fact(tr(lang,'Adresse','Address'),e.adresse)}${fact(tr(lang,'Pris','Price'),e.pris?((e.prisFra?tr(lang,'fra ','from '):'')+priceText(e.pris,lang)):(e.gratis?tr(lang,'Gratis','Free'):''))}${fact(tr(lang,'Aldersgrense','Age limit'),ageLimit(e.aldersgrense,lang))}</dl>${scheduleBlock(e,lang,shownDays)}<div class="story">${(body||'').split(/\n\n/).filter(Boolean).map(p=>`<p>${inline(p)}</p>`).join('')}</div>${e.kilde_url&&!e.eksempel?`<a class="ticket-link" href="${esc(e.kilde_url)}" target="_blank" rel="noopener noreferrer">${tr(lang,'Billetter og mer info','Tickets and more information')} <span aria-hidden="true">↗</span></a><p class="ticket-note">${tr(lang,'Billettstatus er ikke kontrollert for alle arrangementer. Se arrangørens side for oppdatert informasjon.','Ticket availability is not checked for every event — check with the organiser.')}</p>`:''}${e.eksempel?`<p class="source-note">${tr(lang,'Eksempeltekst og plassholderbilde laget for tromsø.net. Ingen virkelig arrangør eller billettsalg.','Sample text and placeholder image created for tromsø.net. No real organiser or tickets.')}</p>`:sourceNote(e,lang)}</article><section class="related"><div class="results-head"><h2>${tr(lang,'Mer som skjer samme dag','More on the same day')}</h2></div>${related.length?`<div class="event-grid">${related.map(x=>card(x,lang,now)).join('')}</div>`:`<p>${tr(lang,'Ingen andre arrangementer denne dagen ennå.','No other events that day yet.')}</p>`}</section>`;
   return shell(lang,title,detail,eventUrl(e,lang==='no'?'en':'no'),'','page-event',catSlug(e.kategori));
