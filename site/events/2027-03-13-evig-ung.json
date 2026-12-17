@@ -1,0 +1,30 @@
+{
+  "id": "2027-03-13-evig-ung",
+  "start": "2027-03-13T16:30",
+  "slutt": "2027-03-13T18:05",
+  "sted": "Kulturhuset i Tromsø (Hovedscenen)",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "830 kr (ordinær), 750 kr (gruppe på 10+)",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Scene"
+  ],
+  "no": {
+    "tittel": "Evig Ung",
+    "ingress": "En musikalsk komedie om fem tidligere scenestjerner på sykehjem, med rock’n’roll, varme og frekk humor.",
+    "tekst": "I «Evig Ung» har Hege Schøyen, Ingar Helge Gimle, Henrik Mestad, Hilde Lyrån og Gisle Børge Styve flyttet inn på sykehjem. Når sykepleieren snur ryggen til, våkner rebellene i dem til live igjen. Forestillingen byr på kjente pop- og rockelåter, humor og et skråblikk på det å bli eldre.\n\nForestillingen spilles på Hovedscenen i Kulturhuset i Tromsø. Varighet: 95 minutter. Aldersgrense: 18 år. Ordinær billett koster 830 kr, og gruppebilletter for 10 personer eller flere koster 750 kr per billett. [Les mer hos Kulturhuset](https://kulturhuset.tr.no/arrangement/evig-ung/)."
+  },
+  "en": {
+    "title": "Evig Ung",
+    "lead": "A musical comedy about five former stage stars in a care home, filled with rock ’n’ roll, warmth and cheeky humour.",
+    "text": "In “Evig Ung”, Hege Schøyen, Ingar Helge Gimle, Henrik Mestad, Hilde Lyrån and Gisle Børge Styve have moved into a care home. When the nurse turns away, their rebellious sides come to life again. The show features familiar pop and rock songs, humour and a playful take on growing older.\n\nThe show is performed on the Main Stage at Kulturhuset in Tromsø. Duration: 95 minutes. Age limit: 18. Standard tickets cost NOK 830; group tickets for 10 or more cost NOK 750 per ticket. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/evig-ung/)."
+  },
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_51261.jpg",
+  "bildetekst_no": "Arrangørens billettbilete for Evig Ung.",
+  "bildetekst_en": "Organizer ticket image for Evig Ung.",
+  "kilde_navn": "Kulturhuset Tromsø",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/evig-ung/",
+  "status": "publisert"
+}
