@@ -1,0 +1,31 @@
+{
+  "id": "2027-01-14-kickoff",
+  "start": "2027-01-14T16:00",
+  "slutt": "2027-01-14T19:00",
+  "sted": "Tvibit, Parkgata 27/29",
+  "sted_kort": "Tvibit",
+  "adresse": "Parkgata 27/29, 9008 Tromsø",
+  "pris": "Gratis",
+  "gratis": true,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "KICKOFF!",
+    "ingress": "Torsdag 14. januar sparker Tvibit i gang det nye året.",
+    "tekst": "Torsdag 14. januar sparker Tvibit i gang det nye året.\n\nDet blir gratis hybelmiddag, programpresentasjon av TIFF ung, live filmquiz, konsert med Restless og SKØLL og konkurranse med premier.\n\n[Les meir hos Tvibit](https://tvibit.net/aktivitetskalender/2027/1/14/kickoff)."
+  },
+  "en": {
+    "title": "KICKOFF!",
+    "lead": "On Thursday 14 January Tvibit kicks off the new year.",
+    "text": "On Thursday 14 January Tvibit kicks off the new year.\n\nThere will be a free dorm dinner, a programme presentation from TIFF ung, a live film quiz, concerts with Restless and SKØLL, and a competition with prizes.\n\n[Read more at Tvibit](https://tvibit.net/aktivitetskalender/2027/1/14/kickoff)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/571895b7356fb0279228bcdc/1797330158976-THSYY6B5YPSZ515EEG82/Kickoff+2027+1.png",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for KICKOFF!.",
+  "bildetekst_en": "Organizer-provided image for KICKOFF!.",
+  "kilde_navn": "Tvibit",
+  "kilde_url": "https://tvibit.net/aktivitetskalender/2027/1/14/kickoff",
+  "status": "publisert"
+}
