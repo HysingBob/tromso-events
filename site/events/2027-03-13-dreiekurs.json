@@ -1,0 +1,31 @@
+{
+  "id": "2027-03-13-dreiekurs",
+  "start": "2027-03-13T10:00",
+  "slutt": "2027-03-14T15:00",
+  "sted": "Skaperlaget, Storgata 32",
+  "sted_kort": "Skaperlaget",
+  "adresse": "Storgata 32, 9008 Tromsø",
+  "pris": "Dreiekurs: 3700 kr inkl. mva",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Dreiekurs på Skaperlaget",
+    "ingress": "To sammenhengende dager ved dreieskiven: lær å sentrere leira, dreie former og avdreie – med keramiker Laila Stigen.",
+    "tekst": "Oppdag gleden ved keramikk og bli med på dreiekurs. Har du alltid drømt om å forme leire med egne hender? Kurset er perfekt for deg som er nybegynner, eller som har litt erfaring fra før. Her får du en grundig innføring i alle stadier av dreiing – fra sentrering av leiren, til å lage bunn og trekke leira opp.\n\nDu lærer å dreie både sylindere, åpne og lukkede former, og får innføring i avdreiing. Kurset gir solide, grunnleggende kunnskaper om keramikk, bruk av dreieskive og avdreiing. Når produktene dine er råbrent, kan du komme tilbake og glasere dem selv – det avtaler dere sammen under kurset. Med få plasser får du tett og personlig veiledning hele veien.\n\nKurset går over to sammenhengende dager, med dreiing og avdreiing på programmet. Verkstedet serverer kaffe, te og vann, og på søndagen er det noe ekstra godt til kaffen. Alt du trenger er nysgjerrighet og skaperglede – forkler finnes, og ingen forkunnskaper er nødvendige. Kursholder er Laila Stigen, keramiker med svennebrev og mer enn 25 års erfaring.\n\n[Påmelding og billetter hos Skaperlaget](https://event.checkin.no/236994/)."
+  },
+  "en": {
+    "title": "Wheel-throwing course at Skaperlaget",
+    "lead": "Two consecutive days at the wheel: learn to centre the clay, throw forms and trim them – with ceramicist Laila Stigen.",
+    "text": "Discover the joy of ceramics and join a wheel-throwing course. Have you always dreamed of shaping clay with your own hands? This course is perfect if you are a beginner, or if you already have some experience. You get a thorough introduction to every stage of throwing – from centring the clay to making a base and pulling the clay up.\n\nYou learn to throw cylinders as well as open and closed forms, and you are introduced to trimming. The course gives you solid, basic knowledge of ceramics, of using the wheel and of trimming. Once your pieces have been bisque-fired, you can come back and glaze them yourself – you agree on this together during the course. With few places, you get close and personal guidance all the way.\n\nThe course runs over two consecutive days, with throwing and trimming on the programme. The workshop serves coffee, tea and water, and on the Sunday there is something extra good with the coffee. All you need is curiosity and the joy of making – aprons are available, and no prior knowledge is required. The course is taught by Laila Stigen, a ceramicist with a trade certificate and more than 25 years of experience.\n\n[Sign up and get tickets from Skaperlaget](https://event.checkin.no/236994/)."
+  },
+  "bilde": "https://app.checkin.no/static/15854/event_236994/image700.jpg?1797268624",
+  "bildetekst_no": "Arrangørens bilde fra dreiekurset på Skaperlaget.",
+  "bildetekst_en": "The organiser’s image from the wheel-throwing course at Skaperlaget.",
+  "kilde_navn": "Skaperlaget Keramikkverksted",
+  "arrangor": "SKAPERLAGET KERAMIKKVERKSTED AS",
+  "kilde_url": "https://event.checkin.no/236994/",
+  "status": "publisert"
+}
