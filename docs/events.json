@@ -1,65 +1,11 @@
 [
  {
-  "title": "HOME ALONE",
-  "start": "2026-12-15T18:45:00",
-  "venue": "Verdensteatret, Tromsø",
-  "source": "verdensteatret",
-  "url": "https://www.verdensteatret.no/movie/home-alone-2-1-1",
-  "image": "https://www.verdensteatret.no/img/_movieThumb/home_alone_01.jpg",
-  "free": false
- },
- {
-  "title": "DIE HARD",
-  "start": "2026-12-15T21:00:00",
-  "venue": "Verdensteatret, Tromsø",
-  "source": "verdensteatret",
-  "url": "https://www.verdensteatret.no/movie/die-hard-2",
-  "image": "https://www.verdensteatret.no/img/_movieThumb/die-hard.jpg",
-  "free": false
- },
- {
   "title": "ONSDAGSFILMEN | GRINCHEN",
   "start": "2026-12-16T13:30:00",
   "venue": "Verdensteatret, Tromsø",
   "source": "verdensteatret",
   "url": "https://www.verdensteatret.no/movie/onsdagsfilmen-grinchen",
   "image": "https://www.verdensteatret.no/img/_movieThumb/MV5BMjM5NTE1NjQ4OF5BMl5BanBnXkFtZTgwNDI0NjQzNDM@._V1.jpg",
-  "free": false
- },
- {
-  "title": "Julenissens Verksted",
-  "start": "2026-12-16T15:45:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
-  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Markens Grode",
-  "start": "2026-12-16T15:45:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/markens-grode/1574",
-  "image": "https://images.filmgrail.com/1793186397637-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Pensjonskuppet",
-  "start": "2026-12-16T15:45:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/pensjonskuppet/1550",
-  "image": "https://images.filmgrail.com/1792763345445-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-16T16:45:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -72,81 +18,9 @@
   "free": true
  },
  {
-  "title": "The Hunger Games Sunrise On The Reaping",
-  "start": "2026-12-16T17:45:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
-  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-16T18:00:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "familiekonstellasjon m/ Steffen Rostock",
-  "start": "2026-12-16T18:00:00",
-  "venue": "Løvetann, Grønnegata 118A, Tromsø",
-  "source": "lovetann",
-  "url": "https://www.tickettailor.com/events/lovetann/2543561",
-  "image": "",
-  "free": false
- },
- {
-  "title": "Wildwood",
-  "start": "2026-12-16T18:15:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wildwood/1669",
-  "image": "https://images.filmgrail.com/mediaserver/movies/wildwood-9440/backdrop/1793639584102?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "ØNSKEKONSERT I DOMKIRKA",
-  "start": "2026-12-16T19:00:00",
-  "venue": "Tromsø Domkirke, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/947059/onskekonsert_i_domkirka",
-  "image": "https://uit.no/Content/947060/cache=20261112135552/transformation=scale10000x560/Friederike%202026.jpg",
-  "free": true
- },
- {
-  "title": "You Can See Everything",
-  "start": "2026-12-16T20:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
-  "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-16T21:00:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
-  "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Symposium geopolitikk: Norges 200-mils sone – 50 år",
-  "start": "2026-12-17T11:00:00",
-  "venue": "NFH Store Auditorium (E-101), UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/946485/_symposium_geopolitikk_norges_200-mils_sone_50",
-  "image": "https://uit.no/Content/946487/cache=20260212085909/transformation=scale10000x560/Siri%20Jachlin_UiT_lite.png",
-  "free": true
- },
- {
   "title": "Avengers Doomsday",
   "start": "2026-12-17T12:00:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
   "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
@@ -155,7 +29,7 @@
  {
   "title": "Velkommen Til Familien",
   "start": "2026-12-17T12:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/velkommen-til-familien/1733",
   "image": "https://images.filmgrail.com/mediaserver/movies/velkommen-til-familien-9682/backdrop/1794305709358?optimizer=image&width=1200",
@@ -178,15 +52,6 @@
   "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
   "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
   "free": false
- },
- {
-  "title": "CANS Seminar: Leveraging One Health Laboratory Networks to Unravel Antimicrobial Resistance in the Tropics",
-  "start": "2026-12-17T12:15:00",
-  "venue": "Auditorium 10, Level 7, MH-building I, room U7.126, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/947218/cans_seminar_leveraging_one_health_laboratory_ne",
-  "image": "https://uit.no/Content/731931/cache=20222601171646/transformation=scale10000x560/Untitled-2.png",
-  "free": true
  },
  {
   "title": "Julenissens Verksted",
@@ -1539,6 +1404,15 @@
   "free": true
  },
  {
+  "title": "Book Launch for \"Still Breaking Ice: for twenty years in North Norway\" by Gabriela Sirbu",
+  "start": "2026-12-29T15:00:00",
+  "venue": "REGUS Tromsø, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947515/book_launch_for_still_breaking_ice_for_twenty_y",
+  "image": "https://uit.no/Content/947514/cache=20261712130714/transformation=scale10000x560/Bilde_event_FB.jpg",
+  "free": true
+ },
+ {
   "title": "Saint Sunniva – our first real (?) saint | Exhibition talk(30. desember)",
   "start": "2026-12-30T13:00:00",
   "venue": "The Arctic University Museum of Norway, Lars Thøringsveg 10, UiT Tromsø",
@@ -1595,7 +1469,7 @@
  {
   "title": "Film screening with sea shanties: Moby Dick (dir. John Huston, 1956)",
   "start": "2027-01-08T18:00:00",
-  "venue": "Amtmannens, Grønnegata 83, 9008 Tromsø, UiT Tromsø",
+  "venue": "Amtmandens, Grønnegata 83, 9008 Tromsø, UiT Tromsø",
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/947094/film_screening_with_sea_shanties_moby_dick_dir",
   "image": "https://uit.no/Content/947093/cache=20261212000447/transformation=scale10000x560/image001.png",
@@ -1701,11 +1575,11 @@
   "free": true
  },
  {
-  "title": "Solkonsert med Sandnessund Blandakor",
+  "title": "Solkonsert med Sandnessund Blandakor // Concert to celebrate the return of the sun",
   "start": "2027-01-24T13:00:00",
   "venue": "Norges arktiske universitetsmuseum, UiT Tromsø",
   "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/917281/solkonsert_med_sandnessund_blandakor",
+  "url": "https://uit.no/tavla/artikkel/917281/solkonsert_med_sandnessund_blandakor_concert_t",
   "image": "https://uit.no/Content/946726/cache=20260712145649/transformation=scale10000x560/Solkonsert%20240127.png",
   "free": true
  },
@@ -1809,6 +1683,15 @@
   "free": true
  },
  {
+  "title": "Konsert",
+  "start": "2027-02-06T14:00:00",
+  "venue": "Norges arktiske universitetsmuseum, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947481/konsert",
+  "image": "https://uit.no/Content/947482/cache=20261712102625/transformation=scale10000x560/Ava%20Freddy.jpg",
+  "free": true
+ },
+ {
   "title": "TEKdagen 2027",
   "start": "2027-02-10T09:00:00",
   "venue": "Lysgården, Medisin og helsefagbygget, UiT Tromsø",
@@ -1895,7 +1778,7 @@
   "venue": "Teorifagbygget og SVHUM, UiT Tromsø",
   "source": "uit",
   "url": "https://site.uit.no/nera2027/",
-  "image": "https://uit.no/Content/861610/cache=20242709105922/transformation=scale10000x560/ILP_bygget_UIT_11867_Foto_Jorn_Berger_Nyvoll.JPG",
+  "image": "https://uit.no/Content/947503/cache=20261712121528/transformation=scale10000x560/nfpf-logo%20%281%29.jpg",
   "free": true
  },
  {
@@ -2022,15 +1905,6 @@
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/936431/31st_eu-us_transport_task_force_workshop",
   "image": "https://uit.no/Content/936436/cache=20261708122908/transformation=scale10000x560/OEG-2014-03-29-13-32-14-1.jpg",
-  "free": true
- },
- {
-  "title": "Internasjonalt seminar:Helse på naturens bekostning– Hvordan kan helsetjenesten helbrede uten å skade?",
-  "start": "2027-11-05T19:00:00",
-  "venue": "Hovedbiblioteket, plan 2, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/11/internasjonalt-seminar-helse-pa-naturens-bekostning-hvordan-kan",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-11/Helse%20pa%CC%8A%20naturens%20bekostning-kopi.jpg.webp?itok=IaiON6_W",
   "free": true
  },
  {
