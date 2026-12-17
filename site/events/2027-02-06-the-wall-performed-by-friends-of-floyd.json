@@ -1,0 +1,30 @@
+{
+  "id": "2027-02-06-the-wall-performed-by-friends-of-floyd",
+  "start": "2027-02-06T17:00",
+  "slutt": "2027-02-06T19:00",
+  "sted": "Tromsø Kulturhus, Hovedscenen",
+  "sted_kort": "Kulturhuset",
+  "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
+  "pris": "Sone A: 899 kr; sone D: 779 kr; sone X: 659 kr; rullestol: 899/779 kr; ledsager rullestol: 0 kr",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "The Wall – performed by Friends of Floyd",
+    "ingress": "Friends of Floyd spiller Pink Floyds «The Wall» i sin helhet på Hovedscenen.",
+    "tekst": "Friends of Floyd spiller Pink Floyds «The Wall» i sin helhet, fra «In the Flesh?» til «Outside the Wall». Den spesielle gjesten blir også med på scenen.\n\nKonserten spilles på Hovedscenen i Tromsø Kulturhus. Konserten varer i 2 timer. Ordinærbillett koster 779 kr. Prisene varierer etter plass: rad 6–17 koster 899 kr, rad 18–22 779 kr og balkong 659 kr. Earlybird-prisene er 667 kr ordinært, 769 kr på rad 6–17, 667 kr på rad 18–22 og 565 kr på balkong. [Les mer og kjøp billett hos Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/)."
+  },
+  "en": {
+    "title": "The Wall – performed by Friends of Floyd",
+    "lead": "Friends of Floyd perform Pink Floyd’s «The Wall» in full on the Main Stage.",
+    "text": "Friends of Floyd perform Pink Floyd’s «The Wall» in full, from «In the Flesh?» to «Outside the Wall». A special guest will also join them on stage.\n\nThe concert is performed on the Main Stage at Tromsø Kulturhus. The concert lasts 2 hours. A standard ticket costs NOK 779. Prices vary by seating area: rows 6–17 cost NOK 899, rows 18–22 NOK 779 and the balcony NOK 659. Early-bird prices are NOK 667 standard, NOK 769 for rows 6–17, NOK 667 for rows 18–22 and NOK 565 for the balcony. [More information and tickets from Tromsø Kulturhus](https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/)."
+  },
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_43879.jpg",
+  "bildetekst_no": "Arrangørens billettbilete for The Wall – performed by Friends of Floyd.",
+  "bildetekst_en": "Organizer ticket image for The Wall – performed by Friends of Floyd.",
+  "kilde_navn": "Tromsø Kulturhus / Culture Nation Nordic",
+  "kilde_url": "https://kulturhuset.tr.no/arrangement/pink-floyds-the-wall-in-concert/",
+  "status": "publisert"
+}
