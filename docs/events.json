@@ -1,113 +1,5 @@
 [
  {
-  "title": "Strikkekafé",
-  "start": "2026-12-16T17:00:00",
-  "venue": "Hovedbiblioteket, møterommet, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/strikkekafe",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2024-02/Bilde%20strikkekaf%C3%A9.jpg.webp?itok=P2HjBGDN",
-  "free": true
- },
- {
-  "title": "Julenissens Verksted",
-  "start": "2026-12-17T14:15:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
-  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Markens Grode",
-  "start": "2026-12-17T14:15:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/markens-grode/1574",
-  "image": "https://images.filmgrail.com/1793186397637-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-17T16:45:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-17T17:15:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Ebenezer",
-  "start": "2026-12-17T17:15:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/ebenezer/1588",
-  "image": "https://images.filmgrail.com/1794496346576-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "The Hunger Games Sunrise On The Reaping",
-  "start": "2026-12-17T17:45:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
-  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "The Holiday 2006",
-  "start": "2026-12-17T18:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/the-holiday-2006/1",
-  "image": "https://images.filmgrail.com/mediaserver/movies/the-holiday-2006-4021/backdrop/1795429072244?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "You Can See Everything",
-  "start": "2026-12-17T19:45:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
-  "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-17T21:00:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
-  "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Velkommen Til Familien",
-  "start": "2026-12-17T21:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/velkommen-til-familien/1733",
-  "image": "https://images.filmgrail.com/mediaserver/movies/velkommen-til-familien-9682/backdrop/1794305709358?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Disputas – Master i sosiologi Kristine Stifjell",
-  "start": "2026-12-18T10:15:00",
-  "venue": "Auditorium Cortex, plan 7, MH Vest, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/946746/disputas_master_i_sosiologi_kristine_stifjell",
-  "image": "https://uit.no/Content/946747/cache=20260812093057/transformation=scale10000x560/Kristine%20Stifjell.jpg",
-  "free": true
- },
- {
   "title": "Avengers Doomsday",
   "start": "2026-12-18T12:00:00",
   "venue": "Aurora Kino, Sal 2, Tromsø",
@@ -360,15 +252,6 @@
   "free": false
  },
  {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-19T20:45:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
-  "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Avengers Doomsday",
   "start": "2026-12-20T11:00:00",
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
@@ -492,15 +375,6 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
   "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "You Can See Everything",
-  "start": "2026-12-20T20:00:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
-  "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1764,6 +1638,69 @@
   "free": false
  },
  {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2026-12-31T11:00:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Viqueens",
+  "start": "2026-12-31T11:00:00",
+  "venue": "Aurora Kino, Sal 5, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
+  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Asterix Kongeriket Nubia",
+  "start": "2026-12-31T11:00:00",
+  "venue": "Aurora Kino, Sal 3, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
+  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Avengers Doomsday",
+  "start": "2026-12-31T11:30:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-31T11:30:00",
+  "venue": "Aurora Kino, Sal 4, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Jumanji Open World",
+  "start": "2026-12-31T13:15:00",
+  "venue": "Aurora Kino, Sal 5, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
+  "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Angry Birds 3",
+  "start": "2026-12-31T13:15:00",
+  "venue": "Aurora Kino, Sal 3, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/angry-birds-3/1685",
+  "image": "https://images.filmgrail.com/mediaserver/movies/angry-birds-3-8450/backdrop/1794318612558?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "A Moving Prayer: 108 Sun Salutations on Epiphany Eve",
   "start": "2027-01-05T18:00:00",
   "venue": "Løvetann, Grønnegata 118A, Tromsø",
@@ -1881,12 +1818,30 @@
   "free": true
  },
  {
+  "title": "Knitting cafe for beginners and experts - free equipment and guidance!",
+  "start": "2027-01-13T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947589/knitting_cafe_for_beginners_and_experts_-_free_eq",
+  "image": "https://uit.no/Content/947587/cache=20261812104513/transformation=scale10000x560/Knitting%20cafe%20spring%202027.png",
+  "free": true
+ },
+ {
   "title": "NLDL 2027: Industry & AI",
   "start": "2027-01-14T15:30:00",
   "venue": "Auditorium 1, Teorifagbygget hus 1, UiT Tromsø",
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/946611/nldl_2027_industry_ai",
   "image": "https://uit.no/Content/946609/cache=20260412091527/transformation=scale10000x560/banner.png",
+  "free": true
+ },
+ {
+  "title": "Norges historie: Med Nord-Norge i sentrum og verdenshistorien som speil",
+  "start": "2027-01-17T13:00:00",
+  "venue": "Norges arktiske universitetsmuseum, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947569/norges_historie_med_nord-norge_i_sentrum_og_verd",
+  "image": "https://uit.no/Content/947565/cache=20261812092701/transformation=scale10000x560/819131718_1628867925916590_3650517988402337459_n.jpg",
   "free": true
  },
  {
@@ -1998,6 +1953,24 @@
   "free": true
  },
  {
+  "title": "Knitting cafe for beginners and experts - free equipment and guidance!(3. februar)",
+  "start": "2027-02-03T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947590/knitting_cafe_for_beginners_and_experts_-_free_eq",
+  "image": "https://uit.no/Content/947587/cache=20261812104513/transformation=scale10000x560/Knitting%20cafe%20spring%202027.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(3. februar)",
+  "start": "2027-02-03T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947600/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
   "title": "GUIDED TOUR | The sami exhibitions(4. februar)",
   "start": "2027-02-04T13:00:00",
   "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
@@ -2052,6 +2025,15 @@
   "free": true
  },
  {
+  "title": "Kveldsåpent museum // Museum open late(10. februar)",
+  "start": "2027-02-10T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947601/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
   "title": "Stillhouse Duo - Steinar Raknes og Unni Wilhelmsen",
   "start": "2027-02-13T17:00:00",
   "venue": "Amtmandens, Tromsø",
@@ -2079,12 +2061,30 @@
   "free": false
  },
  {
+  "title": "Kveldsåpent museum // Museum open late(17. februar)",
+  "start": "2027-02-17T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947602/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
   "title": "Futures Festival Tromsø 2027",
   "start": "2027-02-20T11:00:00",
   "venue": "Hovedbiblioteket, plan 2 og Barneavdelinga, Tromsø",
   "source": "tromso_bibliotek",
   "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/futures-festival-tromso-2027",
   "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-12/Futures%20Festival%202027.png.webp?itok=CjnOvKVa",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(24. februar)",
+  "start": "2027-02-24T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947603/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
   "free": true
  },
  {
@@ -2103,6 +2103,15 @@
   "source": "tromso_bibliotek",
   "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/lesesirkel-det-store-aerendet",
   "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-12/Lesesirkel%20Det%20store%20%C3%A6rendet.png.webp?itok=iiIadQkL",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(3. mars)",
+  "start": "2027-03-03T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947604/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
   "free": true
  },
  {
@@ -2142,6 +2151,42 @@
   "free": false
  },
  {
+  "title": "Welcome to a cozy knitting café for both beginners and experienced knitters! In collaboration with Kvaløysletta Husflidslag, free equipment and guidance is provided.",
+  "start": "2027-03-17T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947593/welcome_to_a_cozy_knitting_caf_for_both_beginner",
+  "image": "https://uit.no/Content/947587/cache=20261812104513/transformation=scale10000x560/Knitting%20cafe%20spring%202027.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(17. mars)",
+  "start": "2027-03-17T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947607/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(24. mars)",
+  "start": "2027-03-24T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947608/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(31. mars)",
+  "start": "2027-03-31T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947609/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
   "title": "Lesesirkel: Rebecca",
   "start": "2027-04-06T17:30:00",
   "venue": "Hovedbiblioteket, møterommet, Tromsø",
@@ -2157,6 +2202,24 @@
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/946567/tieto_-_kvensk_kunnskapskonferanse",
   "image": "https://uit.no/Content/946577/cache=20260312140248/transformation=scale10000x560/utklippsmal.jpg",
+  "free": true
+ },
+ {
+  "title": "Knitting cafe for beginners and experts - free equipment and guidance!(14. april)",
+  "start": "2027-04-14T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947594/knitting_cafe_for_beginners_and_experts_-_free_eq",
+  "image": "https://uit.no/Content/947587/cache=20261812104513/transformation=scale10000x560/Knitting%20cafe%20spring%202027.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(14. april)",
+  "start": "2027-04-14T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947610/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
   "free": true
  },
  {
@@ -2196,12 +2259,39 @@
   "free": true
  },
  {
+  "title": "Knitting cafe for beginners and experts - free equipment and guidance!(12. mai)",
+  "start": "2027-05-12T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947595/knitting_cafe_for_beginners_and_experts_-_free_eq",
+  "image": "https://uit.no/Content/947587/cache=20261812104513/transformation=scale10000x560/Knitting%20cafe%20spring%202027.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(12. mai)",
+  "start": "2027-05-12T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947611/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
   "title": "Shrek The Musical",
   "start": "2027-05-20T18:00:00",
   "venue": "Kulturskolen Tromsø",
   "source": "kulturskolen",
   "url": "https://www.kulturskolentromso.no/praktisk-info/kommende-aktiviteter/?spwibookingid=36914",
   "image": "https://www.kulturskolentromso.no/speedware/Bookings/36914/Images/568994947-shrek-plakat-liggende-1360x768.png",
+  "free": true
+ },
+ {
+  "title": "Mastergradsmarkering for kandidater ved Fakultet for humaniora, samfunnsvitenskap og lærerutdanning i Tromsø",
+  "start": "2027-06-08T12:30:00",
+  "venue": "TEO-H1 Auditorium 1, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947572/mastergradsmarkering_for_kandidater_ved_fakultet",
+  "image": "https://uit.no/Content/731409/cache=20263105203338/transformation=scale10000x560/HSL_Forglemmeigei_rekke.png",
   "free": true
  },
  {
@@ -2220,6 +2310,24 @@
   "source": "uit",
   "url": "https://www.nordicaphasia.com/",
   "image": "https://uit.no/Content/946898/cache=20260912144830/transformation=scale10000x560/logo2027.png",
+  "free": true
+ },
+ {
+  "title": "Knitting cafe for beginners and experts - free equipment and guidance!(16. juni)",
+  "start": "2027-06-16T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947596/knitting_cafe_for_beginners_and_experts_-_free_eq",
+  "image": "https://uit.no/Content/947587/cache=20261812104513/transformation=scale10000x560/Knitting%20cafe%20spring%202027.png",
+  "free": true
+ },
+ {
+  "title": "Kveldsåpent museum // Museum open late(16. juni)",
+  "start": "2027-06-16T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947612/kveldsapent_museum_museum_open_late",
+  "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
   "free": true
  },
  {
@@ -2472,6 +2580,15 @@
   "source": "tromso_bibliotek",
   "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/juleforestilling-bukkene-bruse-og-julenissen",
   "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-12/21418441.bilde_.1698913454.x.jpg.webp?itok=e1HE0U2e",
+  "free": true
+ },
+ {
+  "title": "Strikkekafé",
+  "start": "2027-12-16T17:00:00",
+  "venue": "Hovedbiblioteket, møterommet, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/strikkekafe",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2024-02/Bilde%20strikkekaf%C3%A9.jpg.webp?itok=P2HjBGDN",
   "free": true
  }
 ]
