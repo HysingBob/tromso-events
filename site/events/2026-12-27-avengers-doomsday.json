@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-27-avengers-doomsday",
+  "start": "2026-12-27T20:30",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "175 kr (ordinær); 155 kr (honnør); 150 kr (ung kulturrabatt 13–19 år)",
+  "gratis": false,
+  "aldersgrense": "12",
+  "kategori": [
+    "Film"
+  ],
+  "no": {
+    "tittel": "Avengers: Doomsday",
+    "ingress": "Marvel-helter fra tre universer møtes i «Avengers: Doomsday» på Aurora Kino Fokus.",
+    "tekst": "I «Avengers: Doomsday» fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet. Filmen inneholder flere sekvenser med blinkende lys som kan påvirke personer med fotosensitiv epilepsi eller annen lysfølsomhet.\n\nFilmen er 2 timer og 30 minutter, går med original tale og norsk tekst, og har aldersgrense 12 år.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/avengers-doomsday/1561)."
+  },
+  "en": {
+    "title": "Avengers: Doomsday",
+    "lead": "Marvel heroes from three universes meet in “Avengers: Doomsday” at Aurora Kino Fokus.",
+    "text": "In “Avengers: Doomsday” from Marvel Studios, heroes from three different universes must come together against an existential threat unlike anything else. The film contains several sequences with flashing lights that may affect people with photosensitive epilepsy or other light sensitivity.\n\nThe film runs 2 hours 30 minutes, is screened with its original soundtrack and Norwegian subtitles, and has an age limit of 12 years.\n\n[See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/avengers-doomsday/1561)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for Avengers: Doomsday.",
+  "bildetekst_en": "Organizer-provided image for Avengers: Doomsday.",
+  "kilde_navn": "Aurora Kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "status": "publisert",
+  "visningstider": [
+    "11:15",
+    "14:00",
+    "17:00",
+    "20:30"
+  ]
+}
