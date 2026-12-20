@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-31-new-years-rave",
+  "start": "2026-12-31T22:00",
+  "sted": "Prelaten Bar & Scene",
+  "sted_kort": "Prelaten",
+  "adresse": "Sjøgata 12, 9008 Tromsø",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "20",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "New Years Rave",
+    "ingress": "Nyttårsrave på Prelaten Bar & Scene i Sjøgata.",
+    "tekst": "Nyttårsrave på Prelaten Bar & Scene i Sjøgata. Dørene opnar kl. 20.00 og programmet startar kl. 22.00, med aldersgrense 20 år — alle gjester må vise gyldig legitimasjon ved inngang. Arrangør er MACK Bar AS.\n\n[Kjøp billett hos Tikkio](https://tikkio.com/events/68218-new-years-rave)."
+  },
+  "en": {
+    "title": "New Years Rave",
+    "lead": "New Year's rave at Prelaten Bar & Scene in Sjøgata.",
+    "text": "New Year's rave at Prelaten Bar & Scene in Sjøgata. Doors open at 20:00 and the programme starts at 22:00, with an age limit of 20 — all guests must show valid ID at the entrance. The organiser is MACK Bar AS.\n\n[Buy tickets at Tikkio](https://tikkio.com/events/68218-new-years-rave)."
+  },
+  "bilde": "",
+  "bildetekst_no": "",
+  "bildetekst_en": "",
+  "kilde_navn": "Tikkio",
+  "kilde_url": "https://tikkio.com/events/68218-new-years-rave",
+  "status": "publisert"
+}
