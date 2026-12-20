@@ -1,0 +1,30 @@
+{
+  "id": "2027-04-16-halva-priset",
+  "start": "2027-04-16T21:00",
+  "slutt": "2027-04-16T23:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "",
+  "pris": "460 kr + avgift",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Halva Priset",
+    "ingress": "Halva Priset tar med rølp, pyro og allsang til Bryggeriet Scene. Dørene åpner kl. 20.00, konserten starter kl. 21.00.",
+    "tekst": "Halva Priset kommer til Bryggeriet Scene! Dørene åpner kl. 20.00, og konserten starter kl. 21.00. Billetter koster 460 kr + avgift, og aldersgrensen er 18 år.\n\nGutta bak Halva Priset, med Petter Katastrofe i spissen, har siden oppstarten i 2020 spilt om lag 200 konserter rundt i hele landet. Med et sterkt fokus på å levere det beste liveshowet publikum noen gang har sett, garanterer bandet god stemning, løs jakke og en masterclass i rølp. Bandet har samarbeidet med blant andre Stian «Staysman» Thorbjørnsen og Maria Mena — sistnevnte var med og gjorde «Den fineste Chevy’n» til en megahit i 2021 — og har totalt over 150 millioner avspillinger på Spotify.\n\nDet blir «Kjerring i fra by’n», «Konge på bøgda», «Raggarhimlen» og «Kompis» — med pyro, rølp, allsang og topp stemning fra første øyeblikk.\n\nKonserten er fredag 16. april 2027 kl. 21.00 (dørene 20.00) på Bryggeriet Scene. [Les mer og kjøp billett hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/halva-priset)."
+  },
+  "en": {
+    "title": "Halva Priset",
+    "lead": "Halva Priset bring their rølp, pyro and sing-alongs to Bryggeriet Scene. Doors open at 20:00, the concert starts at 21:00.",
+    "text": "Halva Priset are coming to Bryggeriet Scene! Doors open at 20:00 and the concert starts at 21:00. Tickets cost NOK 460 + fees, and the age limit is 18.\n\nThe guys behind Halva Priset, led by Petter Katastrofe, have played around 200 concerts across Norway since they started in 2020. With a strong focus on delivering the best live show audiences have ever seen, the band guarantees good spirits, loose jackets and a masterclass in rølp. The band has collaborated with, among others, Stian «Staysman» Thorbjørnsen and Maria Mena — the latter joined in and turned «Den fineste Chevy'n» into a mega-hit in 2021 — and has more than 150 million streams on Spotify in total.\n\nExpect «Kjerring i fra by'n», «Konge på bøgda», «Raggarhimlen» and «Kompis» — with pyro, rølp, sing-alongs and top atmosphere from the first moment.\n\nThe concert is on Friday 16 April 2027 at 21:00 (doors 20:00) at Bryggeriet Scene. [Read more and buy tickets at Bryggeriet Scene](https://www.bryggerietscene.no/program2/halva-priset)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/695e1c1ed7d5e07497286289/1797593667163-ZU8ER3OUCXDV6O2KX9R0/1920+x+1080.jpg",
+  "bildetekst_no": "Arrangørens bilete for Halva Priset.",
+  "bildetekst_en": "The organiser's image for Halva Priset.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/halva-priset",
+  "status": "publisert"
+}
