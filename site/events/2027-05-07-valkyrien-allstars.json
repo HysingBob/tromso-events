@@ -1,0 +1,29 @@
+{
+  "id": "2027-05-07-valkyrien-allstars",
+  "start": "2027-05-07T21:00",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "18",
+  "kategori": [
+    "Konsert"
+  ],
+  "no": {
+    "tittel": "Valkyrien Allstars",
+    "ingress": "Valkyrien Allstars er kjent som et av landets beste liveband og har siden 2007 gått foran i utviklingen av arrangert folkemusikk.",
+    "tekst": "Valkyrien Allstars er kjent som et av landets beste liveband, og har siden sin første utgivelse i 2007 gått foran i utviklingen av arrangert folkemusikk. Bandet har dratt i nye retninger for hver utgivelse, og regnes som pionerer for den nye folkemusikken med sitt helt eget særuttrykk. Bandet består av Tuva Syvertsen, Magnus Larsen Jr, Erik Sollid og Martin Langlie. Sammen lager og arrangerer låtene som forblir evig kjærlighet og mysterier som aldri løses. Både på plate og live vanker energi, inderlighet og overraskende vendinger. Vel bekomme!\n\nKonserten er fredag 7. mai 2027; dører 20:00, konsertstart 21:00 på Bryggeriet Scene. Aldersgrense 18 år.\n\n[Se arrangementet og billetter hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/valkyrien-allstars)."
+  },
+  "en": {
+    "title": "Valkyrien Allstars",
+    "lead": "Valkyrien Allstars are known as one of the country's best live bands and have led the way in arranged folk music since 2007.",
+    "text": "Valkyrien Allstars are known as one of the country's best live bands, and since their first release in 2007 they have led the way in arranged folk music. The band has taken new directions with every release and is regarded as a pioneer of the new folk music, with a character entirely of its own. The band consists of Tuva Syvertsen, Magnus Larsen Jr, Erik Sollid and Martin Langlie. Together they write and arrange songs that remain eternal love and mysteries that are never solved. On record and on stage alike there is energy, warmth and surprising turns. Enjoy!\n\nThe concert is on Friday 7 May 2027; doors 20:00 and the concert starts at 21:00 at Bryggeriet Scene. Age limit 18.\n\n[See the event and tickets at Bryggeriet Scene](https://www.bryggerietscene.no/program2/valkyrien-allstars)."
+  },
+  "bilde": "https://images.squarespace-cdn.com/content/v1/695e1c1ed7d5e07497286289/1797680418827-QIXLRTV1NV28XQP3LS69/VALKA_6.jpg",
+  "bildetekst_no": "Arrangørens bilde for Valkyrien Allstars.",
+  "bildetekst_en": "The organiser's image for Valkyrien Allstars.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/valkyrien-allstars",
+  "status": "publisert"
+}
