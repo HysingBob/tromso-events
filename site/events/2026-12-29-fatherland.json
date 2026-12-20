@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-29-fatherland",
+  "start": "2026-12-29T15:30",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinær); 145 kr (honnør og barn); 140 kr (ung kulturrabatt 13–19 år); 135 kr (familie, min. 4 personer)",
+  "gratis": false,
+  "aldersgrense": "6",
+  "kategori": [
+    "Film"
+  ],
+  "visningstider": [
+    "15:30"
+  ],
+  "no": {
+    "tittel": "Fatherland",
+    "ingress": "En roadtrip gjennom etterkrigstidens Tyskland.",
+    "tekst": "En roadtrip gjennom etterkrigstidens Tyskland.\n\nSommeren 1949 setter forfatter og nobelprisvinner Thomas Mann seg inn i en svart Buick sammen med datteren Erika. Etter 16 år i eksil kan han endelig komme hjem til Tyskland igjen, men landet ligger i ruiner. Hjemlandet er nå delt i to, og Mann innser at splittelsen også går gjennom hans egen familie.\n\nSandra Hüller gjør en strålende prestasjon i rollen som Erika og regissør Pawel Pawlikovski (IDA, COLD WAR) vant Beste regi på filmfestivalen i Cannes.\n\nFilmen er 1 time og 22 minutter, på tysk og har aldersgrense 6 år.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/fatherland/1695)."
+  },
+  "en": {
+    "title": "Fatherland",
+    "lead": "A road trip through post-war Germany.",
+    "text": "A road trip through post-war Germany.\n\nIn the summer of 1949, the author and Nobel laureate Thomas Mann gets into a black Buick together with his daughter Erika. After 16 years in exile he can finally come home to Germany again, but the country lies in ruins. The homeland is now divided in two, and Mann realises that the division also runs through his own family.\n\nSandra Hüller gives a brilliant performance as Erika, and director Pawel Pawlikovski (IDA, COLD WAR) won Best Director at the Cannes Film Festival.\n\nThe film is 1 hour and 22 minutes, in German, and has an age limit of 6 years.\n\n[See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/fatherland/1695)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/fatherland-9537/backdrop/1796897164290?optimizer=image&width=1200",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for Fatherland.",
+  "bildetekst_en": "Organizer-provided image for Fatherland.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/fatherland/1695",
+  "status": "publisert"
+}
