@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-28-angry-birds-3",
+  "start": "2026-12-28T11:00",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinær); 145 kr (honnør og barn); 140 kr (ung kulturrabatt 13–19 år); 135 kr (familie, min. 4 personer)",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Film"
+  ],
+  "visningstider": [
+    "11:00"
+  ],
+  "no": {
+    "tittel": "Angry Birds 3",
+    "ingress": "Red møter sin hittil største utfordring når han må balansere å være far til tre og samtidig prøve å redde verden.",
+    "tekst": "Red møter sin hittil største utfordring når han må balansere å være far til tre og samtidig prøve å redde verden.\n\nFilmen er 1 time og 37 minutter, på norsk og er tillatt for alle.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/angry-birds-3/1685)."
+  },
+  "en": {
+    "title": "Angry Birds 3",
+    "lead": "Red faces his biggest challenge yet, balancing being a father of three with trying to save the world.",
+    "text": "Red faces his biggest challenge yet, balancing being a father of three with trying to save the world.\n\nThe film is 1 hour and 37 minutes, in Norwegian, and is suitable for all ages.\n\n[See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/angry-birds-3/1685)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/angry-birds-3-8450/backdrop/1794318612558?optimizer=image&width=1200",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for Angry Birds 3.",
+  "bildetekst_en": "Organizer-provided image for Angry Birds 3.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/angry-birds-3/1685",
+  "status": "publisert"
+}
