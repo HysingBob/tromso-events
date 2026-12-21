@@ -1,200 +1,11 @@
 [
  {
-  "title": "Asterix Kongeriket Nubia",
-  "start": "2026-12-20T12:45:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
-  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Søndagsfilm",
-  "start": "2026-12-20T13:00:00",
-  "venue": "Hovedbiblioteket, undervisningsrommet, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/07/sondagsfilm",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2024-12/dog-2367414_1280.png.webp?itok=Id7HBmK9",
-  "free": true
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-20T13:45:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "The Hunger Games Sunrise On The Reaping",
-  "start": "2026-12-20T14:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
-  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Reisen Til Julestjernen",
-  "start": "2026-12-20T14:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/reisen-til-julestjernen/1738",
-  "image": "https://images.filmgrail.com/mediaserver/movies/reisen-til-julestjernen-4799/backdrop/1795684509744?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Violent Night 2",
-  "start": "2026-12-20T14:30:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/violent-night-2/1569",
-  "image": "https://images.filmgrail.com/1796289772357-de8e903225aa4922.png?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Julenissens Verksted",
-  "start": "2026-12-20T14:45:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
-  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Pensjonskuppet",
-  "start": "2026-12-20T15:00:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/pensjonskuppet/1550",
-  "image": "https://images.filmgrail.com/1792763345445-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Stories from the Amazon",
-  "start": "2026-12-20T16:00:00",
-  "venue": "Løvetann, Grønnegata 118A, Tromsø",
-  "source": "lovetann",
-  "url": "https://www.tickettailor.com/events/lovetann/2593958",
-  "image": "",
-  "free": false
- },
- {
   "title": "Avengers Doomsday",
-  "start": "2026-12-20T17:15:00",
+  "start": "2026-12-21T13:45:00",
   "venue": "Aurora Kino, Sal 1, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
   "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Ebenezer",
-  "start": "2026-12-20T17:30:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/ebenezer/1588",
-  "image": "https://images.filmgrail.com/1794496346576-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Markens Grode",
-  "start": "2026-12-20T17:30:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/markens-grode/1574",
-  "image": "https://images.filmgrail.com/1793186397637-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-20T18:20:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
-  "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Focker In Law",
-  "start": "2026-12-20T21:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/focker-in-law/1567",
-  "image": "https://images.filmgrail.com/mediaserver/movies/focker-in-law-8388/backdrop/1793020518412?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "monday meditation",
-  "start": "2026-12-21T10:00:00",
-  "venue": "Løvetann, Grønnegata 118A, Tromsø",
-  "source": "lovetann",
-  "url": "https://www.tickettailor.com/events/lovetann/2583999",
-  "image": "",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-21T11:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Asterix Kongeriket Nubia",
-  "start": "2026-12-21T11:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
-  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Ebenezer",
-  "start": "2026-12-21T11:15:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/ebenezer/1588",
-  "image": "https://images.filmgrail.com/1794496346576-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Hexe Det Magiske Riket",
-  "start": "2026-12-21T11:15:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/hexe-det-magiske-riket/1590",
-  "image": "https://images.filmgrail.com/1795697043368-blob?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-21T11:30:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Julenissens Verksted",
-  "start": "2026-12-21T11:30:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
-  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Katten Med Hatten",
-  "start": "2026-12-21T13:15:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/katten-med-hatten/1541",
-  "image": "https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-7500/backdrop/1794831311036?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -222,6 +33,42 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/paper-tiger/1739",
   "image": "https://images.filmgrail.com/mediaserver/movies/paper-tiger-9466/backdrop/1795433806554?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Julenissens Verksted",
+  "start": "2026-12-21T14:45:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
+  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Asterix Kongeriket Nubia",
+  "start": "2026-12-21T15:45:00",
+  "venue": "Aurora Kino, Sal 3, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
+  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-21T17:00:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Ebenezer",
+  "start": "2026-12-21T17:15:00",
+  "venue": "Aurora Kino, Sal 4, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/ebenezer/1588",
+  "image": "https://images.filmgrail.com/1794496346576-blob?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -460,7 +307,7 @@
  },
  {
   "title": "Paper Tiger",
-  "start": "2026-12-23T15:10:00",
+  "start": "2026-12-23T15:00:00",
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/paper-tiger/1739",
@@ -504,21 +351,21 @@
   "free": false
  },
  {
-  "title": "Dune Part Three",
-  "start": "2026-12-25T11:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Bukkene Bruse Drar Til Syden",
   "start": "2026-12-25T11:00:00",
   "venue": "Aurora Kino, Sal 1, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
   "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-25T11:00:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -702,15 +549,6 @@
   "free": false
  },
  {
-  "title": "Paper Tiger",
-  "start": "2026-12-26T11:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/paper-tiger/1739",
-  "image": "https://images.filmgrail.com/mediaserver/movies/paper-tiger-9466/backdrop/1795433806554?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Gudstjeneste 2. juledag i kirkekunst-utstillinga",
   "start": "2026-12-26T11:00:00",
   "venue": "Norges arktiske universitetsmuseum, UiT Tromsø",
@@ -726,6 +564,15 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
   "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Bitter Jul",
+  "start": "2026-12-26T11:30:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bitter-jul/1580",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bitter-jul-9209/backdrop/1794126608665?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -837,21 +684,21 @@
   "free": false
  },
  {
-  "title": "Dune Part Three",
-  "start": "2026-12-27T11:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Bukkene Bruse Drar Til Syden",
   "start": "2026-12-27T11:00:00",
   "venue": "Aurora Kino, Sal 1, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
   "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-27T11:00:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1008,21 +855,21 @@
   "free": false
  },
  {
-  "title": "Dune Part Three",
-  "start": "2026-12-28T11:15:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Bukkene Bruse Drar Til Syden",
   "start": "2026-12-28T11:15:00",
   "venue": "Aurora Kino, Sal 1, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
   "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-28T11:15:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1125,21 +972,21 @@
   "free": false
  },
  {
-  "title": "Dune Part Three",
-  "start": "2026-12-29T11:15:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Bukkene Bruse Drar Til Syden",
   "start": "2026-12-29T11:15:00",
   "venue": "Aurora Kino, Sal 1, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
   "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-29T11:15:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -1449,6 +1296,15 @@
   "free": false
  },
  {
+  "title": "Søndagsfilm",
+  "start": "2027-01-03T13:00:00",
+  "venue": "Hovedbiblioteket, undervisningsrommet, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/07/sondagsfilm",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2024-12/dog-2367414_1280.png.webp?itok=Id7HBmK9",
+  "free": true
+ },
+ {
   "title": "A Moving Prayer: 108 Sun Salutations on Epiphany Eve",
   "start": "2027-01-05T18:00:00",
   "venue": "Løvetann, Grønnegata 118A, Tromsø",
@@ -1491,6 +1347,24 @@
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/947408/kveldsapent_museum_museum_open_late",
   "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
+  "title": "Historisk fekting i ny drakt | Foredrag og demonstrasjon",
+  "start": "2027-01-06T17:00:00",
+  "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
+  "source": "uit",
+  "url": "https://uit.no/tavla/artikkel/947790/historisk_fekting_i_ny_drakt_foredrag_og_demons",
+  "image": "https://uit.no/Content/947782/cache=20262112150303/transformation=scale10000x560/FKFD%20Foto%20Thor%20Sverre%20Stefanussen.%20Sport%20i%20Nord.jpg",
+  "free": true
+ },
+ {
+  "title": "Strikkekafé",
+  "start": "2027-01-06T17:00:00",
+  "venue": "Hovedbiblioteket, møterommet, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/strikkekafe",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2024-02/Bilde%20strikkekaf%C3%A9.jpg.webp?itok=P2HjBGDN",
   "free": true
  },
  {
@@ -1638,12 +1512,30 @@
   "free": true
  },
  {
+  "title": "Drop-in lesesirkel - ettermiddag",
+  "start": "2027-01-26T17:30:00",
+  "venue": "Hovedbiblioteket, møterommet, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/drop-lesesirkel-ettermiddag",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2023-06/Drop-in%20lesesirkel%20ettermiddag.png.webp?itok=NH2H2I37",
+  "free": true
+ },
+ {
   "title": "Kveldsåpent museum // Museum open late(27. januar)",
   "start": "2027-01-27T17:00:00",
   "venue": "Norges arktiske universitetsmuseum / The Arctic University Museum of Norway, UiT Tromsø",
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/947417/kveldsapent_museum_museum_open_late",
   "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
+  "title": "Drop-in lesesirkel med Heidi Elisabeth",
+  "start": "2027-01-28T12:00:00",
+  "venue": "Hovedbiblioteket, Isbjørnrommet, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/drop-lesesirkel-med-heidi-elisabeth",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-11/Drop-in%20lesesirkel%20Heidi%20E.png.webp?itok=IBOaUMGr",
   "free": true
  },
  {
@@ -1716,6 +1608,15 @@
   "source": "uit",
   "url": "https://uit.no/tavla/artikkel/947600/kveldsapent_museum_museum_open_late",
   "image": "https://uit.no/Content/947410/cache=20261612131928/transformation=scale10000x560/74.png",
+  "free": true
+ },
+ {
+  "title": "Drop-in lesesirkel - formiddag",
+  "start": "2027-02-04T10:30:00",
+  "venue": "Hovedbiblioteket, Isbjørnrommet, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/drop-lesesirkel-formiddag",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2023-06/Drop-in%20lesesirkel%20formiddag.jpg.webp?itok=gzl5Umt3",
   "free": true
  },
  {
@@ -2106,6 +2007,51 @@
   "free": true
  },
  {
+  "title": "Internasjonalt seminar:Palestinsk motstand- håp, mål og midler",
+  "start": "2027-10-29T19:00:00",
+  "venue": "Hovedbiblioteket, plan 2, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/10/internasjonalt-seminar-palestinsk-motstand-hap-mal-og-midler",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-10/Palestinsk%20motstand.jpg.webp?itok=xy1pWF29",
+  "free": true
+ },
+ {
+  "title": "Tromsø World Festival:TOURISM VS. LOCAL CULTURE: BUILDING PLACES WITHOUT LOSING IDENTITY",
+  "start": "2027-10-31T11:15:00",
+  "venue": "Hovedbiblioteket, plan 2, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/10/tromso-world-festival-tourism-vs-local-culture-building-places-without",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-10/Troms%C3%B8%20world%20Pro.jpg.webp?itok=Fs3-GrAs",
+  "free": true
+ },
+ {
+  "title": "Tromsø World Festival:CULTURE AND CLIMATE: BUILDING A SUSTAINABLE FESTIVAL SECTOR",
+  "start": "2027-10-31T12:15:00",
+  "venue": "Hovedbiblioteket, plan 2, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/10/tromso-world-festival-culture-and-climate-building-sustainable-festival",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-10/Troms%C3%B8%20world%20Pro.jpg.webp?itok=Fs3-GrAs",
+  "free": true
+ },
+ {
+  "title": "Lesesirkel: Tenk for en jubel",
+  "start": "2027-11-03T17:30:00",
+  "venue": "Hovedbiblioteket, møterommet, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/05/lesesirkel-tenk-en-jubel",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-05/Lesesirkel%20Tenk%20for%20en%20jubel.png.webp?itok=b5TudpNr",
+  "free": true
+ },
+ {
+  "title": "Bibliotekets litteraturpris 2026 – utdeling!",
+  "start": "2027-11-04T19:00:00",
+  "venue": "Hovedbiblioteket, plan 2, Tromsø",
+  "source": "tromso_bibliotek",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/10/bibliotekets-litteraturpris-2026-utdeling",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-10/BLP26_Skjerm_Liggende.jpg.webp?itok=MS50CooX",
+  "free": true
+ },
+ {
   "title": "Ordkalotten:Festivalåpning",
   "start": "2027-11-05T16:00:00",
   "venue": "Hovedbiblioteket, plan 2, Tromsø",
@@ -2250,15 +2196,6 @@
   "free": true
  },
  {
-  "title": "Drop-in lesesirkel - ettermiddag",
-  "start": "2027-11-24T17:30:00",
-  "venue": "Hovedbiblioteket, møterommet, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/06/drop-lesesirkel-ettermiddag",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2023-06/Drop-in%20lesesirkel%20ettermiddag.png.webp?itok=NH2H2I37",
-  "free": true
- },
- {
   "title": "Hvordan påvirker KI kulturen og samfunnet vårt?",
   "start": "2027-11-24T19:00:00",
   "venue": "Hovedbiblioteket, plan 2, Tromsø",
@@ -2274,15 +2211,6 @@
   "source": "tromso_bibliotek",
   "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/11/internasjonalt-seminar-1178-netter-historien-om-et-tvangsekteskap",
   "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-11/1178%20netter.png.webp?itok=CBONzXkl",
-  "free": true
- },
- {
-  "title": "Drop-in lesesirkel - formiddag",
-  "start": "2027-11-26T10:30:00",
-  "venue": "Hovedbiblioteket, Isbjørnrommet, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/11/drop-lesesirkel-formiddag",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2023-06/Drop-in%20lesesirkel%20formiddag.jpg.webp?itok=gzl5Umt3",
   "free": true
  },
  {
@@ -2313,24 +2241,6 @@
   "free": true
  },
  {
-  "title": "Julestrikkekafé!",
-  "start": "2027-12-02T17:00:00",
-  "venue": "Hovedbiblioteket, møterommet, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/julestrikkekafe",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-12/938497883_991410013633578_5540643621060233224_n.jpg.webp?itok=Rcg8jNm1",
-  "free": true
- },
- {
-  "title": "Drop-in lesesirkel med Heidi Elisabeth",
-  "start": "2027-12-03T12:00:00",
-  "venue": "Hovedbiblioteket, Isbjørnrommet, Tromsø",
-  "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/11/drop-lesesirkel-med-heidi-elisabeth",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-11/Drop-in%20lesesirkel%20Heidi%20E.png.webp?itok=IBOaUMGr",
-  "free": true
- },
- {
   "title": "Tromsø bokklubb",
   "start": "2027-12-07T18:00:00",
   "venue": "Hovedbiblioteket, Isbjørnrommet, Tromsø",
@@ -2349,12 +2259,12 @@
   "free": true
  },
  {
-  "title": "Strikkekafé",
-  "start": "2027-12-16T17:00:00",
-  "venue": "Hovedbiblioteket, møterommet, Tromsø",
+  "title": "Julehuset på Kvitnesgården",
+  "start": "2027-12-19T11:00:00",
+  "venue": "Kvitnesgården, Tromsø",
   "source": "tromso_bibliotek",
-  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/strikkekafe",
-  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2024-02/Bilde%20strikkekaf%C3%A9.jpg.webp?itok=P2HjBGDN",
+  "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/11/julehuset-pa-kvitnesgarden",
+  "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-11/Julehuset.jpg.webp?itok=GbY3LfNu",
   "free": true
  }
 ]
