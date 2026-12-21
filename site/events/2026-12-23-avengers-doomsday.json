@@ -7,7 +7,7 @@
   "adresse": "Grønnegata 100, 9008 Tromsø",
   "pris": "175 kr (ordinær); 155 kr (honnør og barn); 150 kr (ung kulturrabatt 13–19 år); 145 kr (familie, min. 4 personer)",
   "gratis": false,
-  "aldersgrense": "",
+  "aldersgrense": "12",
   "kategori": [
     "Film"
   ],
@@ -20,12 +20,12 @@
   "no": {
     "tittel": "Avengers: Doomsday",
     "ingress": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.",
-    "tekst": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.\n\nFilmen er 2 timer og 30 minutter og er ikke sensurert.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/avengers-doomsday/1561)."
+    "tekst": "I Avengers: Doomsday fra Marvel Studios må helter fra tre ulike universer samles for å stå opp mot en eksistensiell trussel ulikt noe annet.\n\nFilmen er 2 timer og 30 minutter og har aldersgrense 12 år.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/avengers-doomsday/1561)."
   },
   "en": {
     "title": "Avengers: Doomsday",
     "lead": "In Avengers: Doomsday from Marvel Studios, heroes from three different universes must come together to stand against an existential threat unlike anything else.",
-    "text": "In Avengers: Doomsday from Marvel Studios, heroes from three different universes must come together to stand against an existential threat unlike anything else.\n\nThe film is 2 hours and 30 minutes, and is not censored.\n\n[See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/avengers-doomsday/1561)."
+    "text": "In Avengers: Doomsday from Marvel Studios, heroes from three different universes must come together to stand against an existential threat unlike anything else.\n\nThe film is 2 hours and 30 minutes and has an age limit of 12 years.\n\n[See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/avengers-doomsday/1561)."
   },
   "bilde": "https://images.filmgrail.com/1794496809003-blob?optimizer=image&width=1200&optimizer=image&width=1200",
   "bilde_opphav": "arrangor",
