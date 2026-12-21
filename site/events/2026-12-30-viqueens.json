@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-30-viqueens",
+  "start": "2026-12-30T14:45",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinær); 145 kr (honnør og barn); 140 kr (ung kulturrabatt 13–19 år); 135 kr (familie, min. 4 personer)",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Film"
+  ],
+  "malgruppe": [
+    "Familie"
+  ],
+  "no": {
+    "tittel": "ViQueens",
+    "ingress": "Ingrid og Hedvig legger ut på en reise fra Lofotr til Kina i dette norske familieeventyret.",
+    "tekst": "I vikingriket Lofotr legger Ingrid, kongens datter, og hennes fryktløse bestevenn Hedvig ut på en vill reise for å følge en ung blindpassasjer hjem til Kina.\n\nReisen tar dem fra iskalde fjorder via Silkeveien til keiserens palass. Underveis oppdager de en større verden - og en større sannhet: Foreldrene deres er ikke heltene de trodde, men brutale plyndrere. Fast bestemt på å ikke bli som dem, vender de hjem med ny kunnskap og gaver fra venner som er mer verdifulle enn noe som kan tas med makt. Med papirdrager og fyrverkeri overrumpler de den overtroiske hæren til onkel Lars - og forandrer å «reise viking» for alltid.\n\nViQueens er et hjertevarmt, actionfylt eventyr om mot, vennskap - og at hver generasjon er en ny begynnelse.\n\nFilmen er 1 time og 30 minutter og er tillatt for alle.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/viqueens/1490)."
+  },
+  "en": {
+    "title": "ViQueens",
+    "lead": "Ingrid and Hedvig set out on a journey from Lofotr to China in this Norwegian family adventure.",
+    "text": "In the Viking kingdom of Lofotr, Ingrid, the king’s daughter, and her best friend Hedvig accompany a young stowaway home to China. Their journey takes them across icy fjords and along the Silk Road to the emperor’s palace. Along the way, they discover that their parents are not the heroes they believed them to be, and decide to stand against the raids.\n\nThe film is in Norwegian with subtitles. [Read more at Aurora Kino](https://fokus.aurorakino.no/f/viqueens/1490)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200",
+  "bildetekst_no": "Arrangørens bakgrunnsbilde for ViQueens.",
+  "bildetekst_en": "Organizer-provided backdrop image for ViQueens.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/viqueens/1490",
+  "status": "publisert",
+  "visningstider": [
+    "11:15",
+    "14:45"
+  ]
+}
