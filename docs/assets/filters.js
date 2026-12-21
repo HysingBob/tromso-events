@@ -11,6 +11,11 @@
   const empty = document.querySelector('[data-empty]');
   const count = document.querySelector('[data-count]');
   const lang = document.documentElement.lang;
+  /* Standardutval (Henrik 2026-12-21): klyngja kan seie kva kategoriar som er
+     valde når sida lastar — framsida opnar utan film, kategorisidene utan
+     standardutval. Ingen/ tom attributt = som før: alle kategoriar er med. */
+  const defaultCats = (document.querySelector('[data-default-categories]')?.dataset.defaultCategories || '')
+    .split('|').filter(Boolean);
   // Datofilter (Henrik 2026-12-03): knappen opnar den native datoveljaren
   // direkte — ingen manuell tasting. Vald dato blir ei chip i klynga og
   // filtrerer lista (start ≤ dato ≤ slutt).
@@ -18,7 +23,7 @@
   const dateInput = document.querySelector('[data-date-input]');
   // Ingen tidsfaner: lista er kronologisk, så «i dag» står først av seg sjølv.
   // Då viser sida alltid alt som ikkje er ferdig — ho kan aldri sjå tom ut.
-  const chosen = {category:new Set(), audience:new Set(), free:false, date:null, q:''};
+  const chosen = {category:new Set(defaultCats), audience:new Set(), free:false, date:null, q:''};
   // Søk (Henrik 2026-12-05): tittel + sted + kategori, diakritikk-folda, så
   // «halogaland» finn «Hålogaland». Kombinerast med dei andre filtera (OG).
   const searchInput = document.querySelector('[data-search]');
@@ -38,6 +43,13 @@
   // alle vera oppfylte (OG): Konsert eller Film, og gratis, og på vald dato.
   const has = (value, set) => splits(value).some(part => set.has(part));
   const splits = value => String(value || '').split('|').filter(Boolean);
+  /* «Nullstill» fører tilbake til STANDARDUTVALET (ikkje til «alt»), so
+     knappen er berre synleg når noko faktisk er endra frå det. */
+  function atDefault() {
+    if (chosen.free || chosen.date || chosen.q || chosen.audience.size) return false;
+    if (chosen.category.size !== defaultCats.length) return false;
+    return defaultCats.every(k => chosen.category.has(k));
+  }
   function update() {
     const now=osloNow();
     let shown=0;
@@ -56,13 +68,18 @@
     for (const group of groups) group.hidden = !group.querySelector('[data-event]:not([hidden])');
     empty.hidden = shown !== 0;
     if (count) count.textContent = shown + ' ' + (lang==='no' ? (shown===1?'arrangement':'arrangementer') : (shown===1?'event':'events'));
-    if (reset) reset.hidden = !chosen.category.size && !chosen.audience.size && !chosen.free && !chosen.date && !chosen.q;
+    if (reset) reset.hidden = atDefault();
   }
   function toggle(set, key, button) {
     set.has(key) ? set.delete(key) : set.add(key);
     button.setAttribute('aria-pressed', String(set.has(key)));
   }
-  for (const button of categoryButtons) button.addEventListener('click',()=>{toggle(chosen.category,button.dataset.categoryFilter,button);update();});
+  // Knappane er merkte av etter standardutvalet før nokon klikkar: det som
+  // styrer lista må sjåast på knappane òg (Film står av, resten på).
+  for (const button of categoryButtons) {
+    if (chosen.category.has(button.dataset.categoryFilter)) button.setAttribute('aria-pressed','true');
+    button.addEventListener('click',()=>{toggle(chosen.category,button.dataset.categoryFilter,button);update();});
+  }
   for (const button of audienceButtons) button.addEventListener('click',()=>{toggle(chosen.audience,button.dataset.audienceFilter,button);update();});
   if (freeButton) freeButton.addEventListener('click',()=>{chosen.free=!chosen.free;freeButton.setAttribute('aria-pressed',String(chosen.free));update();});
 
@@ -118,9 +135,12 @@
   });
 
   if (reset) reset.addEventListener('click',()=>{
-    chosen.category.clear(); chosen.audience.clear(); chosen.free=false; chosen.q='';
+    chosen.category.clear();
+    for (const k of defaultCats) chosen.category.add(k);
+    chosen.audience.clear(); chosen.free=false; chosen.q='';
     if (searchInput) searchInput.value='';
     for (const b of [...categoryButtons,...audienceButtons,...(freeButton?[freeButton]:[])]) b.setAttribute('aria-pressed','false');
+    for (const b of categoryButtons) if (chosen.category.has(b.dataset.categoryFilter)) b.setAttribute('aria-pressed','true');
     setDate(null);
     update();
   });
