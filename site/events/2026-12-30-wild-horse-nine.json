@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-30-wild-horse-nine",
+  "start": "2026-12-30T21:00",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "165 kr (ordinær); 145 kr (honnør); 140 kr (ung kulturrabatt 13–19 år)",
+  "kategori": [
+    "Film"
+  ],
+  "aldersgrense": "15",
+  "gratis": false,
+  "no": {
+    "tittel": "Wild Horse Nine",
+    "ingress": "Før militærkuppet i Chile i 1973 blir to CIA-agenter sendt fra Santiago til Påskeøya.",
+    "tekst": "Kort tid før statskuppet i Chile i 1973 blir CIA-agentene Chris (Malkovich) og Lee (Rockwell) sendt fra Santiago til Påskeøya. De mangeårige partnerne terger hverandre både med sine mørke fortider og med nye konspirasjonsteorier, mens Chris knytter bekjentskap med et par opprørske studenter (di Giralamo og Salas), noe som kan snu hele turen på hodet.\n\nFilmen er 1 time og 56 minutter og har aldersgrense 15 år.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/wild-horse-nine/1568)."
+  },
+  "en": {
+    "title": "Wild Horse Nine",
+    "lead": "Before Chile’s 1973 coup, two CIA agents are sent from Santiago to Easter Island.",
+    "text": "There, Chris and Lee face new conspiracies and old tensions. The film has a 15 age rating; viewers as young as 12 may attend with an adult."
+  },
+  "bilde": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
+  "bildetekst_no": "Filmplakat for Wild Horse Nine publisert av Aurora kino.",
+  "bildetekst_en": "Film poster for Wild Horse Nine published by Aurora Kino.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
+  "status": "publisert",
+  "slutt": ""
+}
