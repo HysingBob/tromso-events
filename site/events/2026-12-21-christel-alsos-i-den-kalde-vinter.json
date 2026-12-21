@@ -7,7 +7,7 @@
   "adresse": "Erling Bangsunds plass 1, 9008 Tromsø",
   "pris": "650 kr",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "18",
   "kategori": [
     "Konsert"
   ],
@@ -21,7 +21,7 @@
     "lead": "Christel Alsos brings Christmas songs to Tromsø in the winter dark.",
     "text": "Christel Alsos brings Christmas songs and her hand-picked ensemble to Tromsø Kulturhus. “I den kalde vinter” is a 90-minute concert.\n\nMonday 21 December 2026 at 19:00 on the Main Stage. Tickets cost NOK 650. Age limit: 18+."
   },
-  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2025/12/Digital-Plakat-liggende-1360-x-768-Alsos-2025-2.jpg",
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_43927.jpg",
   "bildetekst_no": "Arrangørplakat for Christel Alsos – I den kalde vinter.",
   "bildetekst_en": "Organizer poster for Christel Alsos – In the Cold Winter.",
   "kilde_navn": "Tromsø Kulturhus",
