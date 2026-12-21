@@ -9,6 +9,14 @@ const cats = [
   {no:'Aktivitet',en:'Activity',slug:'activity',key:'Aktivitet'},
   {no:'Annet',en:'Other',slug:'annet',key:'Annet'}
 ];
+/* Standardutvalet på lista (Henrik 2026-12-21): sida opnar med konsert, scene,
+   aktivitet og annet — ikkje film. Filmen er over halvparten av kalenderen
+   (312 av 591 publiserte 21.12), og eit standardutval på «alt» gjorde at
+   kinokorta åt heile framsida. Film er eitt klikk unna: knappen står framleis
+   i klyngja, han er berre ikkje vald når sida lastar. Kategoriane held fram
+   som reine {no,en,slug,key}-objekt — kva som er av som standard ligg her. */
+const OFF_BY_DEFAULT = new Set(['Film']);
+const DEFAULT_CATEGORIES = cats.filter(c=>!OFF_BY_DEFAULT.has(c.key)).map(c=>c.key);
 // Kven arrangementet passar for. Nøklane er dei same i begge språk — berre
 // merkelappen vert omsett. Sjå migrate_filters.py for kva reglane er.
 const audiences = [
@@ -604,7 +612,12 @@ function searchField(lang) {
 }
 function filters(lang,upcoming=[],opts={}) {
   const search = opts.search===false ? '' : searchField(lang);
-  return `<section class="filter-area" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}"><div class="category-controls filter-cluster js-only" role="group" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}">${search}${chipCluster(lang)}${dateFilter(lang,upcoming)}</div><p class="filter-foot js-only"><button type="button" class="filter-reset" data-filter-reset>${tr(lang,'Nullstill','Reset')}</button></p><p class="nojs-note"><noscript>${tr(lang,'Alle kommende arrangementer vises. Aktiver JavaScript for å filtrere.','All upcoming events are shown. Enable JavaScript to filter.')}</noscript></p></section>`;
+  /* Kva kategoriar som er valde når sida lastar. Tomt utval = ingen
+     standardfiltrering (kategorisidene, der alt i lista alt er éin kategori —
+     elles ville eit filmfilter skjult alle korta på /kategori/film/). */
+  const def = Array.isArray(opts.defaultCategories) ? opts.defaultCategories.filter(Boolean) : [];
+  const defAttr = def.length ? ` data-default-categories="${esc(def.join('|'))}"` : '';
+  return `<section class="filter-area" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}"><div class="category-controls filter-cluster js-only"${defAttr} role="group" aria-label="${tr(lang,'Filtrer arrangementer','Filter events')}">${search}${chipCluster(lang)}${dateFilter(lang,upcoming)}</div><p class="filter-foot js-only"><button type="button" class="filter-reset" data-filter-reset>${tr(lang,'Nullstill','Reset')}</button></p><p class="nojs-note"><noscript>${tr(lang,'Alle kommende arrangementer vises. Aktiver JavaScript for å filtrere.','All upcoming events are shown. Enable JavaScript to filter.')}</noscript></p></section>`;
 }
 /* Rekkjefølgja er «neste visning» — den neste dagen ein faktisk kan gå.
    Ein produksjon som spelar 25 dagar held éin plass i lista, ikkje toppen i
@@ -628,7 +641,7 @@ function listing(lang,upcoming,now=new Date(),category=null,opts={}) {
   const grid=`<div class="event-grid">${list.map(e=>card(e,lang,now)).join('')}</div>`;
   const head=front?'':`<div class="page-heading"><h1>${esc(heading)}</h1><p>${intro}</p></div>`;
   const body=`${head}<section class="results" aria-label="${tr(lang,'Kommende arrangementer','Upcoming events')}"><div data-filter-list>${grid}</div><div class="empty-state" data-empty ${list.length?'hidden':''}><img class="empty-art" src="/assets/quiet-waters.webp" alt="" width="600" height="400"><h3>${tr(lang,'Stille i farvannet akkurat nå','Quiet waters for now')}</h3><p>${tr(lang,'Prøv en annen dag eller kategori.','Try another date or category.')}</p></div></section>`;
-  return shell(lang,heading,body,category?catUrl(category,lang==='no'?'en':'no'):root(lang==='no'?'en':'no'),filters(lang,upcoming,{search:!!opts.search}),'page-front');
+  return shell(lang,heading,body,category?catUrl(category,lang==='no'?'en':'no'):root(lang==='no'?'en':'no'),filters(lang,upcoming,{search:!!opts.search,defaultCategories:category?[]:DEFAULT_CATEGORIES}),'page-front');
 }
 function fact(label,value){return value?`<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`:'';}
 /* Heile speleplanen på éi side: éi line per dag med alle klokkeslett. Kjem

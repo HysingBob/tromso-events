@@ -91,6 +91,29 @@ test('alle fem kategoriar får knapp sjølv utan arrangement i kategorien', () =
   assert.match(front, /data-free-filter="/);
 });
 
+// Standardutval (Henrik 2026-12-21): lista opnar med konsert, scene, aktivitet
+// og annet — ikkje film. Filmen er 312 av 591 publiserte arrangement og drap
+// framsida. Film er eitt klikk unna, so knappen må framleis stå i klyngja.
+test('framsida opnar utan film — fire kategoriar valde, fem knappar', () => {
+  for (const p of ['no/', 'en/', 'no/hva-skjer/', 'en/whats-on/']) {
+    const page = html(p);
+    const m = page.match(/data-default-categories="([^"]+)"/);
+    assert.ok(m, `${p} manglar data-default-categories`);
+    assert.deepEqual(m[1].split('|'), ['Konsert', 'Scene', 'Aktivitet', 'Annet'], `${p} har feil standardutval`);
+    const knappar = [...page.matchAll(/data-category-filter="([^"]+)"/g)].map(x => x[1]);
+    assert.deepEqual(knappar, ['Konsert', 'Scene', 'Film', 'Aktivitet', 'Annet'], `${p} skal framleis ha alle fem knappane`);
+  }
+  // Kategorisidene må IKKJE ha standardutval: på /kategori/film/ ville eit
+  // standardutval utan film skjult kvart einaste kort.
+  for (const p of ['no/kategori/film', 'no/kategori/konsert', 'en/category/film']) {
+    assert.doesNotMatch(html(p), /data-default-categories/, `${p} skal ikkje ha standardutval`);
+  }
+  const js = fs.readFileSync(path.join(root, 'src', 'assets', 'filters.js'), 'utf8');
+  assert.match(js, /data-default-categories/, 'filters.js les ikkje standardutvalet');
+  assert.match(js, /new Set\(defaultCats\)/, 'filters.js startar ikkje med standardutvalet');
+  assert.match(js, /atDefault\(\)/, 'nullstillinga må føre tilbake til standardutvalet');
+});
+
 // Datofilter (Henrik 2026-12-03): kalenderknapp i filterklynga som opnar den
 // native datoveljaren direkte — ingen popover, ingen manuell tasting; vald
 // dato blir chip via filters.js.
