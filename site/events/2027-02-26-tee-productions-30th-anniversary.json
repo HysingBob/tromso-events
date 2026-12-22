@@ -6,7 +6,7 @@
   "sted_kort": "Kulturhuset",
   "pris": "630 kr",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "18",
   "kategori": [
     "Konsert"
   ],
@@ -20,7 +20,7 @@
     "lead": "Tommy Tee brings 30 years of Tee Productions to Tromsø, with guest performers and tracks from the catalogue.",
     "text": "Tommy Tee celebrates 30 years of Tee Productions at Kulturhuset. With guests on stage and Tommy Tee behind the decks, the evening features tracks from a catalogue that has shaped Norwegian hip-hop. It brings together three decades of production, scratching and rap.\n\nFriday 26 February 2027 at 20:00 on the Main Stage. The event lasts 90 minutes. Age limit: 18. People under 18 may attend with a guardian over 25 under the organiser’s arrangement. Tickets cost NOK 630."
   },
-  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/Digital-Plakat-liggende-1360-x-768-Tee-productions-1.jpg",
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_51763.jpg",
   "bildetekst_no": "Arrangørbilde for Tee Productions 30 år.",
   "bildetekst_en": "Organizer image for Tee Productions 30th anniversary.",
   "kilde_navn": "Kulturhuset Tromsø",
