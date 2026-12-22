@@ -6,7 +6,7 @@
   "sted_kort": "Kulturhuset",
   "pris": "360 kr (ordinær), 330 kr (student), 330 kr (honnør)",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "18",
   "kategori": [
     "Scene"
   ],
@@ -20,7 +20,7 @@
     "lead": "Helene tells how a small misstep on the ice turned her life upside down, in a stand-up show combining self-deprecating humour and comedy.",
     "text": "A small misstep on the ice turned Helene’s life upside down. In this stand-up show, she draws on her own story and self-deprecating humour to find comedy in crises, well-meant advice and the search for solutions. Directed by Elena Aronsen.\n\nSaturday 6 March 2027 at 19:00 at Lillescenen, Kulturhuset in Tromsø. The show lasts 90 minutes. Age limit: 18. Under-18s may attend with a guardian over 25, under the organiser’s arrangement. Standard tickets cost NOK 360; student and senior tickets cost NOK 330. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/men-har-du-provd-yoga-et-standupshow-om-a-skli-pa-isen/)."
   },
-  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/Digital-Plakat-liggende-1360-x-768-Men-har-du-provd-Yoga_-.jpg",
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_51767.jpg",
   "bildetekst_no": "Plakat for Men har du prøvd Yoga? Et standupshow om å skli på isen.",
   "bildetekst_en": "Poster for Men har du prøvd Yoga? Et standupshow om å skli på isen.",
   "kilde_navn": "Kulturhuset Tromsø",
