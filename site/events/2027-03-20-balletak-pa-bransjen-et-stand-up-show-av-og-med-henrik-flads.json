@@ -6,7 +6,7 @@
   "sted_kort": "Kulturhuset",
   "pris": "550 kr",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "18",
   "kategori": [
     "Scene"
   ],
@@ -20,7 +20,7 @@
     "lead": "Henrik Fladseth brings a new stand-up show to the stage, mixing sharp observations with his high-energy, thoughtful humour.",
     "text": "«Balletak på bransjen» is a new stand-up show by comedian, podcast host and screenwriter Henrik Fladseth. He first made his mark with «Kverulant», followed by «Lavkultur». Fladseth also wrote and starred in the TV 2 series «Føkkings Fladseth», which won the Gullruten award for best comedy drama.\n\nSaturday 20 March 2027 at 21:00 on the Main Stage at Kulturhuset in Tromsø. Duration: 90 minutes. Age limit: 18. Tickets cost NOK 550. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/balletak-pa-bransjen-et-stand-up-show-av-og-med-henrik-fladseth/)."
   },
-  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/08/Digital-Plakat-liggende-1360-x-768-MAL-2.jpg",
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_48717.jpg",
   "bildetekst_no": "Plakat for «Balletak på bransjen».",
   "bildetekst_en": "Poster for «Balletak på bransjen».",
   "kilde_navn": "Kulturhuset Tromsø",
