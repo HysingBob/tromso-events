@@ -1,0 +1,31 @@
+{
+  "id": "2027-01-08-morketidsrave",
+  "start": "2027-01-08T06:15",
+  "slutt": "2027-01-08T09:30",
+  "sted": "Bryggeriet Scene",
+  "sted_kort": "Bryggeriet",
+  "adresse": "",
+  "pris": "",
+  "gratis": false,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Mørketidsrave",
+    "ingress": "Mørketidsrave på Bryggeriet Scene fredag 8. januar 2027: løpetur i mørket fra kl. 06.15 for dem som vil varme opp, deretter rave med DJ, bass, kaffe og lys kl. 07.00–09.30.",
+    "tekst": "Mørketidsrave på Bryggeriet Scene fredag 8. januar 2027: løpetur i mørket fra kl. 06.15 for dem som vil varme opp, deretter rave med DJ, bass, kaffe og lys kl. 07.00–09.30. Alkoholfritt, med kanelboller fra lokale bakerier — publikum kan stemme på Tromsø sin beste kanelbolle og være med i trekning om konsertbilletter. Maks 100 plasser. Arrangementet er en del av PolarNight Marathon-uka.\n\n[Se arrangementet og billetter hos Bryggeriet Scene](https://www.bryggerietscene.no/program2/mrketidsrave)."
+  },
+  "en": {
+    "title": "Mørketidsrave",
+    "lead": "Mørketidsrave at Bryggeriet Scene on Friday 8 January 2027: a run in the dark from 06:15 for those who want to warm up, followed by a rave with DJ, bass, coffee and lights from 07:00 to 09:30.",
+    "text": "Mørketidsrave at Bryggeriet Scene on Friday 8 January 2027: a run in the dark from 06:15 for those who want to warm up, followed by a rave with DJ, bass, coffee and lights from 07:00 to 09:30. Alcohol-free, with cinnamon buns from local bakeries — the audience can vote for Tromsø's best cinnamon bun and enter a draw for concert tickets. Maximum 100 spots. The event is part of the PolarNight Marathon week.\n\n[See the event and buy tickets at Bryggeriet Scene](https://www.bryggerietscene.no/program2/mrketidsrave)."
+  },
+  "bilde": "https://static1.squarespace.com/static/695e1c1ed7d5e07497286289/695f8c82462d221d410cfda9/6b290ba09f405849e2d20b74/1797852842742/Skjermbilde+2026-12-21+kl.+12.31.40.png?format=1500w",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilete for Mørketidsrave.",
+  "bildetekst_en": "The organiser's image for Mørketidsrave.",
+  "kilde_navn": "Bryggeriet Scene",
+  "kilde_url": "https://www.bryggerietscene.no/program2/mrketidsrave",
+  "status": "publisert"
+}
