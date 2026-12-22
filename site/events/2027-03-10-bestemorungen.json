@@ -5,7 +5,7 @@
   "sted_kort": "Kulturhuset",
   "pris": "390 kr (ordinær), 310 kr (student)",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "18",
   "kategori": [
     "Scene"
   ],
@@ -19,7 +19,7 @@
     "lead": "Sindre Olav Fredriksen tells a personal story about pursuing a dream, losing his way and finding his way home.",
     "text": "In “Bestemorungen”, Sindre Olav Fredriksen invites the audience into a personal storytelling performance about pursuing a dream, losing his way and finding his way home again. With humour and self-irony, he reflects on joie de vivre, identity and the people who give us a place to belong.\n\nWednesday 10 March 2027 at 19:00 at Lillescenen, Kulturhuset in Tromsø. Age limit: 18. Under-18s may attend with a guardian over 25, under the organiser’s arrangement. Standard tickets cost NOK 390; student tickets cost NOK 310. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/bestemorungen/)."
   },
-  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/09/Digital-Plakat-liggende-1360-x-768-Bestemorungen-1-1-scaled.jpg",
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_49642.jpg",
   "bildetekst_no": "Plakat for Bestemorungen.",
   "bildetekst_en": "Poster for Bestemorungen.",
   "kilde_navn": "Kulturhuset Tromsø",
