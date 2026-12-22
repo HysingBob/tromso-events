@@ -6,7 +6,7 @@
   "sted_kort": "Kulturhuset",
   "pris": "550 kr",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "18",
   "kategori": [
     "Konsert"
   ],
@@ -20,7 +20,7 @@
     "lead": "Knut Reiersrud and Geir Sundstøl interpret music by English Baroque composer Henry Purcell on guitar.",
     "text": "Knut Reiersrud and Geir Sundstøl have known each other for more than 35 years but have rarely played together. Now they meet in a new project built around music by Henry Purcell, bringing the Baroque composer’s music together with their own musical expressions. The concert draws on the album “Purcell, sannhet, løgn og dårlig hukommelse”.\n\nFriday 5 March 2027 at 20:00 on the Main Stage at Kulturhuset in Tromsø. The concert lasts 90 minutes. Age limit: 18. Tickets cost NOK 550. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/knut-reiersurd-og-geir-sundstol-spiller-purcell/)."
   },
-  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/09/Digital-Plakat-liggende-1360-x-768-Knut-Reiersurd-og-Geir-Sundstol-spiller-Purcell-1.jpg",
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_48881.jpg",
   "bildetekst_no": "Plakat for Knut Reiersrud og Geir Sundstøl spiller Purcell.",
   "bildetekst_en": "Poster for Knut Reiersrud and Geir Sundstøl play Purcell.",
   "kilde_navn": "Kulturhuset Tromsø",
