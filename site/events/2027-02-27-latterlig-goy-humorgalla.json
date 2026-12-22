@@ -6,7 +6,7 @@
   "sted_kort": "Kulturhuset",
   "pris": "655 kr",
   "gratis": false,
-  "aldersgrense": "18 år",
+  "aldersgrense": "18",
   "kategori": [
     "Scene"
   ],
@@ -20,7 +20,7 @@
     "lead": "Anne-Kat. Hærland, Trine Lise Olsen, Christine Koht and Henrik Thodesen come together for a comedy gala at Kulturhuset.",
     "text": "Anne-Kat. Hærland, Trine Lise Olsen, Christine Koht and Henrik Thodesen share the stage for a comedy gala featuring satire, stand-up, musical comedy, impressions and observations.\n\nSaturday 27 February 2027 at 19:00 on the Main Stage at Kulturhuset in Tromsø. The show lasts 90 minutes. Age limit: 18. People under 18 may attend with a guardian over 25, under the organiser’s arrangement. Tickets cost NOK 655. [More information from Kulturhuset](https://kulturhuset.tr.no/arrangement/latterlig-goy-humorgalla/)."
   },
-  "bilde": "https://kulturhuset.tr.no/wp-content/uploads/2026/11/Digital-Plakat-liggende-1360-x-768-Latterlig-goy-Humorgalla-1.jpg",
+  "bilde": "https://cdn.tixly.com/no/tix/EventImages/Event_51759.jpg",
   "bildetekst_no": "Plakat for Latterlig gøy Humorgalla.",
   "bildetekst_en": "Poster for Latterlig gøy Humorgalla.",
   "kilde_navn": "Kulturhuset Tromsø",
