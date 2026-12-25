@@ -1,44 +1,8 @@
 [
  {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2026-12-25T11:00:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-25T11:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wicker",
-  "start": "2026-12-25T11:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wicker/1736",
-  "image": "https://images.filmgrail.com/mediaserver/movies/wicker-9144/backdrop/1795180522338?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Asterix Kongeriket Nubia",
-  "start": "2026-12-25T11:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
-  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Julenissens Verksted",
-  "start": "2026-12-25T11:15:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
+  "start": "2026-12-25T13:00:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
   "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
@@ -90,6 +54,15 @@
   "free": false
  },
  {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2026-12-25T15:00:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "Ebenezer",
   "start": "2026-12-25T15:45:00",
   "venue": "Aurora Kino, Sal 5, Tromsø",
@@ -135,6 +108,15 @@
   "free": false
  },
  {
+  "title": "Wicker",
+  "start": "2026-12-25T18:15:00",
+  "venue": "Aurora Kino, Sal 5, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/wicker/1736",
+  "image": "https://images.filmgrail.com/mediaserver/movies/wicker-9144/backdrop/1795180522338?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "Pensjonskuppet",
   "start": "2026-12-25T18:15:00",
   "venue": "Aurora Kino, Sal 4, Tromsø",
@@ -150,6 +132,15 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
   "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-25T20:30:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
   "free": false
  },
  {
