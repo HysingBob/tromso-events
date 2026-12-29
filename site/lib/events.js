@@ -100,11 +100,25 @@ function groupEvents(list, now = new Date()) {
       ? framtidigePrisar.find(e => ordinaryPrice(e.pris) === Math.min(...verdier))
       : null;
     const prisVal = billigaste || prisKort;
+    /* Aldersgrensa har same problem som prisen, og får same presedens
+       (Editor 2026-12-29, målt): verdien sit ofte berre på eit framtidig kort —
+       dei utgåtte vert tømde etter kjelde-standarden — medan `head` er fyrste
+       framsyning. Då rendra gruppesida inga rad sjølv om JSON var rett:
+       asterix (19 kort) og angry-birds-3 (8) hadde «Tillatt for alle» berre på
+       2027-01-01, so aldersraden forsvann. Difor: fyrste framsyning i dag
+       eller seinare som har aldersgrense, elles fyrste kort med aldersgrense,
+       elles `head`. Målt over alle 282 gruppene 29.12.2026: 0 grupper med
+       usemje blant framtidige verdiar, 4 grupper får rad, 0 mistar rad. */
+    const harAlder = e => String(e.aldersgrense ?? '').trim();
+    const aldersKort = group.find(e => harAlder(e) && String(e.start).slice(0, 10) >= iDag)
+      || group.find(harAlder)
+      || head;
     out.push({
       ...head,
       id: first.id,
       start: first.start,
       pris: prisVal.pris || '',
+      aldersgrense: aldersKort.aldersgrense ?? '',
       /* True berre når prisen rendrast som «fra X» — elles fråverande. */
       prisFra: !!ulikPris,
       /* Berre kjeldebelagt slutt. Syntetisk slutt (= starten på siste framsyning)
