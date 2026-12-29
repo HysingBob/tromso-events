@@ -1,158 +1,5 @@
 [
  {
-  "title": "Viqueens",
-  "start": "2026-12-28T15:30:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
-  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2026-12-28T16:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Jumanji Open World",
-  "start": "2026-12-28T16:00:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
-  "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-28T17:00:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-28T17:30:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Ebenezer",
-  "start": "2026-12-28T18:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/ebenezer/1588",
-  "image": "https://images.filmgrail.com/1794496346576-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Pensjonskuppet",
-  "start": "2026-12-28T18:15:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/pensjonskuppet/1550",
-  "image": "https://images.filmgrail.com/1792763345445-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wicker",
-  "start": "2026-12-28T20:45:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wicker/1736",
-  "image": "https://images.filmgrail.com/mediaserver/movies/wicker-9144/backdrop/1795180522338?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-28T21:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
-  "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Frihetens Pris",
-  "start": "2026-12-28T21:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/frihetens-pris/1635",
-  "image": "https://images.filmgrail.com/mediaserver/movies/frihetens-pris-9484/backdrop/1796897154730?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Asterix Kongeriket Nubia",
-  "start": "2026-12-29T11:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
-  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2026-12-29T11:15:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-29T11:15:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Viqueens",
-  "start": "2026-12-29T11:15:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
-  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Julenissens Verksted",
-  "start": "2026-12-29T11:15:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
-  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-29T11:30:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Saint Sunniva – our first real (?) saint | Exhibition talk",
-  "start": "2026-12-29T13:00:00",
-  "venue": "The Arctic University Museum of Norway, Lars Thøringsveg 10, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/946979/saint_sunniva_our_first_real_saint_exhibi",
-  "image": "https://uit.no/Content/946976/cache=20261012135940/transformation=scale10000x560/tsnk19%20Fotograf%20Mari%20Karlstad.jpg",
-  "free": true
- },
- {
   "title": "Jumanji Open World",
   "start": "2026-12-29T13:15:00",
   "venue": "Aurora Kino, Sal 5, Tromsø",
@@ -171,13 +18,31 @@
   "free": false
  },
  {
-  "title": "Book Launch for \"Still Breaking Ice: for twenty years in North Norway\" by Gabriela Sirbu",
-  "start": "2026-12-29T15:00:00",
-  "venue": "REGUS Tromsø, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/947515/book_launch_for_still_breaking_ice_for_twenty_y",
-  "image": "https://uit.no/Content/947514/cache=20261712130714/transformation=scale10000x560/Bilde_event_FB.jpg",
-  "free": true
+  "title": "Avengers Doomsday",
+  "start": "2026-12-29T13:30:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2026-12-29T13:45:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Viqueens",
+  "start": "2026-12-29T14:45:00",
+  "venue": "Aurora Kino, Sal 4, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
+  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
+  "free": false
  },
  {
   "title": "Fatherland",
@@ -186,6 +51,15 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/fatherland/1695",
   "image": "https://images.filmgrail.com/mediaserver/movies/fatherland-9537/backdrop/1796897164290?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2026-12-29T17:15:00",
+  "venue": "Aurora Kino, Sal 4, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -270,7 +144,7 @@
   "free": false
  },
  {
-  "title": "Saint Sunniva – our first real (?) saint | Exhibition talk(30. desember)",
+  "title": "Saint Sunniva – our first real (?) saint | Exhibition talk",
   "start": "2026-12-30T13:00:00",
   "venue": "The Arctic University Museum of Norway, Lars Thøringsveg 10, UiT Tromsø",
   "source": "uit",
@@ -506,7 +380,7 @@
  {
   "title": "Avengers Doomsday",
   "start": "2027-01-01T14:15:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
   "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
