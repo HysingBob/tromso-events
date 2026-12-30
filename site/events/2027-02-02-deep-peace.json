@@ -1,0 +1,31 @@
+{
+  "id": "2027-02-02-deep-peace",
+  "start": "2027-02-02T18:00",
+  "slutt": "2027-02-02T19:00",
+  "sted": "Fellesskapet Hagen, Storgata 132A",
+  "sted_kort": "Hagen",
+  "adresse": "Storgata 132A, 9008 Tromsø",
+  "pris": "Gratis",
+  "gratis": true,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Deep Peace",
+    "ingress": "Gratis meditasjon og avspenning på Hagen.",
+    "tekst": "Noen ganger trenger vi bare å komme tilbake til oss selv: puste ut, senke skuldrene og få en pause fra hverdagen.\n\nVi starter med en rolig praksis — enkle bevegelser og mindfulness — som hjelper oss å lande her og nå. Deretter ledes du inn i dyp avspenning, der du finner en behagelig stilling og bare hviler mens du blir guidet gjennom en meditasjon som gir rom for ro i kropp, sinn og hjerte. Mot slutten samles vi til musikkmeditasjon med mantraer og rolig livemusikk. Etterpå byr Hagen på te og kanskje noe lite å bite i.\n\nDu trenger ingen forkunnskaper, og du er like velkommen tilbake om du har vært med før.\n\nPåmelding skjer hos Fellesskapet Hagen."
+  },
+  "en": {
+    "title": "Deep Peace",
+    "lead": "Free meditation and relaxation at Hagen.",
+    "text": "Sometimes all we need is to come back to ourselves: breathe out, drop our shoulders and take a break from everyday life.\n\nWe begin with a gentle practice — simple movements and mindfulness — that helps us land here and now. Then you are guided into deep relaxation, where you find a comfortable position and simply rest while being guided through a meditation that makes room for calm in body, mind and heart. Towards the end we gather for music meditation with mantras and calm live music. Afterwards Hagen serves tea and perhaps a little something to eat.\n\nNo previous experience is needed, and you are just as welcome back if you have joined before.\n\nSign up with Fellesskapet Hagen."
+  },
+  "bilde": "https://hagentromso.no/web/image/1552-61302b4e/Event%20%27Deep%20Peace%27%20cover%20image.webp",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for Deep Peace.",
+  "bildetekst_en": "Organizer image for Deep Peace.",
+  "kilde_navn": "Fellesskapet Hagen",
+  "kilde_url": "https://www.hagentromso.no/event/deep-peace-1",
+  "status": "publisert"
+}
