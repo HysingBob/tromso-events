@@ -1,0 +1,31 @@
+{
+  "id": "2027-01-31-kirtan-musikkmeditasjon",
+  "start": "2027-01-31T16:00",
+  "slutt": "2027-01-31T17:30",
+  "sted": "Fellesskapet Hagen, Storgata 132A",
+  "sted_kort": "Hagen",
+  "adresse": "Storgata 132A, 9008 Tromsø",
+  "pris": "Gratis",
+  "gratis": true,
+  "aldersgrense": "",
+  "kategori": [
+    "Aktivitet"
+  ],
+  "no": {
+    "tittel": "Kirtan – Musikkmeditasjon",
+    "ingress": "Et åpent rom for musikk, rytme og fellesskap på Hagen.",
+    "tekst": "Et åpent rom for musikk, rytme og fellesskap. Kirtan er en sosial og meditativ musikkform med røtter i urgammel meditasjonspraksis. Du trenger ikke å kunne synge, kjenne melodiene eller ha deltatt på kirtan før — noen lytter en stund før de blir med, og noen velger å bare være til stede i musikken.\n\nEtter økta byr Hagen på te og kake for dem som vil slå av en prat. Kom som du er, lytt, syng med når du vil, og la kvelden utvikle seg i sitt eget tempo.\n\nPåmelding skjer hos Fellesskapet Hagen."
+  },
+  "en": {
+    "title": "Kirtan – Music Meditation",
+    "lead": "An open space for music, rhythm and community at Hagen.",
+    "text": "An open space for music, rhythm and community. Kirtan is a social and meditative form of music with roots in an ancient meditation practice. You do not need to be able to sing, know the melodies or have taken part in kirtan before — some listen for a while before joining in, and some choose simply to be present in the music.\n\nAfterwards, Hagen serves tea and cake for anyone who would like to stay and talk. Come as you are, listen, sing along when you feel like it, and let the evening unfold at its own pace.\n\nSign up with Fellesskapet Hagen."
+  },
+  "bilde": "https://hagentromso.no/web/image/1562-ae500fd0/Event%20%27Kirtan%20-%20Musikkmeditasjon%27%20cover%20image.webp",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for Kirtan – Musikkmeditasjon.",
+  "bildetekst_en": "Organizer image for Kirtan – Music Meditation.",
+  "kilde_navn": "Fellesskapet Hagen",
+  "kilde_url": "https://www.hagentromso.no/event/kirtan-musikkmeditasjon-2",
+  "status": "publisert"
+}
