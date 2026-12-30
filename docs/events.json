@@ -1,41 +1,5 @@
 [
  {
-  "title": "Jumanji Open World",
-  "start": "2026-12-30T13:15:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
-  "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Angry Birds 3",
-  "start": "2026-12-30T13:15:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/angry-birds-3/1685",
-  "image": "https://images.filmgrail.com/mediaserver/movies/angry-birds-3-8450/backdrop/1794318612558?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-30T13:30:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2026-12-30T13:45:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Dune Part Three",
   "start": "2026-12-30T14:15:00",
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
@@ -54,6 +18,15 @@
   "free": false
  },
  {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2026-12-30T15:45:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "I Play Rocky",
   "start": "2026-12-30T15:45:00",
   "venue": "Aurora Kino, Sal 3, Tromsø",
@@ -69,6 +42,24 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/ebenezer/1588",
   "image": "https://images.filmgrail.com/1794496346576-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Avengers Doomsday",
+  "start": "2026-12-30T16:45:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Jumanji Open World",
+  "start": "2026-12-30T17:45:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
+  "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -171,21 +162,21 @@
   "free": false
  },
  {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2027-01-01T11:00:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Dune Part Three",
   "start": "2027-01-01T11:00:00",
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
   "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2027-01-01T11:00:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -468,21 +459,21 @@
   "free": false
  },
  {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2027-01-03T11:00:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Dune Part Three",
   "start": "2027-01-03T11:00:00",
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
   "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2027-01-03T11:00:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
   "free": false
  },
  {
