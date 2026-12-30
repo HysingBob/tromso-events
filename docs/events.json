@@ -1,149 +1,5 @@
 [
  {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-29T14:30:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Viqueens",
-  "start": "2026-12-29T14:45:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
-  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Fatherland",
-  "start": "2026-12-29T15:30:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/fatherland/1695",
-  "image": "https://images.filmgrail.com/mediaserver/movies/fatherland-9537/backdrop/1796897164290?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2026-12-29T16:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Jumanji Open World",
-  "start": "2026-12-29T16:00:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
-  "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2026-12-29T17:15:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wicker",
-  "start": "2026-12-29T17:45:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wicker/1736",
-  "image": "https://images.filmgrail.com/mediaserver/movies/wicker-9144/backdrop/1795180522338?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Ebenezer",
-  "start": "2026-12-29T18:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/ebenezer/1588",
-  "image": "https://images.filmgrail.com/1794496346576-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "You Can See Everything",
-  "start": "2026-12-29T20:15:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
-  "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "I Play Rocky",
-  "start": "2026-12-29T21:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/i-play-rocky/1694",
-  "image": "https://images.filmgrail.com/mediaserver/movies/i-play-rocky-9688/backdrop/1795439712355?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2026-12-30T11:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Asterix Kongeriket Nubia",
-  "start": "2026-12-30T11:00:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
-  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Julenissens Verksted",
-  "start": "2026-12-30T11:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
-  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2026-12-30T11:15:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Viqueens",
-  "start": "2026-12-30T11:15:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
-  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Saint Sunniva – our first real (?) saint | Exhibition talk",
-  "start": "2026-12-30T13:00:00",
-  "venue": "The Arctic University Museum of Norway, Lars Thøringsveg 10, UiT Tromsø",
-  "source": "uit",
-  "url": "https://uit.no/tavla/artikkel/946980/saint_sunniva_our_first_real_saint_exhibi",
-  "image": "https://uit.no/Content/946976/cache=20261012135940/transformation=scale10000x560/tsnk19%20Fotograf%20Mari%20Karlstad.jpg",
-  "free": true
- },
- {
   "title": "Jumanji Open World",
   "start": "2026-12-30T13:15:00",
   "venue": "Aurora Kino, Sal 5, Tromsø",
@@ -162,12 +18,39 @@
   "free": false
  },
  {
+  "title": "Avengers Doomsday",
+  "start": "2026-12-30T13:30:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2026-12-30T13:45:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "Dune Part Three",
   "start": "2026-12-30T14:15:00",
   "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
   "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Viqueens",
+  "start": "2026-12-30T14:45:00",
+  "venue": "Aurora Kino, Sal 4, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
+  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
   "free": false
  },
  {
@@ -324,21 +207,21 @@
   "free": false
  },
  {
-  "title": "Jumanji Open World",
-  "start": "2027-01-01T11:30:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
-  "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "The Hunger Games Sunrise On The Reaping",
   "start": "2027-01-01T11:30:00",
   "venue": "Aurora Kino, Sal 4, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
   "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Avengers Doomsday",
+  "start": "2027-01-01T11:45:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -369,12 +252,12 @@
   "free": false
  },
  {
-  "title": "Avengers Doomsday",
-  "start": "2027-01-01T14:15:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "title": "Fatherland",
+  "start": "2027-01-01T15:30:00",
+  "venue": "Aurora Kino, Sal 4, Tromsø",
   "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "url": "https://fokus.aurorakino.no/f/fatherland/1695",
+  "image": "https://images.filmgrail.com/mediaserver/movies/fatherland-9537/backdrop/1796897164290?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -384,6 +267,24 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/hexe-det-magiske-riket/1590",
   "image": "https://images.filmgrail.com/1795697043368-blob?optimizer=image&width=1200&optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Julenissens Verksted",
+  "start": "2027-01-01T17:00:00",
+  "venue": "Aurora Kino, Sal 3, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/julenissens-verksted/1451",
+  "image": "https://images.filmgrail.com/mediaserver/movies/julenissens-verksted-8297/backdrop/1792077315334?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Jumanji Open World",
+  "start": "2027-01-01T17:30:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
+  "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -411,15 +312,6 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/wild-horse-nine/1568",
   "image": "https://images.filmgrail.com/1793881615325-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Fatherland",
-  "start": "2027-01-01T21:15:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/fatherland/1695",
-  "image": "https://images.filmgrail.com/mediaserver/movies/fatherland-9537/backdrop/1796897164290?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -459,21 +351,21 @@
   "free": false
  },
  {
+  "title": "Bitter Jul",
+  "start": "2027-01-02T11:15:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bitter-jul/1580",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bitter-jul-9209/backdrop/1794126608665?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "Viqueens",
   "start": "2027-01-02T11:30:00",
   "venue": "Aurora Kino, Sal 2, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/viqueens/1490",
   "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Bitter Jul",
-  "start": "2027-01-02T11:30:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bitter-jul/1580",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bitter-jul-9209/backdrop/1794126608665?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -522,12 +414,12 @@
   "free": false
  },
  {
-  "title": "Katten Med Hatten",
+  "title": "Fatherland",
   "start": "2027-01-02T15:15:00",
   "venue": "Aurora Kino, Sal 3, Tromsø",
   "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/katten-med-hatten/1541",
-  "image": "https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-7500/backdrop/1794831311036?optimizer=image&width=1200",
+  "url": "https://fokus.aurorakino.no/f/fatherland/1695",
+  "image": "https://images.filmgrail.com/mediaserver/movies/fatherland-9537/backdrop/1796897164290?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -828,21 +720,21 @@
   "free": false
  },
  {
-  "title": "You Can See Everything",
-  "start": "2027-01-07T12:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
-  "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Fatherland",
   "start": "2027-01-07T12:00:00",
   "venue": "Aurora Kino, Sal 3, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/fatherland/1695",
   "image": "https://images.filmgrail.com/mediaserver/movies/fatherland-9537/backdrop/1796897164290?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "You Can See Everything",
+  "start": "2027-01-07T12:00:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
+  "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -936,6 +828,15 @@
   "free": false
  },
  {
+  "title": "New Moon Ceremony: A Sacred Beginning to 2027 Dreizehn Wünsche, inspired by the Rauhnächte",
+  "start": "2027-01-10T10:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2606808",
+  "image": "",
+  "free": false
+ },
+ {
   "title": "Northern Lights Deep Learning Conference 2027",
   "start": "2027-01-11T08:00:00",
   "venue": "Teorifagbygget hus 1, Auditorium 1, UiT Tromsø",
@@ -945,6 +846,15 @@
   "free": true
  },
  {
+  "title": "monday meditation",
+  "start": "2027-01-11T10:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2606794",
+  "image": "",
+  "free": false
+ },
+ {
   "title": "Trial Lecture and Thesis Defense - Hanna Bähr",
   "start": "2027-01-11T10:00:00",
   "venue": "Auditorium 1.022, Teknologibygget, UiT Tromsø",
@@ -952,6 +862,15 @@
   "url": "https://uit.no/tavla/artikkel/947858/trial_lecture_and_thesis_defense_-_hanna_b_hr",
   "image": "https://uit.no/Content/947857/cache=20262412003153/transformation=scale10000x560/Bilde_Hanna_Bahr.jpeg",
   "free": true
+ },
+ {
+  "title": "fascia & frequency - full body reset",
+  "start": "2027-01-11T18:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2606860",
+  "image": "",
+  "free": false
  },
  {
   "title": "Nasjonal Fagkonferanse i Statsvitenskap 2027 i Tromsø",
@@ -981,12 +900,12 @@
   "free": true
  },
  {
-  "title": "Jivamukti Yoga SPIRITUAL WARRIOR w/ Olivia",
-  "start": "2027-01-12T17:00:00",
-  "venue": "Løvetann, Grønnegata 118A, Tromsø",
-  "source": "lovetann",
-  "url": "https://www.tickettailor.com/events/lovetann/2586844",
-  "image": "",
+  "title": "La Fjella Leve",
+  "start": "2027-01-12T17:30:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/la-fjella-leve/1560",
+  "image": "https://images.filmgrail.com/mediaserver/movies/la-fjella-leve-8718/backdrop/1790771027894?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -997,6 +916,24 @@
   "url": "https://tromso.kommune.no/bibliotek/hendelse/2026/12/lesesirkel-odysseen",
   "image": "https://tromso.kommune.no/sites/default/files/styles/mobile_x1_420px_/public/2026-12/Lesesirkel%20Odysseen.png.webp?itok=ripB_UGD",
   "free": true
+ },
+ {
+  "title": "Jivamukti Yoga SPIRITUAL WARRIOR w/ Olivia",
+  "start": "2027-01-12T18:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2586844",
+  "image": "",
+  "free": false
+ },
+ {
+  "title": "Rest & Reiki w/ Olivia",
+  "start": "2027-01-13T17:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2606840",
+  "image": "",
+  "free": false
  },
  {
   "title": "Kveldsåpent museum // Museum open late(13. januar)",
@@ -1042,6 +979,33 @@
   "url": "https://uit.no/tavla/artikkel/947569/norges_historie_med_nord-norge_i_sentrum_og_verd",
   "image": "https://uit.no/Content/947565/cache=20261812092701/transformation=scale10000x560/819131718_1628867925916590_3650517988402337459_n.jpg",
   "free": true
+ },
+ {
+  "title": "monday meditation",
+  "start": "2027-01-18T10:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2606841",
+  "image": "",
+  "free": false
+ },
+ {
+  "title": "fascia & frequency - fascia face lift",
+  "start": "2027-01-18T18:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2606872",
+  "image": "",
+  "free": false
+ },
+ {
+  "title": "Jivamukti Yoga SPIRITUAL WARRIOR w/ Olivia",
+  "start": "2027-01-19T18:00:00",
+  "venue": "Løvetann, Grønnegata 118A, Tromsø",
+  "source": "lovetann",
+  "url": "https://www.tickettailor.com/events/lovetann/2606844",
+  "image": "",
+  "free": false
  },
  {
   "title": "Kveldsåpent museum // Museum open late(20. januar)",
