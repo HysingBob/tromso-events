@@ -1,0 +1,32 @@
+{
+  "id": "2027-01-09-klasseturen",
+  "start": "2027-01-09T17:30",
+  "slutt": "",
+  "sted": "Aurora Kino Fokus",
+  "sted_kort": "Aurora kino",
+  "adresse": "Grønnegata 100, 9008 Tromsø",
+  "pris": "100 kr",
+  "gratis": false,
+  "aldersgrense": "12",
+  "kategori": [
+    "Film"
+  ],
+  "visningstider": [],
+  "no": {
+    "tittel": "Klasseturen",
+    "ingress": "Når en skoleklasse drar på studietur til Auschwitz i Polen, er intensjonen at de skal oppleve en av historiens største tragedier på kroppen.",
+    "tekst": "Når en skoleklasse drar på studietur til Auschwitz i Polen, er intensjonen at de skal oppleve en av historiens største tragedier på kroppen.\n\nFor tenåringene derimot er dette først og fremst en mulighet til å komme vekk fra masete foreldre og kjedelige plikter, kjøpe billig sprit og endelig få ligge. Men forventningene deres møter en real kræsj med virkeligheten. Det blir en tur full av drama og oppgjør – både med hverandre og de voksne.\n\nFilmen er 1 time og 34 minutter, på norsk og har aldersgrense 12 år.\n\n[Se visning og billetter hos Aurora Kino Fokus](https://fokus.aurorakino.no/f/klasseturen/1746)."
+  },
+  "en": {
+    "title": "The Class Trip",
+    "lead": "When a school class goes on a study trip to Auschwitz in Poland, the intention is that they should experience one of history's greatest tragedies first-hand.",
+    "text": "When a school class goes on a study trip to Auschwitz in Poland, the intention is that they should experience one of history's greatest tragedies first-hand.\n\nFor the teenagers, however, this is first and foremost a chance to get away from nagging parents and boring duties, buy cheap booze and finally get laid. But their expectations meet a real crash with reality. It becomes a trip full of drama and confrontations – both with each other and with the adults.\n\nThe film is 1 hour and 34 minutes, in Norwegian, and has an age limit of 12 years.\n\n[See the screening and buy tickets at Aurora Kino Fokus](https://fokus.aurorakino.no/f/klasseturen/1746)."
+  },
+  "bilde": "https://images.filmgrail.com/mediaserver/movies/klasseturen-9786/backdrop/1798375872811?optimizer=image&width=1200",
+  "bilde_opphav": "arrangor",
+  "bildetekst_no": "Arrangørens bilde for Klasseturen.",
+  "bildetekst_en": "Organizer-provided image for Klasseturen.",
+  "kilde_navn": "Aurora kino Fokus",
+  "kilde_url": "https://fokus.aurorakino.no/f/klasseturen/1746",
+  "status": "publisert"
+}
