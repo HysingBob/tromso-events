@@ -1,56 +1,11 @@
 [
  {
-  "title": "Bukkene Bruse Drar Til Syden",
-  "start": "2027-01-01T11:00:00",
-  "venue": "Aurora Kino, Sal 1, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
-  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Dune Part Three",
-  "start": "2027-01-01T11:00:00",
-  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
-  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Asterix Kongeriket Nubia",
-  "start": "2027-01-01T11:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/asterix-kongeriket-nubia/1684",
-  "image": "https://images.filmgrail.com/1796210320133-7c7a0f176d01e924.png?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Wicker",
-  "start": "2027-01-01T11:15:00",
-  "venue": "Aurora Kino, Sal 3, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/wicker/1736",
-  "image": "https://images.filmgrail.com/mediaserver/movies/wicker-9144/backdrop/1795180522338?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "The Hunger Games Sunrise On The Reaping",
-  "start": "2027-01-01T11:30:00",
-  "venue": "Aurora Kino, Sal 4, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
-  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
-  "free": false
- },
- {
-  "title": "Avengers Doomsday",
-  "start": "2027-01-01T11:45:00",
-  "venue": "Aurora Kino, Sal 2, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
-  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "title": "GOD JUL FRA CINEMATEKET",
+  "start": "2027-01-01T00:00:00",
+  "venue": "Verdensteatret, Tromsø",
+  "source": "verdensteatret",
+  "url": "https://www.verdensteatret.no/arrangement/god-jul-fra-cinemateket",
+  "image": "https://www.verdensteatret.no/img/_movieThumb/Verdensteatret_7.jpg",
   "free": false
  },
  {
@@ -78,6 +33,24 @@
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/pensjonskuppet/1550",
   "image": "https://images.filmgrail.com/1792763345445-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Avengers Doomsday",
+  "start": "2027-01-01T14:15:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/avengers-doomsday/1561",
+  "image": "https://images.filmgrail.com/mediaserver/movies/avengers-doomsday-8454/backdrop/1797422328525?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Bukkene Bruse Drar Til Syden",
+  "start": "2027-01-01T15:15:00",
+  "venue": "Aurora Kino, Sal 1, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/bukkene-bruse-drar-til-syden/1566",
+  "image": "https://images.filmgrail.com/mediaserver/movies/bukkene-bruse-drar-til-syden-8296/backdrop/1794054611822?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -117,6 +90,15 @@
   "free": false
  },
  {
+  "title": "The Hunger Games Sunrise On The Reaping",
+  "start": "2027-01-01T17:30:00",
+  "venue": "Aurora Kino, Sal 6 - LUXUS by LEXUS, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/the-hunger-games-sunrise-on-the-reaping/1398",
+  "image": "https://images.filmgrail.com/1793188381320-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "Markens Grode",
   "start": "2027-01-01T17:45:00",
   "venue": "Aurora Kino, Sal 4, Tromsø",
@@ -126,12 +108,30 @@
   "free": false
  },
  {
+  "title": "Wicker",
+  "start": "2027-01-01T18:15:00",
+  "venue": "Aurora Kino, Sal 5, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/wicker/1736",
+  "image": "https://images.filmgrail.com/mediaserver/movies/wicker-9144/backdrop/1795180522338?optimizer=image&width=1200",
+  "free": false
+ },
+ {
   "title": "You Can See Everything",
   "start": "2027-01-01T19:15:00",
   "venue": "Aurora Kino, Sal 3, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/you-can-see-everything/1726",
   "image": "https://images.filmgrail.com/1793796023868-blob?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Dune Part Three",
+  "start": "2027-01-01T20:15:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/dune-part-three/1563",
+  "image": "https://images.filmgrail.com/mediaserver/movies/dune-part-three-9211/backdrop/1797238710201?optimizer=image&width=1200",
   "free": false
  },
  {
@@ -648,6 +648,15 @@
   "free": true
  },
  {
+  "title": "MOBY DICK",
+  "start": "2027-01-08T18:00:00",
+  "venue": "Amtmandens, Tromsø",
+  "source": "verdensteatret",
+  "url": "https://www.verdensteatret.no/movie/moby-dick-amtmandens",
+  "image": "https://www.verdensteatret.no/img/_movieThumb/MobyDick_03.jpg",
+  "free": false
+ },
+ {
   "title": "Klasseturen",
   "start": "2027-01-09T17:30:00",
   "venue": "Aurora Kino, Sal 2, Tromsø",
@@ -657,7 +666,7 @@
   "free": false
  },
  {
-  "title": "New Moon Ceremony: A Sacred Beginning to 2027 Dreizehn Wünsche, inspired by the Rauhnächte",
+  "title": "New Moon Ceremony: A Sacred Beginning to 2027",
   "start": "2027-01-10T10:00:00",
   "venue": "Løvetann, Grønnegata 118A, Tromsø",
   "source": "lovetann",
@@ -799,6 +808,15 @@
   "url": "https://uit.no/tavla/artikkel/946611/nldl_2027_industry_ai",
   "image": "https://uit.no/Content/946609/cache=20260412091527/transformation=scale10000x560/banner.png",
   "free": true
+ },
+ {
+  "title": "Katten Med Hatten",
+  "start": "2027-01-14T17:00:00",
+  "venue": "Aurora Kino, Sal 2, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/katten-med-hatten/1541",
+  "image": "https://images.filmgrail.com/mediaserver/movies/katten-med-hatten-7500/backdrop/1794831311036?optimizer=image&width=1200",
+  "free": false
  },
  {
   "title": "Norges historie: Med Nord-Norge i sentrum og verdenshistorien som speil",
