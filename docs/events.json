@@ -432,21 +432,21 @@
   "free": false
  },
  {
-  "title": "Viqueens",
-  "start": "2027-01-05T17:00:00",
-  "venue": "Aurora Kino, Sal 5, Tromsø",
-  "source": "aurora",
-  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
-  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
-  "free": false
- },
- {
   "title": "Jumanji Open World",
   "start": "2027-01-05T17:00:00",
   "venue": "Aurora Kino, Sal 4, Tromsø",
   "source": "aurora",
   "url": "https://fokus.aurorakino.no/f/jumanji-open-world/1551",
   "image": "https://images.filmgrail.com/mediaserver/movies/jumanji-open-world-7979/backdrop/1796648244176?optimizer=image&width=1200",
+  "free": false
+ },
+ {
+  "title": "Viqueens",
+  "start": "2027-01-05T17:00:00",
+  "venue": "Aurora Kino, Sal 5, Tromsø",
+  "source": "aurora",
+  "url": "https://fokus.aurorakino.no/f/viqueens/1490",
+  "image": "https://images.filmgrail.com/mediaserver/movies/viqueens-8395/backdrop/1795782611421?optimizer=image&width=1200&optimizer=image&width=1200",
   "free": false
  },
  {
@@ -754,6 +754,15 @@
   "url": "https://uit.no/tavla/artikkel/947094/film_screening_with_sea_shanties_moby_dick_dir",
   "image": "https://uit.no/Content/947093/cache=20261212000447/transformation=scale10000x560/image001.png",
   "free": true
+ },
+ {
+  "title": "MOBY DICK",
+  "start": "2027-01-08T18:00:00",
+  "venue": "Amtmandens, Tromsø",
+  "source": "verdensteatret",
+  "url": "https://www.verdensteatret.no/movie/moby-dick-amtmandens",
+  "image": "https://www.verdensteatret.no/img/_movieThumb/MobyDick_03.jpg",
+  "free": false
  },
  {
   "title": "Kreativ lørdag",
