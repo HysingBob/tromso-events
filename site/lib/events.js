@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const {ordinaryPrice} = require('./price');
+const {ordinaryPrice, commonTierPrice} = require('./price');
 const zone = 'Europe/Oslo';
 const fmt = new Intl.DateTimeFormat('sv-SE', {timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function osloNow(date = new Date()) { return fmt.format(date).replace(' ','T'); }
@@ -100,6 +100,14 @@ function groupEvents(list, now = new Date()) {
       ? framtidigePrisar.find(e => ordinaryPrice(e.pris) === Math.min(...verdier))
       : null;
     const prisVal = billigaste || prisKort;
+    /* Editor-ruling 02.01.2027: lik ordinærpris men ulike rabatt-tiers mellom
+       framsyningane → rada rendrar berre tiers som finst på ALLE framtidige
+       framsyningar (eller ordinær). Ulik ordinærpris er framleis §729 («fra»).
+       Rein render-semantikk: staging, kort og per-dato-prisar står urørte. */
+    const snittPris = ulikPris ? null : commonTierPrice([
+      prisVal.pris,
+      ...framtidigePrisar.map(e => e.pris),
+    ]);
     /* Aldersgrensa har same problem som prisen, og får same presedens
        (Editor 2026-12-29, målt): verdien sit ofte berre på eit framtidig kort —
        dei utgåtte vert tømde etter kjelde-standarden — medan `head` er fyrste
@@ -117,7 +125,7 @@ function groupEvents(list, now = new Date()) {
       ...head,
       id: first.id,
       start: first.start,
-      pris: prisVal.pris || '',
+      pris: snittPris || prisVal.pris || '',
       aldersgrense: aldersKort.aldersgrense ?? '',
       /* True berre når prisen rendrast som «fra X» — elles fråverande. */
       prisFra: !!ulikPris,

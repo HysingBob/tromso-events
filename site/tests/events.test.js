@@ -105,3 +105,19 @@ test('time buckets are Oslo calendar periods including weekend and later', () =>
   assert.equal(timeBucket('2026-11-09T18:00',now),'week');
   assert.equal(timeBucket('2026-11-15T18:00',now),'later');
 });
+
+/* Editor-ruling 02.01.2027: gruppesida må ikkje låne tier-strengen frå éi
+   framsyning når syskena ikkje tilbyr same rabatt (målt 02.01: 05.01 fekk
+   04.01 sine kategoriar). Ordinærprisen er lik her, so §729 («fra») er ikkje
+   treffande — snittet skal gjere jobben. */
+test('groupsida: lik ordinær, ulike tiers → berre tiers som finst på alle framsyningar', () => {
+  const mk = (id, start, pris) => ({id, start, status:'publisert', kilde_url:'https://fokus.aurorakino.no/f/x/1',
+    pris, kategori:['Film'], no:{tittel:'T'}, en:{tittel:'T'}});
+  const evs = prepareEvents([
+    mk('a','2027-01-04T17:00','165 kr (ordinær); 145 kr (honnør og barn); 135 kr (familie, min. 4 personer)'),
+    mk('b','2027-01-05T17:00','165 kr (ordinær); 145 kr (honnør)'),
+  ], new Date('2027-01-02T07:00:00+01:00'));
+  assert.equal(evs.all.length, 1);
+  assert.equal(evs.all[0].pris, '165 kr (ordinær); 145 kr (honnør)');
+  assert.equal(evs.all[0].prisFra, false);
+});

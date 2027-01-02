@@ -83,6 +83,93 @@ const amountOf = (seg) => {
 // berre merkte ledd). Brukt til å samanlikne framsyningar i ei gruppe.
 const ordinaryPrice = (value) => amountOf(ordinarySegment(value));
 
+/* ——— Editor-ruling 02.01.2027: snitt av tiers ———
+ * Lik ordinærpris men ulike rabatt-tiers mellom framsyningane kan éi rad ikkje
+ * låne frå éi framsyning: då påstår sida ein rabatt som ikkje finst på vald dato
+ * (05.01 fekk 04.01 sine kategoriar, målt av Publisher). Denne funksjonen gjev
+ * den eine sanninga som held for alle: berre tiers som finst på ALLE framsyningane,
+ * samanlikna på verdi (beløp), med den kortaste etiketten som er felles. Ordinær
+ * står alltid fyrst og blir aldri fjerna. Ingenting å endre → null (inga støy).
+ * Kjelde: Vault/crew/bolt/inbox/2027-01-02-editor-gruppepris-tier-snitt.md.
+ */
+const CURRENCY = /(?:kr|kroner|nok|\b,-)/i;
+const pricedSegments = (value) => priceSegments(value)
+  .map((s) => s.trim()).filter(Boolean)
+  .filter((s) => /\d/.test(s) && CURRENCY.test(s))
+  .map((s) => { const amt = amountOf(s); return amt === null ? null : {amt, s}; })
+  .filter(Boolean);
+/* Etiketten i eit prissegment: «145 kr (honnør og barn)» → «honnør og barn»,
+   «honnør: 145 kr» → «honnør», «Voksen 130 kr» → «Voksen». Tom når segmentet
+   berre er eit beløp. */
+const priceLabelOf = (seg) => {
+  const paren = /\(([^)]*)\)/.exec(String(seg));
+  if (paren) return paren[1].trim();
+  const colon = /^([^:\d]{1,40}):\s*(?:NOK\s+)?\d/i.exec(String(seg));
+  if (colon) return colon[1].trim();
+  const leading = /^([\p{L}][\p{L}.]*(?:\s+[\p{L}.]+){0,3})\s+(?:NOK\s+)?\d/u.exec(String(seg));
+  if (leading && !/^(?:nok|kr|kroner)$/i.test(leading[1].trim())) return leading[1].trim();
+  return '';
+};
+/* Kortaste etikett som er felles for alle framsyningane med denne verdien:
+   nokre seier «honnør og barn», andre «honnør» → «honnør». Inga felles
+   forstaving → null (då står head-segmentet som det er; vi påstår ingenting). */
+const commonLabel = (labels) => {
+  const L = [...new Set(labels.map((l) => String(l || '').trim()).filter(Boolean))]
+    .sort((a, b) => a.length - b.length);
+  if (!L.length) return null;
+  for (const cand of L) {
+    if (L.every((o) => o.toLowerCase().startsWith(cand.toLowerCase()))) return cand;
+  }
+  return null;
+};
+const relabel = (raw, label) => {
+  if (!label) return raw;
+  const er = priceLabelOf(raw);
+  if (!er || er === label) return raw;
+  if (/\(([^)]*)\)/.test(raw)) return raw.replace(/\(([^)]*)\)/, `(${label})`);
+  if (/^([^:\d]{1,40}):\s*/.test(raw)) return raw.replace(/^([^:\d]{1,40}):\s*/, `${label}: `);
+  const m = /^([\p{L}][\p{L}.]*(?:\s+[\p{L}.]+){0,3})\s+(?:NOK\s+)?(?=\d)/u.exec(raw);
+  if (m) return raw.replace(m[1], label);
+  return raw;
+};
+const commonTierPrice = (prices) => {
+  const list = (prices || []).map((p) => String(p ?? '').trim()).filter(Boolean);
+  if (list.length < 2) return null;
+  const per = list.map(pricedSegments);
+  if (per.some((segs) => !segs.length)) return null;
+  /* Ulik ordinærpris er §729 sitt bord («fra <lågaste>»), ikkje snittet. */
+  const ordinary = list.map((p) => ordinaryPrice(p));
+  if (ordinary.some((v) => v === null) || new Set(ordinary).size > 1) return null;
+  const sets = per.map((segs) => new Set(segs.map((x) => x.amt)));
+  const common = [...sets[0]].filter((amt) => sets.every((s) => s.has(amt)));
+  const head = list[0];
+  /* Bygg alltid, jamfør med head: like sett men ulik etikett («honnør og barn»
+     mot «honnør») er òg ei endring. */
+  const labelsFor = (amt) => per.flatMap((segs) => segs.filter((x) => x.amt === amt).map((x) => priceLabelOf(x.s)));
+  const parts = priceSegments(head);
+  const out = [];
+  for (const raw of parts) {
+    const seg = raw.trim();
+    if (!seg) { out.push(raw); continue; }
+    const priced = /\d/.test(seg) && CURRENCY.test(seg);
+    const kept = out.join('');
+    const open = (kept.match(/\(/g) || []).length > (kept.match(/\)/g) || []).length;
+    if (priced) {
+      const amt = amountOf(seg);
+      if (amt !== null && (common.includes(amt) || amt === ordinary[0])) {
+        out.push(relabel(raw, commonLabel(labelsFor(amt))));
+      }
+      continue;                                   // tier som ikkje finst på alle: ut
+    }
+    if (open) out.push(raw);                      // hale av ein klipt parentes
+    else if (!/\d/.test(seg)) out.push(raw);      // tekst utan tal: står
+  }
+  /* Berre delaren som stod att etter eit droppa tier («;»), ikkje teikn som
+     høyrer til kjelda («… 280 kr.» på nordlysfestivalen skal halde punktumet). */
+  const res = out.join('').replace(/[\s;]+$/, '').trim();
+  return res && res !== head ? res : null;
+};
+
 module.exports = {
   priceSegments,
   RESTRICTED_LED,
@@ -94,4 +181,8 @@ module.exports = {
   ordinarySegment,
   amountOf,
   ordinaryPrice,
+  pricedSegments,
+  priceLabelOf,
+  commonLabel,
+  commonTierPrice,
 };

@@ -172,3 +172,24 @@ test('snapshot: dei 12 mest brukte prisfritekstane (målt 08.12)', () => {
   };
   for (const [no, en] of Object.entries(snap)) assert.equal(priceText(no, 'en'), en, no);
 });
+
+/* Editor-ruling 02.01.2027 (Vault-inbox 02.01): lik ordinærpris, ulike tiers
+   mellom framsyningane → gruppesida rendrar berre tiers som finst på ALLE.
+   Strengane er målt i staging 02.01 (Aurora Fokus). */
+const { commonTierPrice } = require('../lib/price');
+test('gruppepris: lik ordinær, ulike tiers → snittet av felles tiers', () => {
+  const head = '165 kr (ordinær); 145 kr (honnør og barn); 140 kr (ung kulturrabatt 13–19 år); 135 kr (familie, min. 4 personer)';
+  const other = '165 kr (ordinær); 145 kr (honnør); 140 kr (ung kulturrabatt 13–19 år); 130 kr (student)';
+  assert.equal(commonTierPrice([head, other]),
+    '165 kr (ordinær); 145 kr (honnør); 140 kr (ung kulturrabatt 13–19 år)');
+  // same sett og same etikett → null: inga støy på sider som alt er rette
+  assert.equal(commonTierPrice([head, head]), null);
+  // likt sett, men head seier «honnør og barn» og syskenet «honnør» → kortaste felles
+  assert.equal(commonTierPrice(['165 kr (ordinær); 145 kr (honnør og barn)',
+    '165 kr (ordinær); 145 kr (honnør)']), '165 kr (ordinær); 145 kr (honnør)');
+  // ulik ordinærpris er §729 sitt bord («fra»), aldri snittet
+  assert.equal(commonTierPrice([head, '185 kr (ordinær); 165 kr (honnør)']), null);
+  // inga tier er felles → berre ordinær står, aldri ein påstått rabatt
+  assert.equal(commonTierPrice(['165 kr (ordinær); 135 kr (familie, min. 4 personer)',
+    '165 kr (ordinær); 130 kr (student)']), '165 kr (ordinær)');
+});
